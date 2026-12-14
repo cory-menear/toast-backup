@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Build Employee Breaks in Toast - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Building-Breaks-in-Toast" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to set up breaks in Toast Web so that your employees can clock in and out of breaks on their Toast device."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Building-Breaks-in-Toast English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Employee-Management All-POS---Location-Operations-Employee-Management-Timesheet-Management User-Guide wages employees reporting settings Audit-Responses platform-guide Toast-Web language permission customer-needs system-offers
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Build Employee Breaks in Toast</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to set up breaks in Toast Web so that your employees can clock in and out of breaks on their Toast device.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><span style="font-size: 18px;"><a id="Top" name="Top"><span style="color: #ff4c00;">In this Article:</span></a></span></p>
+<ul><li><a href="#CreateBreak">Create a New Break</a></li><li><a href="#Advanced">Track Missed Breaks and Acknowledge Breaks</a>
+<ul><li><a href="#CustomMessage">Customize Your Break Acknowledgement Messages</a></li></ul>
+</li><li><a href="#Reporting">Reporting</a> </li><li><a href="#Permisssion">End Breaks Early Permission</a></li></ul>
+<p> </p>
+<h2><a id="CreateBreak" name="CreateBreak"><span style="color: #ff4c00;"><span style="font-size: 20px;"><b>Create a New Break in Toast Web</b></span></span></a></h2>
+<ol><li>In Toast Web, navigate to <b><i>Employees </i></b>&gt; <strong><em>Timesheet management </em></strong>&gt; <strong><em>Break types</em></strong>.</li><li>Select the<i><b> + Add </b></i>button to create a new break.</li><li>Add the following information for the new break:<br/><br/><ul><li>Give the break a <strong><em>Name</em></strong>.</li><li>Check the box in the <strong><em>Active?</em></strong> column to activate it.</li><li>Select the break <strong><em>Type</em></strong> (paid breaks will continue to pay wages while the employee is on a break while unpaid breaks will pause wage accumulation until the break is over).</li><li>Enter the <strong><em>Duration</em></strong> in minutes of the break.</li><li>For restaurants part of a multi-location group, select the <strong><em>Target</em></strong> and <b><i>Owner<strong><em>.</em></strong></i></b> <br/><br/></li></ul>
+</li><li><strong><em>Save</em></strong> and <strong><em>publish </em></strong>your changes.</li></ol>
+<p>All breaks default to not being enforced by Toast. If you need to prevent your staff from clocking in before the minimum amount of time has passed, select the name of the break to open up the break settings, and then toggle the <b>Enforce Minimum Time </b>setting to<b> <em>Enabled</em></b>. <strong><em>Save</em></strong> and <strong><em>publish</em></strong> your changes.<br/><br/><br/> </p>
+<h2><b><a id="Advanced" name="Advanced"><span style="color: #ff4c00;"><span style="font-size: 20px;">Track Missed Breaks and Acknowledge Breaks in Toast Web</span></span></a></b></h2>
+<p>You can choose to track whether or not an employee has taken a specific break. For example, if you require that an employee take a 30-minute unpaid meal break for every 6 hours of work, and that break must be taken within the first 5 hours of the shift, you can track and report on whether or not that employee has taken that break.<br/> </p>
+<ol><li>Navigate to the break in question (<em><strong>Employees &gt; Timesheet management &gt; Break types</strong></em>) and select the break by name to open up additional settings.</li><li>In the <strong>Advanced Properties</strong> section, locate <b>Track Missed Breaks</b> and select <b><i>Yes, missed breaks for the defined time interval are automatically added to </i></b><em><strong>the "Break Entries" report</strong></em>. </li><li>Now enter the <em><strong>Tracked Break Interval</strong></em>. This is the time span in which a break must be taken. For example, if you enter "5" hours, if an employee doesn't clock out for a break every 5 hours, it'll be noted on the <a href="https://central.toasttab.com/s/article/Break-Adherence-Reporting" target="_blank">Break Adherence report</a> and the <a href="#Reporting">Break Entries report</a>.</li><li>The <em><strong>Employee Break Acknowledgement</strong></em> setting can be used to require employees who have missed a required break to answer a question. This allows you to track the reason the employee missed the break. For example, this allows you to track if the employee voluntarily chose to skip the break or if the break was not made available to the employee. Learn more in the <a href="#CustomMessage">section below</a>.</li></ol>
+<ul style="margin-left: 80px;"><li>If this is enabled, employees will see a message when they clock back in from a break, depending on if they <strong>observed</strong> the break as required or <strong>missed</strong> the break. The default language for the acknowledgment questions is:
+<ul><li><strong>Observed break: </strong>Welcome back! Did your employer ask you to take this break?</li><li><strong>Missed break:</strong> It appears that you did not take a [Break Name] of at least [XX-Break Duration] minutes between [XX:XX AM] and [XX:XX AM]. Did you voluntarily skip your [Break Name] during this time?</li></ul>
+</li></ul>
+<p>For a closer look into tracking missed breaks and break acknowledgement, check out the <a href="https://doc.toasttab.com/doc/platformguide/adminEnablingMissedBreakTracking.html" target="_blank">platform guide</a>.<br/> </p>
+<p><br/> </p>
+<h3><a id="CustomMessage" name="CustomMessage"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Customize Your Break Acknowledgement Messages in Toast Web</span></span></h3>
+<p>Our system offers some default language for the break acknowledgment questions as described above, but also offers the ability to customize the language to meet individual customer needs.<br/><br/>To edit the question an employee will see regarding break acknowledgment:<br/> </p>
+<ol><li>Navigate to <b><i>Employees </i></b>&gt; <strong><em>Timesheet management </em></strong>&gt; <strong><em>Break types</em></strong></li><li>Select a break to edit.</li><li>Scroll to <strong>Advanced Properties</strong>. First, <strong>Track Missed Breaks</strong> must be set to <em><strong>Yes</strong></em> and second, <strong>Employee Break Acknowledgement</strong> must be set to <em><strong>Enabled</strong></em>. Without picking these settings, the break acknowledgment messages cannot be customized.</li><li>Once these settings are selected, two new settings will appear at the bottom: <strong>Override Observed Break Text</strong> and <strong>Override Missed Break Text</strong>.</li><li>Once you select <em><strong>Yes</strong></em> for either break acknowledgment message, a text box will appear and allow you to customize the message an employee will see in either situation. This message appears to an employee after they are returning from their break.</li><li>To view either default message that Toast will display, hover over the icon to the right of the <strong>No</strong> option.</li><li><em><strong>Save</strong></em> and <em><strong>publish</strong></em> after any changes are made.</li></ol>
+<p> </p>
+<p><br/> </p>
+<h2><a id="Reporting" name="Reporting"><span style="color: #ff4c00;"><span style="font-size: 20px;"><b>Reporting</b></span></span></a></h2>
+<p>Break reporting can be located by navigating to <em><strong>Employees</strong></em> &gt; <em><strong>Related reports</strong></em> &gt;<em><strong> Break entries</strong></em>.</p>
+<p>The report can be sorted from all columns. Select the <em><strong>Taken</strong></em> or <em><strong>Audit Response </strong></em>columns to filter whether or not a break was taken and if the employee was asked to go on break. </p>
+<p>Other things of note regarding the Break Entries report:<br/> </p>
+<ul><li><strong>Audit Responses </strong>with a <em><strong>No</strong></em> will have a red triangle icon to visually highlight them. </li><li><strong>Missed</strong> breaks will be grayed out.</li><li><strong>Taken</strong> breaks will be in black. </li><li>For missed breaks, the start time is calculated based on the latest possible time the break could have been taken (according to the time set in the<strong> Tracked Break Interval</strong> field). </li></ul>
+<p>For a deeper dive into break reporting, check out the <a href="https://doc.toasttab.com/doc/platformguide/adminViewingBreaksInLaborReports.html" target="_blank">platform guide</a>.</p>
+<p><br/><br/> </p>
+<h2><a id="Permisssion" name="Permisssion"><span style="color: #ff4c00;"><span style="font-size: 20px;"><b>End Breaks Early Permission</b></span></span></a></h2>
+<p>All employees automatically have access to take breaks in Toast. The permission related to employee breaks is for overriding breaks that enforce a minimum time. Ensure the <strong>3.15 End Breaks Early</strong> permission is enabled for any job/employee who needs to end mandatory breaks before the minimum required time. For more information, check out the <a href="https://central.toasttab.com/s/article/Access-Permissions-Reference#adminManagerAccessPermissions" target="_blank">Permissions Reference Guide</a>. <br/><br/><br/> </p>
+<div id=""><em>This content is for informational purposes and is not intended as legal, tax, HR, or any other professional advice. Please contact an attorney or other professional for advice.</em></div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Add Details to Kitchen Tickets - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Adding-Due-Times-Ticket-Counts-and-Payment-Status-to-Kitchen-Tickets" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to add due time, ticket count, and payment status to your printed kitchen tickets."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Adding-Due-Times-Ticket-Counts-and-Payment-Status-to-Kitchen-Tickets English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Order-Management All-POS---Location-Operations-Order-Management-Item-Routing---Prep-Stations User-Guide kitchen-tickets prep-stations count delivery takeout future-release Displaying-server footer customers coworkers breakfast restaurants view-layout Service-mode fast-casual Scheduled
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Add Details to Kitchen Tickets</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to add due time, ticket count, and payment status to your printed kitchen tickets.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p>When the items in an order get sent to several different prep stations, it may help to show each station what the total count of tickets is for the order, and what items are included on each ticket. In addition, when takeout and delivery orders are placed, it may help the kitchen when order due times are printed on the kitchen ticket.</p>
+<p> </p>
+<p><a id="top" name="top"><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></a></p>
+<ul><li><a href="#adding_due_times" target="_self">Add Due Times to Kitchen Tickets</a></li><li><a href="#adding_ticket_count" target="_self">Add a Count of Tickets to Printed Kitchen Tickets</a></li><li><a href="#AddPayStatus" target="_self">Add Payment Status to Kitchen Tickets (Takeout and Delivery Only)</a></li><li><a href="#guestname" target="_self">Add Guest Name to Printed Kitchen Tickets</a></li><li><a href="#additional-resources" target="_self">Additional Resources</a></li></ul>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> These options are only available for printed tickets at this time. Tickets on a KDS with an order due time will be coming in a future release. </p>
+<p> </p>
+<h2><span style="font-size: 20px;"><strong><a id="adding_due_times" name="adding_due_times"><span style="color: #ff4c00;">Add Due Times to Kitchen Tickets</span></a></strong></span></h2>
+<p>To add due times to the footer of your kitchen tickets, follow the steps below:</p>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <em><strong>Kitchen</strong></em> &gt; <em><strong>Printers, tickets, &amp; KDS devices</strong></em> &gt; <em><strong>Kitchen</strong></em>.</li><li>Scroll down to the <strong>Printed Tickets</strong> section and locate the <strong>Ticket Footer </strong>setting.</li><li>Here you can choose to enable tickets to include a <strong>Scheduled Order Due Time<em> </em></strong>for your <strong>Prep Station</strong><em>, </em><strong>Expediter</strong>, or both.</li><li><strong><em>Save</em></strong> and <strong><em>publish</em></strong> your changes.</li></ol>
+<p>Tickets with due times displayed will look like this: <br/> </p>
+<p><img alt="sample kitchen ticket with due times" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AoFe&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000007z47A" style="width: 228px;height: 226px;"/><div class="image-description">📷 Image: sample kitchen ticket with due times</div></p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> This only works for printed tickets at this time. Tickets on a KDS with an order due time will be coming in a future release. <br/> </p>
+<p><br/> </p>
+<h2><span style="font-size: 20px;"><strong><a id="adding_ticket_count" name="adding_ticket_count"><span style="color: #ff4c00;">Add a Count of Tickets to Printed Kitchen Tickets</span></a></strong></span></h2>
+<p>Numbered kitchen tickets assist restaurants by allowing them to keep track of all items in a single order. This ensures their customers receive all parts in their order.</p>
+<p><br/>In fast casual or quick-service restaurants, a single order may include multiple items on different tickets. Numbers in the ticket footer help you keep track of all printed tickets related to that order.<br/> </p>
+<p><img alt="tickets with counts in the footer (1 of 3, 2 of 3, etc.)" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AoFe&amp;feoid=00N3c000006fwBw&amp;refid=0EMC0000000AgPr" style="width: 551px;height: 179px;"/><div class="image-description">📷 Image: tickets with counts in the footer (1 of 3, 2 of 3, etc.)</div></p>
+<p><br/>Numbering the items on an order and adding them to the footer of kitchen tickets helps the kitchen (and expo) ensure no items are missing from a single order. </p>
+<p>For example: In a breakfast cafe, a customer may order multiple breakfast sandwiches to go for themself and their coworkers. If the care configures kitchen tickets to print individual tickets for every item in the order and includes a count of tickets as well, they can use the tickets to label which sandwich belongs to which coworker.<br/><br/><img alt="three breakfast sandwiches wrapped in tinfoil with individual tickets printed on them (1 of 3, 2 of 3, 3 of 3)" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AoFe&amp;feoid=00N3c000006fwBw&amp;refid=0EMC0000000AgPw" style="width: 812px;height: 356px;"/><div class="image-description">📷 Image: three breakfast sandwiches wrapped in tinfoil with individual tickets printed on them (1 of 3, 2 of 3, 3 of 3)</div><br/> </p>
+<p>To add item numbers and total counts for an order to the footer of your kitchen tickets:</p>
+<ol><li>First, ensure that your tickets are configured to print individual tickets for each item. Learn more in this Toast Central article, <a href="https://central.toasttab.com/s/article/KDS-for-Tapas-Restaurants-Individual-tickets-per-item-1492745820294" target="_blank">Configure KDS for Individual Tickets per Item</a>.</li><li>Then, navigate to <em><strong>Kitchen</strong></em> &gt; <em><strong>Printers, tickets, &amp; KDS devices</strong></em> &gt; <em><strong>Kitchen</strong></em>.</li><li>Scroll down to the <strong>Printed Tickets</strong> section and locate the <strong>Ticket Footer </strong>setting.</li><li>Here you can choose to enable tickets to include a <strong>Count of Tickets<em> </em></strong>for your <strong>Prep Station</strong><em>, </em><strong>Expediter</strong>, or both.</li><li><strong><em>Save</em></strong> and <strong><em>publish</em></strong> your changes.</li></ol>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> This only works for printed tickets at this time. Tickets on a KDS with an order ticket count will be coming in a future release. <br/><br/><br/> </p>
+<h2><span style="font-size: 20px;"><strong><a id="AddPayStatus" name="AddPayStatus"><span style="color: #ff4c00;">Add Payment Status to Kitchen Tickets (Takeout and Delivery Only)</span></a></strong></span></h2>
+<ol><li>Navigate to <em><strong>Kitchen</strong></em> &gt; <em><strong>Printers, tickets, &amp; KDS devices</strong></em> &gt; <em><strong>Kitchen</strong></em>.</li><li>Scroll down to the <strong>Printed Tickets</strong> section and locate the <strong>Ticket Footer </strong>setting.</li><li>Here you can choose to enable tickets to include <strong>Payment Status (Takeout and Delivery only)<em> </em></strong>for your<em> </em><strong>Expediter</strong>.</li><li><strong><em>Save</em></strong> and <strong><em>publish</em></strong> your changes.</li></ol>
+<div> </div>
+<div style="margin-left: 40px;"><img alt='Ticket example with "Payment Required" at the bottom' src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AoFe&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000003xKZC" style="width: 267px;height: 289px;"/><div class="image-description">📷 Image: Ticket example with "Payment Required" at the bottom</div><span style="color: #ff4c00;"></span></div>
+<div> </div>
+<div><span style="color: #ff4c00;">Note: </span>This only works for printed tickets at this time. Tickets on a KDS with an order ticket count will be coming in a future release. <br/> </div>
+<div></div>
+<div id=""> </div>
+<h2><a id="guestname" target="_blank"><span style="color: #ff4c00;font-size: 20px;"><strong>Add Guest Name to Printed Kitchen Tickets</strong></span></a></h2>
+<div>To show your customer's name in bold at the top of printed expediter tickets, follow these steps:</div>
+<div> </div>
+<div>
+<ol><li>Navigate to <em><strong>Kitchen</strong></em> &gt; <em><strong>Printers, tickets, &amp; KDS devices </strong></em>&gt; <em><strong>Kitchen</strong></em>.</li><li>Scroll down to the <strong>Expediter</strong> section and locate the <strong>Show Guest Name in Bold on Expediter Tickets</strong> setting.</li><li>Select <em><strong>Yes, print guest name in bold on top of expediter tickets</strong></em>.</li><li><em><strong>Save</strong></em> and <em><strong>publish</strong></em> your changes. </li></ol>
+<p> </p>
+<p>In order for tickets to be sent to an expediter printer, you must define the prep station screens that send tickets on to the expediter screen on the <em><strong>Kitchen</strong></em> &gt; <em><strong>Kitchen stations</strong></em> &gt;<em><strong> Prep stations</strong></em> page.</p>
+<p> </p>
+</div>
+<div></div>
+<div> </div>
+<h2><span style="color: #ff4c00;"><a id="additional-resources" style="color: #ff4c00;" target="_blank"><strong>Additional Resources</strong></a></span></h2>
+<div>
+<ul><li><a href="https://central.toasttab.com/s/article/Why-Aren-t-Server-Names-Showing-on-Kitchen-Tickets" target="_blank">Display Server Names on Kitchen Tickets</a>: Learn how to configure your kitchen tickets to display server names. Displaying server names on kitchen tickets is a feature only supported in <strong>Table Service</strong> mode and when tickets are on dynamic view layout.</li><li><a href="https://central.toasttab.com/s/article/Item-Fire-by-Prep-Time" target="_blank" title="Configure Item Fire by Prep Time">Configure Item Fire by Prep Time</a>: Learn how to configure your individual menu items to be sent to your kitchen based on their prep time.</li></ul>
+<p> </p>
+</div>
+<div> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

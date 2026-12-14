@@ -1,0 +1,8 @@
+{
+    "EventBuses": [
+        {
+            "Name": "default",
+            "Arn": "arn:aws:events:us-east-1:509852961276:event-bus/default"
+        }
+    ]
+}

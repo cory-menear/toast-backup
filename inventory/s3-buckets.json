@@ -1,0 +1,43 @@
+{
+    "Buckets": [
+        {
+            "Name": "amazon-connect-207e2853a832",
+            "CreationDate": "2025-10-20T16:26:06+00:00",
+            "BucketArn": "arn:aws:s3:::amazon-connect-207e2853a832"
+        },
+        {
+            "Name": "cdk-hnb659fds-assets-509852961276-us-west-2",
+            "CreationDate": "2026-05-18T20:37:53+00:00",
+            "BucketArn": "arn:aws:s3:::cdk-hnb659fds-assets-509852961276-us-west-2"
+        },
+        {
+            "Name": "cf-templates-14juehf3hnvqz-us-west-2",
+            "CreationDate": "2026-05-18T20:34:13+00:00",
+            "BucketArn": "arn:aws:s3:::cf-templates-14juehf3hnvqz-us-west-2"
+        },
+        {
+            "Name": "toast-configurations",
+            "CreationDate": "2025-11-18T18:03:10+00:00",
+            "BucketArn": "arn:aws:s3:::toast-configurations"
+        },
+        {
+            "Name": "toastsandbox-kb",
+            "CreationDate": "2025-10-20T19:45:48+00:00",
+            "BucketArn": "arn:aws:s3:::toastsandbox-kb"
+        },
+        {
+            "Name": "toastweb-demo",
+            "CreationDate": "2025-10-24T16:55:31+00:00",
+            "BucketArn": "arn:aws:s3:::toastweb-demo"
+        },
+        {
+            "Name": "zapnetdatastack-kbsourcebucketf3d74ac4-qrxiellwzof0",
+            "CreationDate": "2026-05-20T18:24:56+00:00",
+            "BucketArn": "arn:aws:s3:::zapnetdatastack-kbsourcebucketf3d74ac4-qrxiellwzof0"
+        }
+    ],
+    "Owner": {
+        "ID": "8ae5c9a40b08499a49a51616a82ccfe00851fec8434b8e4febe954f68abc321b"
+    },
+    "Prefix": null
+}

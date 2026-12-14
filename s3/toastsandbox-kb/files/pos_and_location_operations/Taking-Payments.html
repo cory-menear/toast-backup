@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Take Payments on the POS - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Taking-Payments" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to take payments on your POS, including cash, credit cards, prepaid credit cards, gift cards, and other payment options."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Taking-Payments English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Payments All-POS---Location-Operations-Payments-Payment-Methods Configuration User-Guide Toast-Web gift-cards alternative-payment checks selecting receipts guests balance Fast-Processing restaurant-configuration advertisements purchases
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Take Payments on the POS</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to take payments on your POS, including cash, credit cards, prepaid credit cards, gift cards, and other payment options.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><em>Looking for a live training experience with a Toast Training Expert? Sign up for a live Toast Classroom session to help you set-up and get started with Front of House! Select the button below to sign up.</em><br/> </p>
+<p style="text-align: center;"><a href="https://toasttab.zoom.us/webinar/register/2017219438986/WN_NSMi-9vARDa0UrvA1GWEow" style="display: inline-block;padding: 11px 24px 13px;font-size: 16px;margin: 0 0.3em 0.3em 0;border-radius: 8px;text-decoration: none;font-weight: 600;color: #ffffff;background-color: #ff4c00;text-align: center;transition: all 0.2s;" target="_blank">Toast Classroom - Front of House</a></p>
+<p>   </p>
+<p><a id="Top" name="Top"></a> <span style="font-size: 18px;"><span style="color: #ff4c00;">In this Article:</span></span></p>
+<ul><li><a href="#Cash_Payment">Take Cash Payments</a></li><li><a href="#Credit_Card_Payment">Take Credit Card/ Debit Payments</a></li><li><a href="#Gift_Card_Payment">Take Gift Card Payments</a></li><li><a href="#Prepaid_Credit_Card">Take Prepaid Credit Card Payments</a></li><li><a href="#Samsung_Pay">Take Mobile Wallet Payments (Apple Pay, Google Pay, Samsung Pay)</a></li><li><a href="#Other_Payment_Options">Take Other Payment Options / Types</a></li><li><a href="#Split_Checks_Using_Different_Forms_of_Payment">Split Checks</a></li><li><a href="#configuringpaymentoptions">Configure Payment Options</a></li><li><a href="#troubleshoot_payments" target="_self">Troubleshoot Payments</a></li><li><a href="#Remove-disable-guest-receipt-advertisements" target="_self">Disable Guest Receipt Advertisements</a><br/> </li></ul>
+<h2><a id="Cash_Payment" name="Cash_Payment"><span style="color: #ff4c00;"><span style="font-size: 20px;"><b>Take Cash Payments</b></span></span></a></h2>
+<p> </p>
+<div style="margin-left: 40px;"></div>
+<p style="text-align: center;"><br/><span style="font-size: 14px;">How to take cash payments on the POS.</span><br/> </p>
+<ol><li>Navigate to the check for which you want to process a cash payment.</li><li>Select the <em><strong>Pay ($) </strong></em>or<strong></strong><em><strong> Fast cash (Fast $$)</strong></em> button.<br/><ul><li>To enable the Fash cash (Fast $$) button, login to Toast Web and navigate to<strong> <em>Front of House &gt; Quick orde</em><em>r.</em></strong> Then, toggle the <strong>Fast cash button</strong> setting to the <em><strong>On</strong></em> position. Learn more here, <a href="https://central.toasttab.com/s/article/Cash-Payments-Configuration#Fast_Cash_Button:~:text=the%20POS.-,Enable%20the%20Fast%20Cash%20Button,-Fast%20cash%20will" target="_blank">Configure Cash Payments</a>.</li></ul>
+</li><li>On the <strong>payment</strong> screen, you can enter a cash payment in a few ways:<br/><ul><li>Use the keypad to enter the amount of cash given by the customer, and then select the <em><strong>Cash</strong></em> button. You could also select <strong><em>Cash</em></strong> first and <em>then</em> enter the amount of cash.</li><li>Select one of the<strong> quick cash </strong>options on the right of the number keypad. In the example below, you can pick from $21, $25, or $30. The quick cash buttons are always based on the balance due. Learn more here, <a href="https://central.toasttab.com/s/article/Cash-Payments-Configuration#Fast_Cash_Button:~:text=Back%20to%20top-,Use%20Quick%20Cash%20Buttons%20on%20the%20POS,-Quick%20cash%20buttons" target="_blank">Configure Cash Payments</a>.<br/> </li></ul>
+</li></ol>
+<div style="margin-left: 40px;"><img alt="payment screen with payment options on the right and fast cash values next to the keypad" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDwV&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gWBa" style="width: 382px;height: 249px;"/><div class="image-description">📷 Image: payment screen with payment options on the right and fast cash values next to the keypad</div><span style="font-size: 16px;"> </span></div>
+<p><br/><br/> </p>
+<h2><a id="Credit_Card_Payment" name="Credit_Card_Payment"><span style="color: #ff4c00;"><span style="font-size: 20px;"><b>Take Credit Card / Debit Payments</b></span></span></a></h2>
+<p> </p>
+<div style="margin-left: 40px;"></div>
+<div style="text-align: center;"><br/><span style="font-size: 14px;">How to take a card payment on the POS.</span><br/> </div>
+<ol><li>
+<div>Navigate to the check for which you want to process a credit card payment. </div>
+</li><li>
+<div>Select <em><strong>Pay ($). </strong></em></div>
+</li><li>
+<div>Swipe/insert the card or select <em><strong>Card</strong></em> to key in the card information. </div>
+</li><li>
+<div>If you're keying in information, select<i style="font-size: 16px;"><b> </b></i><em><strong>Key in card number</strong></em> and fill in the information. A prompt for zip code will appear next. This will help in reducing the risk of a chargeback. </div>
+</li><li>
+<div>Depending on your restaurant configuration, guests can either select the tip and receipt options on the device, or a standard receipt will print. <br/> </div>
+</li></ol>
+<p><span style="color: #ff4c00;">Note: </span>Toast recommends cleaning your card readers every month to ensure successful functionality when swiping cards. <br/> </p>
+<p><br/> </p>
+<h2><a id="Gift_Card_Payment" name="Gift_Card_Payment"><span style="color: #ff4c00;"><span style="font-size: 20px;"><b>Take Gift Card Payments</b></span></span></a></h2>
+<p> </p>
+<div style="margin-left: 40px;"><br/> </div>
+<p style="text-align: center;"><span style="font-size: 14px;">How to take gift cards and alternate payment types on the POS.</span><br/> </p>
+<ol><li>
+<div>Navigate to the check for which you want to process a gift card payment. </div>
+</li><li>
+<div>Select <em><strong>Pay ($)</strong></em> from the ordering screen. </div>
+</li><li>
+<div>On the <strong>payments</strong> screen, select the <em><strong>Gift card </strong></em>payment method button on the right-hand side. </div>
+</li><li>
+<div>On the <strong>Enter Gift Card Number</strong> window, you can key in the number or swipe the card with the card reader. Similarly, selecting <em><strong>Scan</strong></em> will activate the front-facing camera on the tablet to read the QR code on the gift card (if applicable). </div>
+</li><li>You will see a confirmation screen for the gift card payment detailing the available balance on the card, amount to charge, and the amount that will be remaining after the charge is processed. If this looks accurate, select <em><strong>Charge</strong></em>. </li><li>
+<div>When the payment is complete, select the <em><strong>Receipt Type</strong></em> to close the order.</div>
+</li></ol>
+<p><br/>You can adjust your gift card settings in Toast Web, including the option to allow guests to tip with a gift card, accepting gift cards as payment for gift card purchases, and allowing gift cards to be discounted. Learn more in the <strong>Adjust Your Gift Card Settings</strong> section of this Toast Central article, <a href="https://central.toasttab.com/s/article/getting-started-with-toast-gift-cards" target="_blank">Get Started With Toast Gift Cards</a>.<br/> </p>
+<p><br/> </p>
+<h2><a id="Prepaid_Credit_Card" name="Prepaid_Credit_Card"><span style="font-size: 20px;"><span style="color: #ff4c00;"><b>Take Prepaid Credit Card Payments</b></span></span></a></h2>
+<p>Prepaid credit cards, such as Visa gift cards, can be used as payment in the Toast POS system. In some ways, prepaid credit cards are similar to traditional credit cards:<br/> </p>
+<ul><li>Prepaid credit cards are branded and supported by major credit card processing networks.</li><li>You can select <strong><i>Credit</i></strong> and swipe or enter a prepaid credit card to accept it as a form of payment.</li></ul>
+<p><br/>Prepaid credit cards have a limited available balance and each purchase deducts money from that balance. As a result, you need to be aware of the following processing differences. <br/> </p>
+<p>If you apply a prepaid credit card to a guest's check that has less available value than the total due, the Toast POS system performs a partial authorization. A screen will show that there are insufficient funds on the card and there will be a prompt to <b><i>Pay Remaining Balance</i></b>.<br/> </p>
+<p><img alt="Balance Remaining pop-up. This partial payment is complete. Please pay the remaining balance listed below." src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDwV&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gWHT" style="width: 585px;height: 199px;"/><div class="image-description">📷 Image: Balance Remaining pop-up. This partial payment is complete. Please pay the remaining balance listed below.</div><br/><br/><span style="color: #ff4c00;">Note:</span><b> </b>If the available credit on a traditional credit card is less than the amount of the check, that card is declined. The guest must provide some other form(s) of payment for the check. <br/> </p>
+<p>After all the funds are deducted from a prepaid credit card, no additional amounts are authorized. For example, if a tip adjustment exceeds the available balance on a prepaid credit card, the card provider will not pay the additional tip amount. Additionally, prepaid cards often cannot have money added back onto them, so they cannot process a voided payment or refund. In this case, you may have to refund a customer in cash or through another payment method.<br/><br/><br/> </p>
+<h2><a id="samsung_pay" name="samsung_pay"><span style="font-size: 20px;"><span style="color: #ff4c00;"><b>Take Mobile Wallet Payments (Apple Pay, Google Pay, Samsung Pay)</b></span></span></a></h2>
+<p>Using Apple Pay, Google Pay, and Samsung Pay with Toast is simple and requires no additional setup. These payments are accepted on Toast Go® 2, Toast Go® 3, and Toast Tap® (on-counter or direct-attach).<br/> </p>
+<p>These mobile wallet payments are <strong>not</strong> accepted on Toast Go® 1 and the Toast tablet (POS), because these devices use Magtek eDynamo, which does not support Near Field Communications required to read mobile wallets.<br/> </p>
+<p>Want to learn more about Toast Tap™? Check out these resources:</p>
+<ul><li>
+<div><a href="https://central.toasttab.com/s/article/Toast-Tap-On-Counter-Installation-Guide" target="_blank">Toast Tap™ (On-Counter) Installation Guide</a></div>
+</li><li>
+<div><a href="https://central.toasttab.com/s/article/Toast-Tap-Direct-Attach-Installation-Guide" target="_blank">Toast Tap™ (Direct-Attach) Installation Guide</a></div>
+</li></ul>
+<p><br/><br/> </p>
+<h2><a id="Other_Payment_Options" name="Other_Payment_Options"><span style="font-size: 20px;"><span style="color: #ff4c00;"><b>Take Other Payment Options / Types</b></span></span></a></h2>
+<p>Toast can support an unlimited number of additional and alternative payment options (non-cash/non-credit) to be accepted by your restaurant. Popular options include third-party order &amp; delivery sites like GrubHub and Eat24, coupon and deal sites like Groupon and LivingSocial, and paper gift certificates. Learn more about setting up alternative payment options in the <a href="https://toast.lightning.force.com/articles/Knowledge/Setting-Up-Other-Payment-Options" target="_blank">Set Up Other Payment Options</a> article.<br/> </p>
+<p>Here is how you apply <strong>other payment</strong> types to a check:<br/> </p>
+<ol><li>Navigate to the check you'd like to process an alternative payment for.</li><li>Select the <i><b>Pay ($) </b></i>button.</li><li>From the <strong>payment</strong><i><b> </b></i>screen,<i><b> </b></i>select<i><b> Other payments.</b></i><br/> <br/><img alt="POS payment screen showing" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDwV&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gWIg" style="width: 399px;height: 316px;"/><div class="image-description">📷 Image: POS payment screen showing</div><br/> </li><li>Select an <em><strong>alternative payment type </strong></em>from the list that appears, and then select <strong><em>Done</em></strong>. The list of options available will depend on what has been configured in Toast Web. This could include things like deposit redemption, paper gift certificates, and more.</li><li>Depending on your restaurant configuration, guests can either select the tip and receipt options on the device, or a standard receipt will print.</li></ol>
+<p><br/><br/> </p>
+<h2><b><a id="Split_Checks_Using_Different_Forms_of_Payment" name="Split_Checks_Using_Different_Forms_of_Payment"><span style="color: #ff4c00;"><span style="font-size: 20px;">Split Checks </span></span></a></b></h2>
+<p>To learn how to split checks, check out this article: <a href="https://central.toasttab.com/s/article/Splitting-Checks-by-Item-1492811097734" target="_blank">Split Checks on the POS</a>.<br/><br/></p>
+<p> </p>
+<h2><a id="configuringpaymentoptions" name="configuringpaymentoptions"><strong><span style="font-size: 20px;"><span style="color: #ff4c00;">Configure Payment Options</span></span></strong></a></h2>
+<p>Payment options are configured in Toast Web on the <strong>Payment options </strong>page (<em><strong>Payments</strong></em> &gt; <em><strong>Payment options</strong></em> &gt; <em><strong>Payment methods</strong></em>). Learn more in this Toast Central article: <a href="https://central.toasttab.com/s/article/Configuring-Payment-Options" target="_blank">Configure Payment Options</a>.<br/><br/></p>
+<p> </p>
+<h2><span style="font-size: 20px;color: #ff4c00;"><strong><a id="troubleshoot_payments" target="_blank"></a>Troubleshoot Payments</strong></span></h2>
+<p>If your terminal isn't accepting payments, this may be caused by having Fast Processing enabled. You can disable this mode by navigating to <strong>Payments</strong> &gt; <strong>Payment Options</strong>; if Fast Processing is enabled, change this option to <em><strong>Yes, Offline Mode</strong></em>, then be sure to <em><strong>Save</strong></em> and <em><strong>Publish your changes</strong></em>.</p>
+<p> </p>
+<p>If that doesn't work, ensure your terminal's wifi is off by following these steps:</p>
+<ol><li>Swipe the screen up and select the <em><strong>circle icon</strong></em>.</li><li>Select <em><strong>Settings</strong></em>.</li><li>Select <em><strong>Network and Internet</strong></em>.</li><li>Toggle wifi off.</li><li>Toggle <em><strong>Internet USB-C</strong></em> on.</li></ol>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><a id="Remove-disable-guest-receipt-advertisements" target="_blank"><strong><span style="color: #ff4c00;">Disable Guest Receipt Advertisements</span></strong></a></h2>
+<p>If you wish to disable advertisements that are on the bottom of your guest receipts, please contact <a href="https://central.toasttab.com/s/article/How-can-I-contact-support-in-the-Toast-app-1492809778919" target="_blank">Customer Care</a> so we may assist you further.</p>
+<p> </p>
+<p></p>
+<p> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Configure and Use Card Pre-Authorization - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Card-Pre-Authorization-Configuration-Device-Setup" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Credit card pre-authorization allows waitstaff to swipe a card on a guest&#x27;s order, save their bar tab, and verify the validity of the guest&#x27;s bank account."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Card-Pre-Authorization-Configuration-Device-Setup English en_US United-States POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Payments All-POS---Location-Operations-Payments-Credit-Card-Processing User-Guide pre-authorization Toast-Loyalty POS payment-card checks tabs accounts transaction cardholder Service-Disruption acceptance insufficient points-earned declared-outage slow-internet authorization
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Configure and Use Card Pre-Authorization</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Credit card pre-authorization allows waitstaff to swipe a card on a guest&#x27;s order, save their bar tab, and verify the validity of the guest&#x27;s bank account.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <table border="0" style="width: 100.061%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;border-color: #fce8e5;width: 100.061%;">
+<p>Toast has implemented a change for all customers, where guests’ cards with smart chips (i.e. Europay/Mastercard/Visa [EMV]) will need to be dipped or tapped for running bar tabs instead of swiping magnetic strips. </p>
+<p> </p>
+<p>To save time, we recommend dipping instead of tapping when initiating a bar tab. Dipping will automatically populate the cardholder’s name as the tab name. However, tapping will not, due to limitations set by the card networks. If you choose to tap, the tab name will need to be manually updated to avoid confusion or potential disputes.  </p>
+<p> </p>
+<p>Turn EMV on for all terminals to ensure that this dip/tap functionality will be automatically accepted on all running bar tabs once the functionality is available. Setup takes 30 seconds with these step-by-step instructions: <a href="https://central.toasttab.com/s/article/EMV-FAQ#Enable" target="_blank">EMV Payments FAQ</a>. Your staff will be informed on their displays, but be sure to let them know of this change in advance. </p>
+<p> </p>
+<p>Dip/tap tabs are not yet available for dual reader setups (including some guest-facing displays). Until that functionality is added, you will still need to pre- authorize on your Magnetic Stripe Readers (MSR) as a swipe when using a dual reader setup.</p>
+</td></tr></tbody></table>
+<p><br/>For frequently asked questions about pre-authorization, refer to the article <a href="https://central.toasttab.com/s/article/Card-Pre-Authorization-FAQs?r=680&amp;ui-knowledge-components-aura-actions.KnowledgeArticleVersionCreateDraftFromOnlineAction.createDraftFromOnlineArticle=1" target="_blank">Card Pre-Authorization FAQ</a>.<br/><br/>To learn more about how Toast defines pre-authorization, how it relates to your POS system, and how it benefits bars and nightclubs, check out our <a href="https://pos.toasttab.com/blog/what-is-preauthorization" target="_blank">Tech Tips blog post here</a>.<br/> </p>
+<p><a id="top" name="top"><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></a></p>
+<ul><li><a href="#beenfits">Benefits of Pre-Authorization</a></li><li><a href="#Configuration">Set Up Pre-Authorization </a></li><li><a href="#using_preauthorized_card_for_payment">Use a Pre-Authorized Card for Payment</a></li><li><a href="#partial_payments">Partial Payments</a></li><li><a href="#adding_tip_to_saved_credit_transaction">Add a Tip to a Saved CC Transaction</a></li><li><a href="#closing_a_check_with_saved_cc">Close a Check with a Saved CC to Another Form of Payment</a></li><li><a href="#looking_up_preauthorized_tab">Look Up a Pre-Authorized Tab</a></li><li><a href="#delayed">Delayed Pre-Authorization </a></li><li><a href="#loyalty_and_preauth" target="_self" title="Using Pre-Authorization with Toast Loyalty">Using Pre-Authorization with Toast Loyalty</a></li></ul>
+<h2><span style="font-size: 20px;"><a id="beenfits" name="beenfits"></a><b><span style="color: #ff4c00;">Benefits of Pre-Authorization </span></b></span></h2>
+<table border="0" style="width: 100%;background-color: #ffa788;"><tbody><tr><td colspan="1" rowspan="1" style="width: 98.0692%;">Pre-Authorization is not currently available in Canada, Ireland and the UK. </td></tr></tbody></table>
+<ul></ul>
+<ul><li><font face="arial, helvetica, sans-serif">With pre-authorization, the card information is saved so that card doesn't have to be present to close a check that has been pre-authorized. The pre-authorized card will be available as a form of payment labeled <em><b>Saved CC</b> </em>on the payment screen.</font></li><li><font face="arial, helvetica, sans-serif">Pre-authorizing cards start a tab for the cardholder, allowing tabs to be looked up by a cardholder’s name or by re-swiping their card.</font></li><li><font face="arial, helvetica, sans-serif">A check with a pre-authorized (<em><strong>Saved CC</strong></em>) can be closed without taking the card at the end of the transaction.</font></li></ul>
+<p><br/><br/> </p>
+<h2><span style="font-size: 20px;"><a id="Configuration" name="Configuration"></a><b><span style="color: #ff4c00;">Set Up Pre-Authorization</span></b></span></h2>
+<p>Turning on pre-authorization takes a few simple steps:<br/> </p>
+<ol><li>In <a href="http://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <strong><em>Payments </em></strong>&gt; <strong><em>Payment methods</em></strong> &gt;<strong><em> Payment options</em></strong>.</li><li>Scroll to the <strong>Credit</strong><b> </b>section. Select <em><strong>Yes</strong></em> to<i> <b>Enable Credit Card Pre-Authorization</b>.</i> This allows pre-authorization to be turned on for any of your Toast terminals/handhelds. </li><li>Set the <i><b>Minimum Pre-Authorization Amount</b>. </i>This is the amount that gets pre-authorized when the check’s total is less than this minimum or does not contain any items. The amount must be greater than $.01. This is a global setting that cannot be changed for individual devices.  
+<ol><li><span style="color: #ff4c00;">Note:</span><b><i> </i></b>If a guest has enough funds for the pre-authorization, but does not have enough funds to complete the transaction, the order will be declined at close-out. You can reduce the chance of this happening by raising your minimum pre-authorization amount. If a guest has insufficient funds for the preauthorization itself, then the order should be declined outright.</li></ol>
+</li><li>Enable pre-authorization on your Toast terminals. This means that all cards swiped on the order screen while in Quick Order or Table Service modes will be pre-authorized.</li></ol>
+<div>
+<div>
+<p> </p>
+<p>Taking a card directly on the <b>Order Screen</b> will result in the following:</p>
+<ul><li>The payment card will be pre-authorized as a valid form of payment and will ensure that sufficient funds are available to cover the pre-authorized amount.</li><li>The card will be securely kept in Toast to be used as a form of payment when closing the check from the payment screen.</li><li>A tab will be created using the name and payment card information of the cardholder.</li></ul>
+<p> </p>
+<ol><li>From the main menu on the POS, navigate to <em><strong>Setup</strong></em> &gt; <i><b>Device Setup.</b></i></li><li>Scroll to <i><b>Payment Processing</b></i>. For the <strong>Credit Card Pre-Authorization </strong>setting, choose <b>Yes</b>. </li></ol>
+<p> </p>
+<p>When using Table Service and Quick Order mode, accepting a card on the order screen with <strong><em>pre-authorization turned off</em></strong><strong> </strong>will take the card as the form of payment, and the card will be charged. Cards can only be pre-authorized by acceptance on the order screen<strong>.</strong> Acceptance of the payment screen will charge the card as the form of payment.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><span style="font-size: 20px;"><a id="using_preauthorized_card_for_payment" name="using_preauthorized_card_for_payment"></a><b><span style="color: #ff4c00;">Use a Pre-Authorized Card for Payment</span></b></span></h2>
+<p>Pre-authorization occurs directly on the order screen by taking a card on an order with or without items/balance due. Cards with smart chips will need to be dipped or tapped on EMV-enabled readers; cards without them can be swiped. We recommend dipping over tapping smart chip cards to avoid manual name entry and speed up the tab process. Once a card is taken, an indicator highlighted in green labeled <em><strong>Pre-authorized </strong></em>will appear on the check. If a check doesn't contain the <strong>Pre-authorized</strong> indicator, it means that the check does not contain a saved CC that has been pre-authorized. The example below is from a Toast Go® 2. <br/> </p>
+<p style="margin-left: 40px;"><img alt="Example of  Preauthorization Banner on Check" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOH7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NIUv" style="width: 280px;height: 360px;"/><div class="image-description">📷 Image: Example of  Preauthorization Banner on Check</div><br/> </p>
+<p>The banner will not show if the balance of the check is $0 <em>and</em> the check is in <strong>Paid </strong>or <strong>Closed</strong> status.<br/><br/>If a card is fraudulent, expired, has insufficient funds, or the account has been canceled or closed, you'll see an error message pop-up that says "Pre-Authorization Failure. Unable to pre-authorize this card. Please try another card."<br/><br/>On the payment screen, a check with a pre-authorized card will have a button labeled <strong>Saved CC</strong>. Just like any other form of payment, this button is used to close out the check using the pre-authorized card. The card does not need to be present since the payment card information has been saved from being used on this check. <br/> </p>
+<p style="margin-left: 40px;"><img alt="Saved Card Button used to close out the check using the pre-authorized card" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOH7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gXy9" style="width: 428px;height: 284px;"/><div class="image-description">📷 Image: Saved Card Button used to close out the check using the pre-authorized card</div></p>
+<p><br/>Like any check, a check that contains a pre-authorized card remains in <strong>Open Checks</strong> until it is paid for, regardless of the form of payment used to close the check. <br/><br/>If the saved payment card is used as the form of payment on the check and you don't have digital receipts enabled, it moves to <strong>Paid Checks</strong><em> </em>so a tip can be added before it is closed out.<br/><br/><br/> </p>
+<h2><a id="partial_payments" name="partial_payments"></a><span style="font-size: 20px;"><b><span style="color: #ff4c00;">Partial Payments</span></b></span></h2>
+<p>To use a saved payment card to pay for a portion of a check, enter the amount desired into the <b>Amount Tendered</b> text field and then select <i><b>Saved CC</b></i>.</p>
+<p style="margin-left: 40px;"> </p>
+<p style="margin-left: 40px;"><img alt="Amount Tendered Text Field" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOH7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gXyT" style="width: 464px;height: 213px;"/><div class="image-description">📷 Image: Amount Tendered Text Field</div></p>
+<p><br/>A pop-up will appear to confirm that the charge made to the saved payment card is less than the balance of the check. <br/><br/>The remaining balance can be closed to any form of payment, including cash, another payment card, gift cards, house accounts, etc.<br/><br/><br/> </p>
+<h3><span style="font-size: 20px;"><a id="adding_tip_to_saved_credit_transaction" name="adding_tip_to_saved_credit_transaction"></a><b><span style="color: #ff4c00;">Add a Tip to a Saved CC Transaction</span></b></span></h3>
+<p>This workflow is the same as adding a tip to any payment card transaction. Highlight the card payment and enter the tip amount into the <strong>Tip</strong> text field. Select <em><strong>Update</strong></em>. Close the check completely by selecting <em><strong>Close</strong></em>.  </p>
+</div>
+<p style="margin-left: 40px;"> </p>
+<p><img alt="Sample Payment Screen with Payment Method (card), Tip Amount, Update Selection/Button" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOH7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gXyd" style="width: 813px;height: 233px;"/><div class="image-description">📷 Image: Sample Payment Screen with Payment Method (card), Tip Amount, Update Selection/Button</div></p>
+<p>​<br/><br/> </p>
+<h2><a id="closing_a_check_with_saved_cc" name="closing_a_check_with_saved_cc"></a><span style="color: #ff4c00;"><strong>Close a Check with a Saved CC to Another Form of Payment</strong></span></h2>
+<p>On a check that contains a saved CC, simply select <em><strong>Pay</strong></em> to view the Payment screen and choose the form of payment desired to close the check. Not using the saved CC will <strong>not</strong> impact the cardholder’s account. </p>
+<p><br/></p>
+<p> </p>
+<h2><a id="looking_up_preauthorized_tab" name="looking_up_preauthorized_tab"></a><span style="color: #ff4c00;"><strong>Look Up a Pre-Authorized Tab</strong></span></h2>
+<p>Looking up a tab that contains a pre-authorized payment card is the same workflow used to look up a tab that was obtained by reading the card — using the <strong>Tab</strong> button on the order screen. Select the magnifying glass on the payment terminal to search for checks.<br/><br/>You can swipe the payment card when prompted, then choose the tab that’s associated with the pre-authorized card. <br/><br/><br/> </p>
+<h2><span style="font-size: 20px;"><a id="delayed" name="delayed"></a><b><span style="color: #ff4c00;">Delayed Pre-Authorization</span></b></span></h2>
+<p>Toast has introduced new messaging to indicate that a pre-authorization request on the POS is processing, and the server can choose to cancel the payment/workflow. This would be in the case of payment processors, slow internet, or other issues that delay an authorization but don't put the POS into a declared outage (learn more: <a href="https://central.toasttab.com/s/service-disruption-resource-center" target="_blank">Service Disruption Resource Center</a>). A new, updated message will persist at the bottom of the screen until the pre-authorization is successful or the user cancels payment via a button.<br/> </p>
+<p><img alt="Card pre-authorizing message from the Order Screen" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOH7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gXz2" style="width: 526px;height: 281px;"/><div class="image-description">📷 Image: Card pre-authorizing message from the Order Screen</div></p>
+<h2><a id="loyalty_and_preauth" target="_blank"><span style="color: #ff4c00;"><strong>Using Pre-Authorization with Toast Loyalty</strong></span></a></h2>
+<p>When a guest uses a credit card linked to their loyalty account during a pre-authorization transaction, Toast will apply their account to the order. An accrual ("add value") will be logged at the time of pre-authorization. When the payment is saved and the new amount is applied to the payment, Toast will record a "void add value" and a new "add value" to recalculate points earned. </p>
+<p> </p>
+</div>
+<div> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

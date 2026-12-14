@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Outages and Disruptions: Use Toast During a Service Disruption - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Offline-Mode-Overview-1492794307880" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn the troubleshooting steps to take if your system is offline due to internet service, local connections, or a Toast service disruption."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Offline-Mode-Overview-1492794307880 English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Service-Management All-POS---Location-Operations-Service-Management-Offline-Mode Troubleshooting offline-mode online-orders network-connectivity service-disruption credit-card payments pay-period server-assignment transactions signed-receipts PCI-compliance restaurants pre-authorization authorizations troubleshooting instructions
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Outages and Disruptions: Use Toast During a Service Disruption</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn the troubleshooting steps to take if your system is offline due to internet service, local connections, or a Toast service disruption.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><span style="font-size: 18px;"><span style="color: #ff4c00;">In this Article:</span></span></p>
+<ul><li><a href="#isp">Internet Service Provider (ISP) Disruption Banners</a></li><li><a href="#network">Network Disruption Banners</a></li><li><a href="#toast">Toast Service Disruption Banners</a></li><li><a href="#messaging">Service Disruption Messaging on the POS</a></li><li><a href="#postoutage">Post-Outage Experience for Payments</a>
+<ul><li><a href="#paymentselectionscreen">Payment Selection Screen</a></li><li><a href="#paymentterminal">Payment Terminal</a></li><li><a href="#paymentselectionscreen">Close Out Screen</a></li></ul>
+</li><li><a href="#FAQ">Frequently Asked Questions</a>
+<ul><li><a href="#faq1">Help! My auto-fire device isn't working. What do I do?</a></li><li><a href="#faq2">Our network connection has been restored, but my device is still in Offline Mode. What do I do?</a></li><li><a href="#faq3">What should I do about any online orders that came in while I was in Offline Mode?</a></li><li><a href="#faq4">How is employee payroll affected in Offline Mode?</a></li><li><a href="#faq5">Is there a risk in taking credit card payments during a service disruption?</a></li><li><a href="#faq6">What if my system is set to auto-capture payments during Offline Mode?</a></li><li><a href="#faq7">Does pre-authorization work in Offline Mode?</a></li><li><a href="#KDSoffline">How does my KDS work during Offline Mode?</a></li><li><a href="#faq8">How can I figure out what Toast can and cannot do in Offline Mode?</a></li><li><a href="#offline_payment_didnt_process_after_service_restoration">What should I do if an offline payment transaction did not go through after the internet was restored, and can Toast run an offline payment again if it didn't go through?</a></li><li><a href="#service_disruption_q12" target="_self">Why do some orders not process during offline mode?</a></li><li><a href="#service_disruption_q13" target="_self">Can unsynced payments still process after two days?</a></li></ul>
+</li><li><a href="#additional-resources">Additional Resources</a></li></ul>
+<p> </p>
+<p style="text-align: center;"><strong><a id="top" name="top"></a>If you see one of these banners at the top of your Toast device, don't panic! Your Point of Sale (POS) is experiencing a service disruption and has entered Offline Mode. You can check </strong><a href="http://status.toasttab.com" target="_blank"><strong>http://status.toasttab.com</strong></a> <strong> to see Toast's service status and help diagnose the root of your issue.</strong><br/><br/> </p>
+<table style="width: 750px;"><tbody><tr><td colspan="1" rowspan="1" style="text-align: center;width: 50px;background-color: #fce8e5;"><img alt="toast-now.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005f7u4" style="width: 32px;height: 32px;"/><div class="image-description">📷 Image: toast-now.png</div></td><td colspan="1" rowspan="1" style="background-color: #fce8e5;">Select a banner below for customized Offline Mode instructions and troubleshooting steps.</td></tr></tbody></table>
+<p> </p>
+<h2><span style="font-size: 20px;"><a id="isp" name="isp"></a><strong><span style="color: #ff4c00;">Internet Service Provider (ISP) Disruption Banners</span></strong></span></h2>
+<p><a href="https://central.toasttab.com/s/article/Offline-Mode-Using-Toast-During-a-ISP-Outage" target="_blank"><img alt="No Internet Connection Terminal Notification/Banner" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005f4s5" style="width: 717px;height: 56px;"/><div class="image-description">📷 Image: No Internet Connection Terminal Notification/Banner</div><br/><br/><img alt="No Internet Connect Terminal Notification/Banner" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005f2cZ" style="width: 322px;height: 51px;"/><div class="image-description">📷 Image: No Internet Connect Terminal Notification/Banner</div></a><br/><br/><br/> </p>
+<h2><span style="font-size: 20px;"><a id="network" name="network"></a><strong><span style="color: #ff4c00;">Network Disruption Banners</span></strong></span></h2>
+<p><a href="https://central.toasttab.com/s/article/Offline-Mode-Using-Toast-During-a-Local-Network-Outage" target="_blank"><img alt="No Network Connect Terminal Notification/Banner" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005f4rR" style="width: 831px;height: 61px;"/><div class="image-description">📷 Image: No Network Connect Terminal Notification/Banner</div></a><br/><br/><a href="https://central.toasttab.com/s/article/Offline-Mode-Using-Toast-During-a-Local-Network-Outage" target="_blank"><img alt="No Network Connection Terminal Notification/Banner" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005f2cj" style="width: 305px;height: 48px;"/><div class="image-description">📷 Image: No Network Connection Terminal Notification/Banner</div></a><br/><br/><br/> </p>
+<h2><span style="font-size: 20px;"><a id="toast" name="toast"></a> <strong><span style="color: #ff4c00;">Toast Service Disruption Banners</span></strong></span></h2>
+<p><a href="https://central.toasttab.com/s/article/Offline-Mode-Using-Toast-During-a-Toast-Server-Outage" target="_blank"><img alt="Toast Service Disruption Terminal Notification/Banner" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005f2ct" style="width: 825px;height: 64px;"/><div class="image-description">📷 Image: Toast Service Disruption Terminal Notification/Banner</div></a><br/><br/><a href="https://central.toasttab.com/s/article/Offline-Mode-Using-Toast-During-a-Toast-Server-Outage" target="_blank"><img alt="Toast Service Disruption Terminal Notification/Banner" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005f2d3" style="width: 298px;height: 44px;"/><div class="image-description">📷 Image: Toast Service Disruption Terminal Notification/Banner</div></a><br/><br/>You can continue using Toast (with some limitations) during Offline Mode. For a <strong>shorter, quicker reference</strong> of this info, use the <a href="https://central.toasttab.com/s/article/Offline-Mode-Procedures-and-Checklist" target="_blank">printable </a><a href="https://central.toasttab.com/s/article/Offline-Mode-Procedures-and-Checklist" target="_blank">Offline Mode Procedures &amp; Checklist</a>. Please also check out our <a href="#FAQ">FAQ</a> and <a href="#additional-resources">Additional Resources</a> below.<br/><br/><strong><em>If you experience any reduced functionality in Toast's services, </em></strong><a href="https://status.toasttab.com/" target="_blank"><strong><em>view Toast's operational status</em></strong></a> <strong><em>and subscribe to system updates through phone or email.</em></strong><br/><br/><br/> </p>
+<h2><strong><a id="messaging" name="messaging"><span style="font-size: 20px;"><span style="color: #ff4c00;">Service Disruption Messaging on POS</span></span></a></strong></h2>
+<p>In the event of an outage, you'll see messaging that adds contextual information throughout the POS workflows to help you understand what functionality is limited during Offline Mode and what to do and not do.<br/><br/><strong>Customized instructions for a service disruption</strong> - These are instructions for what to do and not do while in an outage with specific information customized based on the Toast products your restaurant uses. See the example below.<br/> </p>
+<p><img alt="POS pop-up: No Network Connection (with instructions for what to do and not do)" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000006575G" style="width: 343px;height: 239px;"/><div class="image-description">📷 Image: POS pop-up: No Network Connection (with instructions for what to do and not do)</div></p>
+<p> </p>
+<ul><li>Information in <span style="color: #16a085;"><strong>green</strong></span> = What you can continue to do in Offline Mode</li><li>Information in <span style="color: #f1c40f;"><strong>yellow</strong></span> = Specific information based on what Toast products you have in your restaurant</li><li>Information in <span style="color: #e74c3c;"><strong>red</strong></span> = What you should not do in Offline Mode</li></ul>
+<div><br/>Select <em><strong>Got it</strong></em> to dismiss the message, or select <em><strong>Troubleshoot</strong></em> if it's a network or ISP-related disruption. If you select <em><strong>Troubleshoot</strong></em>, you'll be given customized troubleshooting instructions for your convenience.</div>
+<div style="margin-left: 40px;"> </div>
+<div>If you're experiencing a Toast service disruption, you'll see a <em><strong>See details</strong></em> button to learn more.<br/> </div>
+<p><strong>Table Service Screen - </strong>This alert tells you that table availability and state may not be current. This is due to the table status not syncing between devices when devices are in Offline Mode. See the example of a yellow banner below.</p>
+<p> </p>
+<p><img alt="Table Service Mode with a Yellow Banner at the Top" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NRHc" style="width: 540px;height: 236px;"/><div class="image-description">📷 Image: Table Service Mode with a Yellow Banner at the Top</div></p>
+<p> </p>
+<p><strong>Check Started on Another Device (Order Screens and Payment Terminals) - </strong>On the Order Screen and in the Payment Terminal, a static alert will appear just below the order navigation bar if the order was started on another device. This alert signals that you're updating a check that was created on another device. We encourage you to update the check from the device that you started the order from during Offline Mode, in order to avoid re-syncing issues upon reconnection. <br/><br/><strong>Terminal View"</strong></p>
+<p> </p>
+<p><strong></strong><img alt="Order Screen showing Yellow Banner at the Top" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NRHh" style="width: 742px;height: 125px;float: left;"/><div class="image-description">📷 Image: Order Screen showing Yellow Banner at the Top</div></p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p><strong>Toast Go® handheld View:</strong></p>
+<p> </p>
+<p><img alt="Order Screen on Toast Go® 2showing Yellow Banner at the Top" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NRHm" style="width: 285px;height: 244px;"/><div class="image-description">📷 Image: Order Screen on Toast Go® 2showing Yellow Banner at the Top</div></p>
+<p><br/>The image above also describes the in-line message to inform the users about orders placed on other channels, such as kiosks or online orders. In this case, it's referring to orders placed online.<br/><br/><strong></strong></p>
+<p><strong>Server Assignment Unavailable -</strong> Server assignment is also unavailable while a device is experiencing a disruption. You must wait until your device is back online to assign servers again. A pop-up will appear on your terminal to notify you of this if you attempt to make a server assignment while offline. </p>
+<div style="margin-left: 40px;"> </div>
+<p><strong>Changing a Server - </strong>There is new offline messaging in the change server workflow alerting the user that the clocked-in status of servers may not be current. This is because servers may clock in or out on a different device than the one the user is using and that information can’t be synced between devices while they’re in Offline Mode. See the example below.<br/> </p>
+<p><img alt="Change Server Tab with Offline Message and Yellow Banner (No Internet Connection)" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NRIL" style="width: 558px;height: 157px;float: left;"/><div class="image-description">📷 Image: Change Server Tab with Offline Message and Yellow Banner (No Internet Connection)</div></p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p><strong>Customer Lookup Unavailable - </strong>This alert clarifies that a server can’t look up customers if they are in Offline Mode.  A server can only add a new customer until they are back online. See the example below.</p>
+<div style="margin-left: 40px;"> </div>
+<div><img alt="Outage Banner on Customer Information Screen and Text at the Top that says: Customer lookup is not available when offline." height="177" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NRIV" width="577"/><div class="image-description">📷 Image: Outage Banner on Customer Information Screen and Text at the Top that says: Customer lookup is not available when offline.</div></div>
+<p><br/><br/> </p>
+<h2><span style="font-size: 20px;"><strong><a id="postoutage" name="postoutage"><span style="color: #ff4c00;">Post-Outage Experience for Payments </span></a></strong></span></h2>
+<h3><span style="font-size: 18px;"><a id="paymentselectionscreen" name="paymentselectionscreen"><span style="color: #ff4c00;">Payment Selection Screen</span></a></span></h3>
+<p>Toast has features on the payment selection screen of a given check on the POS to help you better understand the status of a payment post-outage, as shown below:<br/> </p>
+<ul><li>There's a header at the top of the check to call attention to an open check with a declined payment.</li><li>A payment status flag is displayed at the top left of the applied payment in the check.</li><li>A blue <em><strong>BACKGROUNDED PAYMENT</strong></em> flag is shown at the top right of the applied payment, indicating this payment was taken while your Toast platform was experiencing a disruption. </li></ul>
+<div style="margin-left: 40px;"> <br/><img alt="Sample of Payment Screen showing Backgrounded Payment" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NRIf" style="width: 315px;height: 292px;"/><div class="image-description">📷 Image: Sample of Payment Screen showing Backgrounded Payment</div></div>
+<p><br/><br/> </p>
+<h3><a id="paymentterminal" name="paymentterminal"></a> <span style="font-size: 18px;"><span style="color: #ff4c00;">Payment Terminal</span></span></h3>
+<p>After an outage, employees can now view all failed and pending payments at the top of the<strong> Payment Terminal </strong>screen to provide greater visibility for failed and pending payments. These failed payments are grouped and pinned to the top of the screen post-outage.<br/><br/>You'll see a dotted red line to separate failed payments and pending payments related to PCI from the rest of the checks. You'll see a red warning icon on all pending and failed payments due to PCI compliance, as shown below. <br/> </p>
+<p><img alt="Payment Terminal Screen showing Failed Payments above a Red dotted line" height="208" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NRIk" width="615"/><div class="image-description">📷 Image: Payment Terminal Screen showing Failed Payments above a Red dotted line</div></p>
+<p><br/>There will be a grey Icon and label for all pending payments post-outage unrelated to PCI issues. Employees can filter for pending payments in the Payment Terminal.<br/><br/><br/> </p>
+<h3><a id="closeout" name="closeout"><span style="color: #ff4c00;"><span style="font-size: 18px;">Close Out Screen</span></span></a></h3>
+<p>Additionally, Toast has added a line next to <em><strong>closed checks</strong></em> on the <strong>Close Out Day</strong> screen that indicates a blocked payment within the closed checks for the day.  <br/><br/><br/> </p>
+<h2><a id="FAQ" name="FAQ"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Frequently Asked Questions</span></span></strong></h2>
+<h3><span style="color: #ff4c00;"><a id="faq1" name="faq1" style="color: #ff4c00;">Help! My auto-fire device isn't working. What do I do</a>?</span></h3>
+<p style="margin-left: 40px;">Check out this article: <a href="https://central.toasttab.com/s/article/Troubleshooting-your-Autofire-Device" target="_blank">Troubleshoot Your Auto-fire Device</a></p>
+<p style="margin-left: 40px;"> </p>
+<h3><span style="color: #ff4c00;"><a id="faq2" name="faq2" style="color: #ff4c00;">Our network connection has been restored, but my device is still in Offline Mode. What do I do?</a></span></h3>
+<p style="margin-left: 40px;">If you know your device is back online, but it's not reconnecting to the Toast cloud, try closing the Toast app and reopening it. Enter your passcode and Offline Mode functionality, and the banner should disappear.</p>
+<p style="margin-left: 40px;"> </p>
+<p style="padding-left: 40px;">For power outages:</p>
+<ul><li style="list-style-type: none;">
+<ul><li>Power cycle your Toast router by unplugging it from power and reconnecting after two minutes.</li><li>Check attached printers: turn the printer off, press the feed button, and then turn it back on while holding the button to generate a test receipt.</li><li>Ensure Ethernet cable connections are tight and functional. Replace cables if intermittent connections occur.</li><li>On your POS device, force stop the Toast app, clear your cache (not storage), and restart the device.</li></ul>
+</li></ul>
+<p style="margin-left: 40px;"> </p>
+<h3><span style="color: #ff4c00;"><a id="faq3" name="faq3" style="color: #ff4c00;">What should I do about any online orders that came in while I was in Offline Mode?</a></span></h3>
+<div style="margin-left: 40px;">When service is restored and Toast devices come back online, any online orders that came in during Offline Mode will show up on the <strong>Previous Checks</strong>, <strong>Payment Terminal</strong>, and <strong>Pending Orders</strong> screens. However, you may notice that they are shaded in red and cannot be closed.<br/><br/>Navigate to the Pending Orders mode and select an order. Select the <em><strong>Approve</strong></em> button and then either void or process the order. This might depend on the order's timing, your current situation, and/or what the guest wants to do. You will always need to approve these orders, even when an auto-fire device is enabled. This is to prevent an influx of possibly outdated orders that would all be sent to your back of the house when coming back online.</div>
+<div style="margin-left: 40px;"> </div>
+<div style="margin-left: 40px;"><span style="color: #ff4c00;">Note: </span>To ensure proper data synchronization, use the same server or device for all offline transactions until connectivity is restored.<br/><br/><img alt="Pending Orders Screen with Approve Button in the top right corner." src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CgZl&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005d5D8" style="width: 337px;height: 109px;"/><div class="image-description">📷 Image: Pending Orders Screen with Approve Button in the top right corner.</div><br/> </div>
+<h3><span style="color: #ff4c00;"><a id="faq4" name="faq4" style="color: #ff4c00;">How is employee payroll affected in Offline Mode?</a></span></h3>
+<div style="margin-left: 40px;">Toast strongly advises you to not attempt to process employee payroll while in Offline Mode. Toast recommends waiting until you're back online to process payroll so all pieces of time entry and tip data have synced from the POS to the cloud and then to Toast Payroll.<br/><br/>The only exception to this would be if your system went offline after a pay period ended and all time entries and tips from the pay period have synced, in which case you may decide to process payroll for that pay period. <br/><br/>We recommend that after any Toast device goes into Offline Mode, time entries and tip amounts from that offline time period are double-checked for accuracy before an associated payroll is posted. To learn more about employee payroll during an outage check out this Toast Central article, <a href="https://central.toasttab.com/s/article/Toast-Payroll-Outage" target="_blank">Outages and Disruptions: Toast Payroll</a>.</div>
+<div style="margin-left: 40px;"> </div>
+<h3><span style="color: #ff4c00;"><a id="faq5" name="faq5" style="color: #ff4c00;">Is there a risk in taking credit card payments during a service disruption?</a></span></h3>
+<ul><li>Credit card payments cannot be authorized until the internet connection is restored. This means that it is possible for a payment that was taken during Offline Mode to be denied when your system goes back online.</li><li>You are responsible for any declined, expired, or disputed payments while operating in Offline Mode.</li><li>It is best practice to verify the cardholder's name and card expiration date, especially when you are offline.</li><li>You can swipe a credit card and use EMV (chip) in Offline Mode. Toast does not recommend manually recording card numbers and later entering them as a Card Not Present (CNP) transaction. If that is necessary, remember you <strong>must have the CVV number to retroactively process payment,</strong> and you are required to protect the cardholder's data to remain PCI compliant (see <a href="https://central.toasttab.com/s/article/What-is-PCI-Compliance" target="_blank">PCI Compliance Overview</a>).</li><li>Payment authorizations may no longer be valid if too much time has elapsed (as determined by the card networks, not Toast) from the time the transaction occurred. This can be as early as 24 hours after the transaction date in some cases. After this period, the authorization may expire, causing the payment to be declined, resulting in a loss to the restaurant unless it is able to recoup the amount from the guest. Toast recommends that restaurants resolve any network connectivity issues that may interfere with capturing payments as soon as possible, to prevent this, or use a cellular backup stick to avoid declined payments because of expired authorizations. </li><li>If this is a concern for you, you can disable or set a threshold for credit card transactions during Offline Mode. For instructions, see this article: <a href="https://central.toasttab.com/s/article/Offline-Mode-Processing-Credit-Card-Payments#Configuring_Background_Processing_Settings" target="_blank">Outages and Disruptions: Set up Payment Processing for Disruptions and Outages</a>.</li><li>Use only one device per employee/server to handle orders and payments to reduce syncing issues.</li><li>Obtain signed receipts from customers for all offline transactions as backup proof.</li><li>Keep merchant copies of signed receipts as additional records.</li><li>Avoid unplugging Ethernet cables or rebooting the router while offline.</li></ul>
+<p> </p>
+<h3><span style="color: #ff4c00;"><a id="faq6" name="faq6" style="color: #ff4c00;">What if my system is set to auto-capture payments during Offline Mode?</a> </span><span style="font-size: 18px;"><font color="#ff4c00"> </font></span></h3>
+<p style="margin-left: 40px;"><font color="#ff4c00"><span style="color: #000000;">If you're in Offline Mode and your system is set to </span></font><a href="https://central.toasttab.com/s/article/Close-Out-Day-Z-Report-Auto-Capture#Toast_Auto_Capture" target="_blank"><span style="color: #2980b9;">auto-capture payments</span></a> <font color="#ff4c00"><span style="color: #000000;">overnight, this is something you want to be mindful of. If the service disruption is network or ISP-related, then Toast will not be able to capture payments until the device comes online and Toast receives the stored transactions. If the service disruption is Toast-related, then the captures still get processed but there may be a delay of settlement timelines based on payment partner-related dependencies.</span></font></p>
+<p style="margin-left: 40px;"> </p>
+<h3><span style="color: #ff4c00;"><a id="faq7" name="faq7" style="color: #ff4c00;">Does pre-authorization work in Offline Mode? </a></span></h3>
+<div style="margin-left: 40px;"><font color="#ff4c00"><span style="color: #000000;">If Toast or your internet service provider goes offline, Toast is unable to communicate with credit card payment processors. This means that cards cannot be pre-authorized when Toast is in Offline Mode. However, if a card was pre-authorized before going into Offline Mode, the card information is preserved and can be used as a form of payment when connectivity returns. As with any credit card payment, if you close a check using a saved card in Offline Mode that was pre-authorized before going offline, it will be added to the queue and processed in the background after the device comes back online. See <a href="https://central.toasttab.com/s/article/Offline-Mode-Processing-Credit-Card-Payments" target="_blank">Set Up Payment Processing for Disruptions and Outages</a></span></font> <font color="#ff4c00"><span style="color: #000000;">for more information.</span></font></div>
+<div style="margin-left: 40px;"> </div>
+<div style="margin-left: 40px;"><font color="#ff4c00"><span style="color: #000000;">Pending card payments will only be lost if terminal storage is cleared or the device is completely logged out. Ensure the device remains logged in and storage data is intact during troubleshooting.</span></font></div>
+<div style="margin-left: 40px;"> </div>
+<h3><span style="color: #ff4c00;"><a id="KDSoffline" name="KDSoffline" style="color: #ff4c00;">How does my KDS work during Offline Mode?</a></span></h3>
+<p style="margin-left: 40px;">In the event of a Toast or network outage, your Kitchen Display System (KDS) can be used to receive in-store orders. To learn more, check out this Toast Central article: <a href="https://central.toasttab.com/s/article/KDS-During-Offline-Mode" target="_blank" title="KDS During Disruptions or Outages">KDS During Disruptions or Outages</a>.</p>
+<p style="margin-left: 40px;"> </p>
+<h3><span style="color: #ff4c00;"><a id="faq8" name="faq8" style="color: #ff4c00;">How can I figure out what Toast can and cannot do in Offline Mode?</a></span></h3>
+<div style="margin-left: 40px;">Use our <a href="https://central.toasttab.com/s/article/Offline-Mode-Training-Guide" target="_blank">Offline Mode: Training Guide</a>. This is best used when your restaurant is not in Offline Mode. Use this to help train your management and staff and prepare for the event of Offline Mode.</div>
+<div style="margin-left: 40px;"> </div>
+<h3><a id="offline_payment_didnt_process_after_service_restoration" name="offline_payment_didnt_process_after_service_restoration"></a><span style="color: #ff4c00;">What should I do if an offline payment transaction did not go through after the internet was restored, and can Toast run an offline payment again if it didn't go through?</span></h3>
+<div style="margin-left: 40px;">Toast cannot proceed with any type of credit request while there are still "Authorized" payments. You must wait for these payments to be completed, either by being successfully processed or by being denied. In case they are not processed, Toast can proceed with a credit request, as long as you have a receipt for this transaction with the guest's signature.</div>
+<div style="margin-left: 40px;"><br/>This delay in processing can impact your sales reports until your network connection is restored and credit card payments can be processed. </div>
+<div style="margin-left: 40px;"> </div>
+<div> </div>
+<div>
+<h3><span style="color: #ff4c00;"><a id="service_disruption_q12" target="_blank"></a>Why do some orders not process during offline mode?</span></h3>
+<p style="padding-left: 40px;">During offline mode, Toast processes payments differently. Some orders might appear processed but cannot be completed until connectivity is restored. This depends on the local device's storage and synchronization ability.</p>
+<p> </p>
+<h3><span style="color: #ff4c00;"><a id="service_disruption_q13" target="_blank"></a>Can unsynced payments still process after two days?</span></h3>
+<p style="padding-left: 40px;">If payments remain unsynced after two days of restored connectivity, they are unlikely to sync. Ensure backup receipts are available for reconciliation.</p>
+</div>
+<div style="margin-left: 40px;"> </div>
+<div style="margin-left: 40px;"> </div>
+<div><br/></div>
+<div> </div>
+<h2><a id="additional-resources" name="additional-resources"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Additional Resources for Using Toast During a Service Disruption</span></span></strong></h2>
+<ul><li><a href="https://central.toasttab.com/s/article/Offline-Mode-Procedures-and-Checklist" target="_blank">Offline Mode: Procedures &amp; Checklist</a></li><li><a href="https://central.toasttab.com/s/article/Offline-Mode-Recovery-and-Coming-Back-Online" target="_blank">Offline Mode: Recovery and Coming Back Online</a></li><li><a href="https://central.toasttab.com/s/article/Online-Ordering-During-Offline-Mode" target="_blank">Online Ordering During Offline Mode</a></li><li><a href="https://central.toasttab.com/s/article/Toast-Delivery-Services-During-Offline-Mode" target="_blank">Toast Delivery Services During Offline Mode</a></li><li><a href="https://central.toasttab.com/s/article/DoorDash-Integration-During-Offline-Mode" target="_blank">DoorDash Integration During Offline Mode</a></li><li><a href="https://central.toasttab.com/s/article/Uber-Eats-Integration-During-Offline-Mode" target="_blank">Uber Eats Integration During Offline Mode</a></li><li><a href="https://central.toasttab.com/s/article/Order-Pay-During-Offline-Mode" target="_blank">Toast Mobile Order &amp; Pay® During Offline Mode</a></li><li><a href="https://central.toasttab.com/s/article/Offline-Mode-Training-Guide" target="_blank">Offline Mode: Training Guide</a></li></ul>
+<p><br/></p>
+<p> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

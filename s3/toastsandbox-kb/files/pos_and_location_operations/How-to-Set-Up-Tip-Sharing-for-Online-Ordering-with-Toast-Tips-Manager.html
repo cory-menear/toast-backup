@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Tips Manager and Online Ordering - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/How-to-Set-Up-Tip-Sharing-for-Online-Ordering-with-Toast-Tips-Manager" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Set up a generic online ordering employee and a set of tip rules so online ordering tips can be distributed to employees."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/How-to-Set-Up-Tip-Sharing-for-Online-Ordering-with-Toast-Tips-Manager English en_US United-States POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Employee-Management All-POS---Location-Operations-Employee-Management-Tips-Manager Configuration User-Guide online-ordering service-charges delivery select digital-receipts dining-option tax takeout management gratuities customizes restaurants check-owner reporting contributor
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Tips Manager and Online Ordering</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Set up a generic online ordering employee and a set of tip rules so online ordering tips can be distributed to employees.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;">
+<p><strong>First Steps</strong></p>
+<ul><li><a href="https://central.toasttab.com/s/article/Common-Tip-Policies" target="_blank">Plan Your Tip Pooling Policy</a> - start here</li><li><a href="https://central.toasttab.com/s/article/Getting-Started-with-Toast-Tips-Manager-How-to-Pool-Share-Tips" target="_blank">Get Started With Toast Tips Manager</a></li></ul>
+<p><strong>Next Steps</strong></p>
+<ul><li><a href="https://central.toasttab.com/s/article/Toast-Payroll-Tips-Manager-Setup" target="_blank">Toast Tips Manager With Toast Payroll</a> - <strong>required</strong> for users of Toast Payroll</li><li><a href="https://central.toasttab.com/s/article/Tips-Receipt-and-Tip-Policy-Preview" target="_blank">Toast Tips Manager and Reporting</a></li><li>This article</li></ul>
+<p><strong>Troubleshoot</strong></p>
+<ul><li><a href="https://central.toasttab.com/s/article/Toast-Tips-Manager-FAQ-s" target="_blank">Get Help With Toast Tips Manager</a></li><li><a href="https://share.vidyard.com/watch/Foa9e9z7YbDmVthqTy6UoQ?" target="_blank">Tips Manager On-Demand</a> (classroom video)</li><li><a href="https://toast.help/TipsManagerToastClassroom" target="_blank">Register For a Live Classroom</a></li></ul>
+</td></tr></tbody></table>
+<p> </p>
+<p><a id="top" name="top"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#basics">Tips Manager and Online Ordering Basics</a></li><li><a href="#create_job_employee">Create a Generic Online Ordering Job and Employee</a>
+<ul><li><a href="#create_job">Create a Generic Online Ordering Job</a></li><li><a href="#create_employee">Create a Generic Online Ordering Employee</a></li><li><a href="#assign">Assign the Employee to Online Orders</a></li></ul>
+</li><li><a href="#pool_setup">Online Ordering Pool Setup</a>
+<ul><li><a href="#default">Default Method</a></li><li><a href="#custom">Custom Method</a></li></ul>
+</li><li><a href="#oo_delivery">Service Charges for Online Ordering and Delivery</a></li><li><a href="#third_party">Third-Party Delivery Services</a></li></ul>
+<p> </p>
+<h2><a id="basics" name="basics"></a> <strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Tips Manager and Online Ordering Basics</span></span></strong></h2>
+<p>The federal government outlines tip pooling regulations in the <a href="https://www.dol.gov/agencies/whd/flsa" target="_blank">Fair Labor Standards Act (FLSA)</a>. State and local governments may have their own regulations too. Prior to setting up tip pools and/or shares for your restaurant within Toast Web, you should consult an HR professional and consider federal, state, and local laws when defining your restaurant's tip policy and distribution rules.<br/> </p>
+<p>With Toast Online Ordering, guests have the option to leave a tip when checking out. By setting up a generic online ordering server (a non-human employee), tips and gratuities collected through online ordering sales can be pooled with Toast Tips Manager to distribute back to clocked-in employees.<br/> </p>
+<p>If you have previously configured online ordering in Toast, it's still important to review these steps for best practices in setting up the product.<br/> </p>
+<p></p>
+<p> </p>
+<h2><a id="create_job_employee" name="create_job_employee"></a> <strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Create a Generic Online Ordering Job and Employee</span></span></strong></h2>
+<p> </p>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="text-align: center;width: 50px;"><img alt="Alert icon" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEW&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Np7h" style="width: 32px;height: 32px;"/><div class="image-description">📷 Image: Alert icon</div></td><td colspan="1" rowspan="1" style="background-color: #fce8e5;">
+<p>To successfully pool and/or share tips from online orders using Toast Tips Manager, follow this article all the way through the end of the <strong>Assign the Employee to Online Orders</strong> section. Then choose to either set up the default or custom online ordering pool.</p>
+</td></tr></tbody></table>
+<p> </p>
+<h3><a id="create_job" name="create_job"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">Create a Generic Online Ordering Job</span></span></h3>
+<p>To create a generic online ordering job, follow these steps:</p>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <b><i>Employees &gt;</i></b> <b><i>Employee management &gt;</i></b> <b><i>Jobs</i></b>.</li><li>Select <b><i>+ Add Job &gt;</i></b> <b><i>Create New Job</i></b>.</li><li>Enter the following information into the fields on the page:
+<ol><li><b>Job Title</b>: Online Ordering</li><li><b>Job Code</b>: Leave blank</li><li><b>Pay Basis</b>: Hourly</li><li><b>Default Pay</b>: Leave blank</li><li><b>Reporting</b>: Do not include hours and pay under this job in restaurant labor summary reporting</li><li><b>Tipped?</b>: Yes. This employee must enter cash tips at closing. </li><li><b>Cashier</b>: Yes</li><li><b>Driver</b>: No</li><li><b>Default User Permissions</b>: Check off the following permissions in addition to any others you would like to include: 
+<ol><li>1.2 Quick Order Mode</li><li>1.6 Apply Cash Payments</li><li>1.12 Shift Review Sales Data</li><li>3.12 Shift Review</li></ol>
+</li></ol>
+</li><li><b><i>Save</i></b> this new job.</li></ol>
+<p> </p>
+<p>Now that you have created your generic online ordering job let's create a generic employee for it. If you already have a generic online ordering employee, make sure it has the <strong>same</strong> online ordering job you just created before you continue.<br/> </p>
+<p><br/> </p>
+<h3><a id="create_employee" name="create_employee"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">Create a Generic Online Ordering Employee</span></span></h3>
+<p>To create a generic online ordering employee, follow these steps:</p>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <b><i>Employees &gt;</i></b> <b><i>Employees</i></b> <b><i>management &gt; Employees</i></b>.</li><li>Select <i><b>+ Add New Employee</b></i>.</li><li>Fill out the following fields:
+<ol><li><b>First name</b>: Online</li><li><b>Last name</b>: Ordering</li><li><b>POS access code</b>: Assign one that isn't being used by another employee</li><li><b>Jobs and pay</b>: Select the Online Ordering job title you just created. You can leave <strong>Pay</strong> blank.</li></ol>
+</li><li>Select <em><strong>+ </strong></em><b><i><em><strong>Add n</strong></em>ew job</i></b>. You do not need to save and publish when you create an employee.</li></ol>
+<p> </p>
+<p>Now that you have a generic employee assigned to a generic job, it's time to add them to your online ordering settings.<br/> </p>
+<p></p>
+<div> </div>
+<h2><strong><a id="assign" name="assign"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Assign the Employee to Online Orders</span></span></b></a></strong></h2>
+<p>Once you create both a job and an employee specific to online ordering, then we need to assign the employee to all online orders.</p>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <b><i>Takeout &amp; delivery &gt;</i></b> <i><b>Availability &gt;</b></i> <b><i>Online Ordering</i></b>.</li><li>Scroll down to <b><i>Server Selection </i></b>and select the Online Ordering employee you just created. <br/><br/><img alt="Online Order Server selection" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEW&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gNz7" style="width: 367px;height: 111px;"/><div class="image-description">📷 Image: Online Order Server selection</div></li><li><b><i>Save</i></b> your changes. They will be automatically published.</li></ol>
+<p> </p>
+<p>Our final step to setting up online ordering tip pooling will be to create the rule that distributes these tips.</p>
+<p> </p>
+<p></p>
+<div> </div>
+<h2><a id="pool_setup" name="pool_setup"></a> <strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Online Ordering Pool Setup</span></span></strong></h2>
+<p>Once you've set up your generic online ordering employee, job, and assignment, the last step is to create an online ordering pool. Navigate to <em><strong>Employees &gt; Payroll management &gt; Toast Tips Manager</strong></em>. You have two options at this point:<br/> </p>
+<ul><li>If you use in-house delivery drivers, self-contracted delivery drivers, or third-party online ordering/delivery (aside from Grubhub, UberEats, and DoorDash which are automatically excluded), use a <strong>custom</strong> setup.</li><li>If you'd like to split up online ordering tips and gratuities based on dining type (takeout and delivery), use a <strong>custom</strong> setup.</li><li>If you would like all tip and gratuity sources to be distributed as one, use the <strong>default</strong> setup.</li></ul>
+<p><br/></p>
+<div> </div>
+<h3><span style="font-size: 18px;"><a id="default" name="default"></a> <span style="color: #ff4c00;">Default Method</span></span></h3>
+<div>Default pools are a way to utilize your online ordering system to capture all tips collected through the generic employee.</div>
+<ol><li>To set up the default pool, select <em><strong>+ Create online order pool</strong></em> at the top.<br/><br/><img alt="Create online order pool - default method" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEW&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gO0o" style="width: 738px;height: 187px;"/><div class="image-description">📷 Image: Create online order pool - default method</div></li><li>After selecting this button, a pop-up explains that this method will separate the default job of <strong>Online Ordering and Salaried</strong> into separate jobs: <strong>Salaried</strong> and <strong>Online Ordering</strong>.
+<ol><li>If you have not set up any policies on this page yet, simply select <em><strong>Confirm</strong></em>.</li><li>This message is only relevant if you've already set up other tip pools first and you're setting up default online ordering second. If you're following the steps from <a href="https://central.toasttab.com/s/article/Getting-Started-with-Toast-Tips-Manager-How-to-Pool-Share-Tips" target="_blank">Get Started With Toast Tips Manager</a>, this message lets you know Toast is pulling any instances on online ordering contributions away from any other rules you created. This is part of the default method's function.<br/><br/><img alt="Add Online Ordering Rule pop up" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEW&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gO47" style="width: 348px;height: 194px;"/><div class="image-description">📷 Image: Add Online Ordering Rule pop up</div></li></ol>
+</li><li>The contributor's job is locked to <strong>Online Ordering</strong> so that all tips and gratuities collected from online order will be distributed to whichever recipient you choose.</li><li>Continue to set up the rest of the card. <a href="https://central.toasttab.com/s/article/Common-Tip-Policies" target="_blank">Plan Your Tip Pooling Policy</a> can assist you with the remaining options. Once you're finished, select <em><strong>Save</strong></em>.<br/><br/><img alt="Default online ordering pool example" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEW&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gO4g" style="width: 557px;height: 371px;"/><div class="image-description">📷 Image: Default online ordering pool example</div><br/><br/></li><li>If you'd like multiple default online ordering pools, select <em><strong>+ Add online ordering pool</strong></em> under the first defaulted pool. </li><li>If you decide to start over or use a custom pool instead, select <em><strong>Remove pool</strong></em> from the bottom of the card. The pop-up will indicate that the reverse of step 2 is being done.</li></ol>
+<div> </div>
+<p></p>
+<div> </div>
+<h3><a id="custom" name="custom"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">Custom Method</span></span></h3>
+<div>If you'd like to avoid a default contributor or you have special considerations, such as tips by dining type, create a custom online ordering pool.</div>
+<ol><li>Ignore/bypass the default pool. Do <strong>not</strong> select <em><strong>+ Create online ordering pool</strong></em>.</li><li>Create a new pool in the <strong>Custom pools</strong> section by selecting <em><strong>+ Add pool</strong></em>. We suggest naming it <strong>Custom Online Ordering Tip Pool</strong>.</li><li>Select the <em><strong>Online Ordering and Salaried</strong></em> job as the contributor. To set up the rest of the card's options, check out the <strong>Set Up a Tip Policy</strong> section of <a href="https://central.toasttab.com/s/article/Getting-Started-with-Toast-Tips-Manager-How-to-Pool-Share-Tips" target="_blank">Get Started With Toast Tips Manager</a>.</li><li>Once the card is finished, you may wish to use the <em><strong>Move up</strong></em> and <em><strong>Move down</strong></em> buttons to place this card appropriately. We recommend putting this card at the top of your policy, so all online ordering tips are considered in subsequent rules. See the <strong>Order of Operations</strong> section of <a href="https://central.toasttab.com/s/article/Getting-Started-with-Toast-Tips-Manager-How-to-Pool-Share-Tips" target="_blank">Get Started With Toast Tips Manager</a> for more details on the order of your cards.</li><li>Once you're finished, select <em><strong>Save</strong></em>.<br/><br/><img alt="Custom online ordering tip pool example" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEW&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gO6r" style="width: 557px;height: 371px;"/><div class="image-description">📷 Image: Custom online ordering tip pool example</div></li></ol>
+<div>
+<p><br/></p>
+ 
+<h2><a id="oo_delivery" name="oo_delivery"></a> <strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Service Charges for Online Ordering and Delivery</span></span></strong></h2>
+<div>
+<div>
+<p><span style="color: #ff4c00;">Note:</span> Service charges cannot be applied to online orders exclusively. Any service charge created can be applied to applicable online <strong>and</strong> POS-entered orders. Takeout service charges are also be applied to curbside pickup orders.<br/> </p>
+To create service charges for online ordering and delivery, follow these steps:<br/> 
+<ol><li>Log in to <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a> and navigate to <i><b>Paym<em><strong>ents</strong></em></b></i><em><strong> </strong></em>&gt;<em><strong> </strong></em><i><b><em><strong>C</strong></em>hecks &amp; receipts setup</b></i> &gt; <i><b>Service charges</b></i>.</li><li>Select <i><b>+ Add</b></i> to create a new service charge.</li><li>Configure these options on your screen:
+<ol><li><strong>Name</strong>: Name of the service charge. Online ordering guests do not see the names of the service charges you create, but the individual charges will be separated out in Toast reporting.</li><li><strong>Charge Type</strong>: Select <em><strong>Fixed Percent</strong></em> or <em><strong>Fixed Amount</strong></em>. Open Amount cannot be used if the service charge is for takeout or delivery.</li><li><strong>Charge Percent/Amount</strong>: How much will be charged. Its configuration depends on the Charge Type.</li><li><strong>Apply After Amount Threshold</strong>: After any order reaches this dollar amount, this service charge will be automatically added to the check. <span style="color: #ff4c00;">Pro tip:</span> Setting this to $0.01 will automatically apply this service charge to any order.</li><li><strong>Assign to check owner (Gratuity?)</strong>:
+<ol><li>If you select <em><strong>Yes</strong></em>, this service charge will be configured as <strong>gratuity</strong> and will be paid out to the check owner (<strong>mandatory gratuity</strong>). When a service charge is assigned to the check owner like this, the digital receipt tip prompt will always show 3%, 5%, and 7% as the tip options.</li><li>If you select <em><strong>No</strong></em>, this service charge will be included in <strong>net sales</strong> for the business (<strong>employer-kept service charge</strong>). This will lower the suggested tip on physical and digital receipts by the percentage of the service charge.</li><li>Select <em><strong>Yes</strong></em> here to allow this charge to be included in Toast Tips Manager.</li></ol>
+</li><li><strong>Taxed?</strong>: Selecting <em><strong>Yes</strong></em> here will include the service charge in the taxable amount of the check. Selecting <em><strong>No</strong></em> will keep the service charge from having tax applied. <span style="color: #ff4c00;">Note:</span> If your tip settings in UI options are configured to calculate tip after tax, this will also apply to the tax configuration for non-gratuity percentage service charges. Please consult your tax advisor for guidance on your applicable tax obligations. Compliance with applicable tax laws is your responsibility.</li><li><strong>Calculated on pre-discount or post-discount total?</strong>: If you selected <em><strong>Yes</strong></em> for <strong>Taxed?</strong>, then this further customizes when the service charge should be taxed. If you selected <em><strong>No</strong></em> for <strong>Taxed?</strong>, you can ignore this setting.</li><li><strong>Delivery?</strong>: Selecting <em><strong>Yes</strong></em> here will automatically assign this service charge to any checks with a <strong>Delivery</strong> <a href="https://central.toasttab.com/s/article/Dining-Options-1492794310377" target="_blank">dining option</a>. This service charge will show up on receipts as "Delivery Fee" on guest receipts and in reporting, regardless of the name its given. Selecting <em><strong>No</strong></em> will not automatically apply this service charge.
+<ol><li>If multiple service charges have the <strong>Delivery?</strong> option set to <em><strong>Yes</strong></em>, they will be combined in to a single "Delivery Fee" on receipts and reports.</li><li>Because of the "Delivery Fee" renaming structure, we do not recommend configuring a service charge with both <strong>Delivery?</strong> and <strong>Takeout?</strong> set to <em><strong>Yes</strong></em>. Doing this will cause these service charges on takeout checks to be categorized as "Delivery Fee".</li><li>Instead, create separate service charges for Delivery and Takeout orders.</li></ol>
+</li><li><strong>Takeout?</strong>: Selecting <em><strong>Yes</strong></em> here will automatically assign this service charge to any checks with a <strong>Takeout</strong> dining option, including curbside pickup orders. Selecting <em><strong>No</strong></em> will not automatically apply this service charge.
+<ol><li>Guests will see this on a digital receipt in a combined line called Taxes &amp; Fees.</li></ol>
+</li><li><strong>Dine-in?</strong>: Select <em><strong>No</strong></em>.</li></ol>
+</li><li><em><strong>Save</strong></em> and <em><strong>publish</strong></em> your work.</li><li>A service area does not need to be created for online ordering service charges since the dining option you selected already auto-applies the service charge.</li></ol>
+<p> </p>
+<p>A <strong>takeout service charge</strong> will appear to guests at checkout within the <strong>Taxes &amp; Fees</strong> line item.</p>
+</div>
+ 
+<div style="margin-left: 40px;"><img alt="Takeout service charge" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEW&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gMH4" style="width: 300px;height: 237px;"/><div class="image-description">📷 Image: Takeout service charge</div></div>
+<div> </div>
+<p>If the guest selects the <em><strong>?</strong></em> button next to Taxes &amp; Fees in the image above, they will see a screen similar to this. If an online ordering service charge was assigned to the owner of a check, it will appear in the <strong>Gratuities</strong> tile. If it's assigned to the restaurant, it will appear in the <strong>Service Fee</strong> tile.<br/> </p>
+<div style="margin-left: 40px;"><img alt="Taxes &amp; Fees info" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEW&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gMIW" style="width: 267px;height: 427px;"/><div class="image-description">📷 Image: Taxes &amp; Fees info</div></div>
+<div> </div>
+<p>A <strong>delivery service charge</strong> will appear to guests at checkout as <strong>Delivery Cost</strong>, even if you named this service charge differently.<br/> </p>
+<div style="margin-left: 40px;"><img alt="Delivery service charge" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEW&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gMIg" style="width: 313px;height: 268px;"/><div class="image-description">📷 Image: Delivery service charge</div></div>
+<div> </div>
+<p></p>
+ 
+<h2><a id="third_party" name="third_party"></a><span style="font-size: 20px;"> <span style="color: #ff4c00;"><strong>Third-Party Delivery Services</strong></span></span></h2>
+<p>UberEats, Grubhub, and DoorDash delivery services cannot be built into Toast Tips Manager because third-party delivery service tips are paid to the drivers of those companies and not Toast restaurants. However, this is only for <strong>delivery orders</strong> <strong>placed through these services</strong>. Tips on takeout orders will be paid out to your restaurant and will be a part of your online ordering policy. Tips on orders placed through other third-party online ordering services (Chowly, ChowNow, etc.) can also be a part of your online ordering policy.<br/> </p>
+<p>With this in mind, build your online ordering rules as you would any other Tip Manager rules. If an online ordering policy is not set up, takeout tips from UberEats, Grubhub, and DoorDash along with all tips from other third-party online ordering services will not be distributed to your staff.</p>
+<p><br/></p>
+<p> </p>
+<div><i><span style="font-size: 14px;">This content is for informational purposes and is not intended as legal, tax, HR, or any other professional advice. Please contact an attorney or other professional for advice. </span></i><br/> </div>
+</div>
+</div>
+<div id="" style="left: 60px;top: 7322.52px;"> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

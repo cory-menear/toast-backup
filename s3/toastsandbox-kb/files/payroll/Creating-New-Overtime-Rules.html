@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Manage Overtime Rules - Payroll - Payroll</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Creating-New-Overtime-Rules" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to automate overtime calculations for your employees and how Toast&#x27;s overtime calculator can help."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Creating-New-Overtime-Rules English en_US United-States Canada Ireland United-Kingdom Payroll All All-Payroll All-Payroll-Running-Payroll All-Payroll-Running-Payroll-Time-Entry-Management User-Guide overtime-rules Toast-Web employees labor reports Restaurant-Summary payroll configurations exceptions high-level-view complete-set-of-guidelines
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Payroll
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Manage Overtime Rules</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to automate overtime calculations for your employees and how Toast&#x27;s overtime calculator can help.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;width: 100%;">
+<p>For Toast Payroll-specific information, read <a href="https://central.toasttab.com/s/article/Toast-Payroll-Overtime" target="_blank">Toast Payroll: Manage Overtime</a> and <a href="https://central.toasttab.com/s/article/Toast-Payroll-How-does-Blended-Overtime-Work" target="_blank">Toast Payroll: Get Help With Blended Overtime</a>. The following article is for customers who do not have Toast Payroll.</p>
+</td></tr></tbody></table>
+<p> </p>
+<p><span style="font-size: 18px;"><a name="Top"><span style="color: #ff4c00;">In this Article:</span></a></span></p>
+<ul><li><a href="#Creating">Create New Overtime Rules</a></li><li><a href="#Existing">Update Existing Overtime Rules</a></li><li><a href="#Calculator">Toast's Overtime Calculator</a>
+<ul><li><a href="#statebystate">State-by-State Exceptions</a></li><li><a href="#noblendedjob">No Blended Job Compensation</a></li></ul>
+</li><li><a href="#Reporting">Reporting on Overtime</a></li></ul>
+<p> </p>
+<h2><a id="Creating" name="Creating"><span style="color: #ff4c00;"><b><span style="font-size: 20px;">Create a New Overtime Rule in Toast Web</span></b></span></a></h2>
+<p><strong>While Toast allows each restaurant to configure and manage its own overtime rules, we are not liable for overtime miscalculations. </strong></p>
+<p><br/>If you have employees who are eligible for overtime pay, you are able to configure the rules in Toast Web to help calculate overtime pay. These configurations will impact your <a href="https://central.toasttab.com/s/article/Labor-Reports-Overview" target="_blank">Labor Summary and payroll reports</a>.</p>
+<p><br/>The following overtime rules, based on the state your business is located in, have been pre-configured in your Toast Web system:</p>
+<p> </p>
+<ul><li><b>ALL States</b>: Per the <a href="https://www.dol.gov/agencies/whd/overtime" target="_blank">Department of Labor</a>, any hours worked over 40 in a workweek must receive overtime pay at a rate not less than time and a half of their regular rates of pay.</li><li><b>AK</b>: Any work exceeding eight hours per workday receives a pay rate of time and a half.</li><li><b>CA</b>: <span class="gmail-wysiwyg-font-size-medium">Any work in excess of 1) eight hours in one workday, 2) </span><span class="gmail-wysiwyg-font-size-medium">40 hours in one workweek, and 3) in the first eight</span><span class="gmail-wysiwyg-font-size-medium"> hours worked on the seventh day of work in any one workweek receives time and a half. If an employee works more than 12 hours in one day, all hours after 12 are considered double overtime.</span></li><li><b>CO</b>: Any work exceeding 12 hours per workday receives a pay rate of time and a half.</li><li><b>KY</b>: On the 7th day worked in any one workweek, the employee receives a pay rate of time and a half.</li><li><b>NV</b>: Any work exceeding 8 hours per workday receives a pay rate of time and a half.</li></ul>
+<p><br/>To create a new overtime rule for Toast Web reports (see <a href="https://central.toasttab.com/s/article/Toast-Payroll-Overtime" target="_blank">Toast Payroll: Manage Overtime</a> for Toast Payroll configurations):</p>
+<p> </p>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <em><strong>Employees</strong></em> &gt; <em><strong>Employee management</strong></em> &gt; <em><strong>Overtime rules</strong></em>.</li><li>Select <i><b>+</b></i><em><i><b>Add Overtime Rule</b></i> </em>and choose if the rule should be applied to weekly hours, daily hours, or consecutive days worked.</li><li>Add in the <b><em>Daily Hours</em></b> (or Weekly Hours/Consecutive Days)<em> </em>and the <b><em>Overtime Rate Factor</em></b> in the text boxes. For example, if employees receive time and a half after reaching 40 hours, enter "40" for <strong>Weekly Hours</strong> and "1.5" as the <strong>Overtime Rate Factor</strong>.</li><li>Select <em><b>Add Rule</b></em>.</li><li>Select <strong><em>Save</em></strong>. Saved overtime rules are automatically published.</li></ol>
+<p> </p>
+<p class="wysiwyg-text-align-left">The overtime rule you've added will be listed on the Overtime Rules page. </p>
+<p class="wysiwyg-text-align-left"><br/><br/> </p>
+<h2><a id="Existing" name="Existing"><span style="color: #ff4c00;"><span style="font-size: 20px;"><b>Update Existing Overtime Rules</b></span></span></a></h2>
+<p>To make changes to an existing rule, select the name of the rule, enter the new amounts, and choose<b> </b><em><b>Update Rule</b>.</em></p>
+<p><br/><br/> </p>
+<h2><span style="font-size: 20px;"><a id="Calculator" name="Calculator"><span style="color: #ff4c00;"><b>Toast's Overtime Calculator</b></span></a></span></h2>
+<p><strong><span style="font-weight: 400;">Toast's overtime calculation is dependent on the location of your restaurant as listed in Toast Web.<span style="color: #ff0000;"> </span></span>Due to constantly changing government regulations, Toast cannot guarantee the accuracy of overtime calculations</strong><span style="color: #ff0000;">.</span> Please reference your local labor laws to ensure your overtime calculations are accurate.</p>
+<p><br/><strong><span style="font-weight: 400;">The following will cover more of what you need to know about the overtime calculation engine.</span></strong></p>
+<p><br/><span style="color: #ff4c00;">Note: </span>One of the most common reasons overtime calculations seem incorrect is because the system relies on a work week "start day." Contact Customer Care to ensure your system is configured based on your preference.</p>
+<p><br/><br/> </p>
+<h3><a id="statebystate" name="statebystate"><span style="font-size: 18px;"><span style="color: #ff4c00;">State-by-State Exceptions</span></span></a></h3>
+<p>Our overtime calculation engine is an automatic tool that is based on <a href="http://www.dol.gov/whd/minwage/america.htm" target="_blank">this website</a> from the Department of Labor. The engine pulls data from inside each of the individual state boxes, also taking federal laws into consideration.</p>
+<p><br/><strong>It's important to note that the engine cannot account for exceptions. </strong>For example, Alaska has an exception that states "The premium overtime pay requirement on either a daily or weekly basis is not applicable to employers of fewer than 4 employees."<strong> If an exemption applies to your restaurant, Toast will not factor that in automatically.</strong></p>
+<p><br/>Since the overtime calculation engine is automatic, it can't adjust for exceptions. If your restaurant is an exception to your state's rules, it's possible to make the adjustments needed after exporting your Labor Report.</p>
+<p><br/><br/> </p>
+<h3><a id="noblendedjob" name="noblendedjob"><span style="font-size: 18px;"><span style="color: #ff4c00;">No Blended Job Compensation</span></span></a></h3>
+<p>There may be instances when an employee works two different jobs within the same pay period and they're paid two separate wages. For example, your employee could be paid $7.25 when they are a server and $10 when they are a host.</p>
+<p><br/>Per the <a href="https://www.dol.gov/agencies/whd/overtime" target="_blank">Fair Labor Standards Act (FLSA)</a>, covered <a href="https://central.toasttab.com/s/article/Toast-Payroll-Exempt-vs-Nonexempt-Employees" target="_blank">nonexempt employees</a> must receive overtime pay for all hours worked over 40 in a workweek at a rate not less than time and one-half of their regular rate of pay. See the complete set of guidelines by visiting the <a href="https://www.dol.gov/agencies/whd/overtime" target="_blank">Department of Labor's overtime pay page</a> or find information on exempt employees <a href="https://www.dol.gov/agencies/whd/fact-sheets" target="_blank">here</a>.</p>
+<p><br/>In Toast Web, it will only show overtime based on the job an employee was clocked into once they surpassed your system's overtime threshold. If you would like to have access to automatic blended overtime, consider <a href="https://pos.toasttab.com/products/payroll" target="_blank">purchasing Toast Payroll</a>.</p>
+<p><br/><br/> </p>
+<h2><a id="Reporting" name="Reporting"><span style="font-size: 20px;"><b><span style="color: #ff4c00;">Reporting on Overtime</span></b></span></a></h2>
+<p>Overtime information on employees can be found under Labor reporting (<em><strong>Reports</strong></em> &gt; <em><strong>Employee performance</strong></em> &gt; <em><strong>Labor summary</strong></em>).</p>
+<p> </p>
+<p>On the Labor Summary report, under <strong>Restaurant Summary</strong>, you'll be able to see a high-level view of which job roles have regular hours and overtime hours. Use the report filter or simply scroll down to view individual employees. To learn more, check out <a href="https://central.toasttab.com/s/article/Labor-Reports-Overview" target="_blank">Labor Reports Overview</a>.</p>
+<p> </p>
+<p>If you'd like alerts to when your employees are approaching overtime (even while you're making next period's schedule), we recommend trying out <a href="https://central.toasttab.com/s/article/Integrating-Sling-with-Toast" target="_blank">Sling by Toast</a>.</p>
+<p><br/></p>
+<p><br/><em><span style="font-size: 14px;">This content is for informational purposes and is not intended as legal, tax, HR, or any other professional advice. Please contact an attorney or other professional for advice.</span></em><br/> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

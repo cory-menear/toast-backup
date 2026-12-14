@@ -1,0 +1,1812 @@
+{
+ "Resources": {
+  "KbSourceBucketF3D74AC4": {
+   "Type": "AWS::S3::Bucket",
+   "Properties": {
+    "BucketEncryption": {
+     "ServerSideEncryptionConfiguration": [
+      {
+       "ServerSideEncryptionByDefault": {
+        "SSEAlgorithm": "AES256"
+       }
+      }
+     ]
+    },
+    "PublicAccessBlockConfiguration": {
+     "BlockPublicAcls": true,
+     "BlockPublicPolicy": true,
+     "IgnorePublicAcls": true,
+     "RestrictPublicBuckets": true
+    },
+    "Tags": [
+     {
+      "Key": "aws-cdk:auto-delete-objects",
+      "Value": "true"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbSourceBucket/Resource"
+   }
+  },
+  "KbSourceBucketPolicy0D126654": {
+   "Type": "AWS::S3::BucketPolicy",
+   "Properties": {
+    "Bucket": {
+     "Ref": "KbSourceBucketF3D74AC4"
+    },
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": [
+        "s3:DeleteObject*",
+        "s3:GetBucket*",
+        "s3:List*",
+        "s3:PutBucketPolicy"
+       ],
+       "Effect": "Allow",
+       "Principal": {
+        "AWS": {
+         "Fn::GetAtt": [
+          "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092",
+          "Arn"
+         ]
+        }
+       },
+       "Resource": [
+        {
+         "Fn::GetAtt": [
+          "KbSourceBucketF3D74AC4",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::Join": [
+          "",
+          [
+           {
+            "Fn::GetAtt": [
+             "KbSourceBucketF3D74AC4",
+             "Arn"
+            ]
+           },
+           "/*"
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "Version": "2012-10-17"
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbSourceBucket/Policy/Resource"
+   }
+  },
+  "KbSourceBucketAutoDeleteObjectsCustomResource3837AF4E": {
+   "Type": "Custom::S3AutoDeleteObjects",
+   "Properties": {
+    "ServiceToken": {
+     "Fn::GetAtt": [
+      "CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F",
+      "Arn"
+     ]
+    },
+    "BucketName": {
+     "Ref": "KbSourceBucketF3D74AC4"
+    }
+   },
+   "DependsOn": [
+    "KbSourceBucketPolicy0D126654"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbSourceBucket/AutoDeleteObjectsCustomResource/Default"
+   }
+  },
+  "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Version": "2012-10-17",
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "lambda.amazonaws.com"
+       }
+      }
+     ]
+    },
+    "ManagedPolicyArns": [
+     {
+      "Fn::Sub": "arn:${AWS::Partition}:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Role"
+   }
+  },
+  "CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F": {
+   "Type": "AWS::Lambda::Function",
+   "Properties": {
+    "Code": {
+     "S3Bucket": "cdk-hnb659fds-assets-509852961276-us-west-2",
+     "S3Key": "faa95a81ae7d7373f3e1f242268f904eb748d8d0fdd306e8a6fe515a1905a7d6.zip"
+    },
+    "Timeout": 900,
+    "MemorySize": 128,
+    "Handler": "index.handler",
+    "Role": {
+     "Fn::GetAtt": [
+      "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092",
+      "Arn"
+     ]
+    },
+    "Runtime": "nodejs22.x",
+    "Description": {
+     "Fn::Join": [
+      "",
+      [
+       "Lambda function for auto-deleting objects in ",
+       {
+        "Ref": "KbSourceBucketF3D74AC4"
+       },
+       " S3 bucket."
+      ]
+     ]
+    }
+   },
+   "DependsOn": [
+    "CustomS3AutoDeleteObjectsCustomResourceProviderRole3B1BD092"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/Custom::S3AutoDeleteObjectsCustomResourceProvider/Handler",
+    "aws:asset:path": "asset.faa95a81ae7d7373f3e1f242268f904eb748d8d0fdd306e8a6fe515a1905a7d6",
+    "aws:asset:property": "Code"
+   }
+  },
+  "ZapnetKbCollectionEncryptionPolicy816E4A84": {
+   "Type": "AWS::OpenSearchServerless::SecurityPolicy",
+   "Properties": {
+    "Name": "encryptionpolicyzapntion3f88f942",
+    "Policy": "{\"Rules\":[{\"ResourceType\":\"collection\",\"Resource\":[\"collection/zapnet-kb\"]}],\"AWSOwnedKey\":true}",
+    "Type": "encryption"
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/ZapnetKbCollection/EncryptionPolicy"
+   }
+  },
+  "ZapnetKbCollectionNetworkPolicyBCA7BA86": {
+   "Type": "AWS::OpenSearchServerless::SecurityPolicy",
+   "Properties": {
+    "Name": "networkpolicyzapnection3f88f942",
+    "Policy": "[{\"Rules\":[{\"ResourceType\":\"collection\",\"Resource\":[\"collection/zapnet-kb\"]},{\"ResourceType\":\"dashboard\",\"Resource\":[\"collection/zapnet-kb\"]}],\"AllowFromPublic\":true}]",
+    "Type": "network"
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/ZapnetKbCollection/NetworkPolicy"
+   }
+  },
+  "ZapnetKbCollectionVectorCollection74125946": {
+   "Type": "AWS::OpenSearchServerless::Collection",
+   "Properties": {
+    "Name": "zapnet-kb",
+    "StandbyReplicas": "DISABLED",
+    "Tags": [
+     {
+      "Key": "Name",
+      "Value": "zapnet-kb"
+     },
+     {
+      "Key": "Type",
+      "Value": "VectorCollection"
+     }
+    ],
+    "Type": "VECTORSEARCH"
+   },
+   "DependsOn": [
+    "ZapnetKbCollectionEncryptionPolicy816E4A84",
+    "ZapnetKbCollectionNetworkPolicyBCA7BA86"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/ZapnetKbCollection/VectorCollection"
+   }
+  },
+  "ZapnetKbCollectionAOSSApiAccessAllF02B88C9": {
+   "Type": "AWS::IAM::ManagedPolicy",
+   "Properties": {
+    "Description": "",
+    "Path": "/",
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": "aoss:APIAccessAll",
+       "Effect": "Allow",
+       "Resource": {
+        "Fn::GetAtt": [
+         "ZapnetKbCollectionVectorCollection74125946",
+         "Arn"
+        ]
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/ZapnetKbCollection/AOSSApiAccessAll/Resource"
+   }
+  },
+  "ZapnetKbCollectionDataAccessPolicyF169F8A2": {
+   "Type": "AWS::OpenSearchServerless::AccessPolicy",
+   "Properties": {
+    "Name": "dataaccesspolicyzapntion3f88f942",
+    "Policy": {
+     "Fn::Join": [
+      "",
+      [
+       "[{\"Rules\":[{\"Resource\":[\"collection/zapnet-kb\"],\"Permission\":[\"aoss:DescribeCollectionItems\",\"aoss:CreateCollectionItems\",\"aoss:UpdateCollectionItems\"],\"ResourceType\":\"collection\"},{\"Resource\":[\"index/zapnet-kb/*\"],\"Permission\":[\"aoss:UpdateIndex\",\"aoss:DescribeIndex\",\"aoss:ReadDocument\",\"aoss:WriteDocument\",\"aoss:CreateIndex\"],\"ResourceType\":\"index\"}],\"Principal\":[\"",
+       {
+        "Fn::GetAtt": [
+         "KbSemanticRoleD19304AE",
+         "Arn"
+        ]
+       },
+       "\"],\"Description\":\"\"},{\"Rules\":[{\"Resource\":[\"collection/zapnet-kb\"],\"Permission\":[\"aoss:DescribeCollectionItems\",\"aoss:CreateCollectionItems\",\"aoss:UpdateCollectionItems\"],\"ResourceType\":\"collection\"},{\"Resource\":[\"index/zapnet-kb/*\"],\"Permission\":[\"aoss:UpdateIndex\",\"aoss:DescribeIndex\",\"aoss:ReadDocument\",\"aoss:WriteDocument\",\"aoss:CreateIndex\"],\"ResourceType\":\"index\"}],\"Principal\":[\"",
+       {
+        "Fn::GetAtt": [
+         "KbHierarchicalRole3FAB7B99",
+         "Arn"
+        ]
+       },
+       "\"],\"Description\":\"\"}]"
+      ]
+     ]
+    },
+    "Type": "data"
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/ZapnetKbCollection/DataAccessPolicy"
+   },
+   "Condition": "ZapnetKbCollectionIsDataAccessPolicyNotEmpty2B3E2639"
+  },
+  "KbSemanticRoleD19304AE": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Condition": {
+        "StringEquals": {
+         "aws:SourceAccount": "509852961276"
+        },
+        "ArnLike": {
+         "aws:SourceArn": "arn:aws:bedrock:us-west-2:509852961276:knowledge-base/*"
+        }
+       },
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "bedrock.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "ManagedPolicyArns": [
+     {
+      "Ref": "ZapnetKbCollectionAOSSApiAccessAllF02B88C9"
+     }
+    ],
+    "RoleName": "AmazonBedrockExecutionRoleForKnowledgeBaseZapnetDemanticFB45138C"
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbSemantic/Role/Resource",
+    "cdk_nag": {
+     "rules_to_suppress": [
+      {
+       "reason": "Bedrock Knowledge Base requires wildcard permissions to invoke embedding models",
+       "id": "AwsSolutions-IAM5"
+      },
+      {
+       "reason": "The KB role needs read only access to all objects in the data source bucket.",
+       "id": "AwsSolutions-IAM5"
+      }
+     ]
+    }
+   }
+  },
+  "KbSemanticRoleDefaultPolicy4725A568": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": [
+        "bedrock:GetFoundationModel",
+        "bedrock:InvokeModel*"
+       ],
+       "Effect": "Allow",
+       "Resource": {
+        "Fn::Join": [
+         "",
+         [
+          "arn:",
+          {
+           "Ref": "AWS::Partition"
+          },
+          ":bedrock:",
+          {
+           "Ref": "AWS::Region"
+          },
+          "::foundation-model/amazon.titan-embed-text-v2:0"
+         ]
+        ]
+       }
+      },
+      {
+       "Action": [
+        "s3:GetBucket*",
+        "s3:GetObject*",
+        "s3:List*"
+       ],
+       "Effect": "Allow",
+       "Resource": [
+        {
+         "Fn::GetAtt": [
+          "KbSourceBucketF3D74AC4",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::Join": [
+          "",
+          [
+           {
+            "Fn::GetAtt": [
+             "KbSourceBucketF3D74AC4",
+             "Arn"
+            ]
+           },
+           "/*"
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "KbSemanticRoleDefaultPolicy4725A568",
+    "Roles": [
+     {
+      "Ref": "KbSemanticRoleD19304AE"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbSemantic/Role/DefaultPolicy/Resource",
+    "cdk_nag": {
+     "rules_to_suppress": [
+      {
+       "reason": "Bedrock Knowledge Base requires wildcard permissions to invoke embedding models",
+       "id": "AwsSolutions-IAM5"
+      },
+      {
+       "reason": "The KB role needs read only access to all objects in the data source bucket.",
+       "id": "AwsSolutions-IAM5"
+      }
+     ]
+    }
+   }
+  },
+  "KbSemanticKBIndexManageIndexPolicy05B7A1B2": {
+   "Type": "AWS::OpenSearchServerless::AccessPolicy",
+   "Properties": {
+    "Name": "manageindexpolicyzapdex1e3ed75e",
+    "Policy": {
+     "Fn::Join": [
+      "",
+      [
+       "[{\"Rules\":[{\"Resource\":[\"index/zapnet-kb/*\"],\"Permission\":[\"aoss:DescribeIndex\",\"aoss:CreateIndex\",\"aoss:DeleteIndex\",\"aoss:UpdateIndex\"],\"ResourceType\":\"index\"},{\"Resource\":[\"collection/zapnet-kb\"],\"Permission\":[\"aoss:DescribeCollectionItems\"],\"ResourceType\":\"collection\"}],\"Principal\":[\"",
+       {
+        "Fn::GetAtt": [
+         "OpenSearchIndexCRProviderCRRole466FC04E",
+         "Arn"
+        ]
+       },
+       "\"],\"Description\":\"\"}]"
+      ]
+     ]
+    },
+    "Type": "data"
+   },
+   "DependsOn": [
+    "ZapnetKbCollectionAOSSApiAccessAllF02B88C9",
+    "ZapnetKbCollectionDataAccessPolicyF169F8A2",
+    "ZapnetKbCollectionEncryptionPolicy816E4A84",
+    "ZapnetKbCollectionNetworkPolicyBCA7BA86",
+    "ZapnetKbCollectionVectorCollection74125946"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbSemantic/KBIndex/ManageIndexPolicy"
+   }
+  },
+  "KbSemanticKBIndexVectorIndex7450B245": {
+   "Type": "Custom::OpenSearchIndex",
+   "Properties": {
+    "ServiceToken": {
+     "Fn::GetAtt": [
+      "OpenSearchIndexCRProviderframeworkonEvent6CAE4696",
+      "Arn"
+     ]
+    },
+    "Endpoint": {
+     "Fn::Join": [
+      "",
+      [
+       {
+        "Fn::GetAtt": [
+         "ZapnetKbCollectionVectorCollection74125946",
+         "Id"
+        ]
+       },
+       ".us-west-2.aoss.amazonaws.com"
+      ]
+     ]
+    },
+    "IndexName": "zapnet-kb-semantic-idx",
+    "VectorField": "zapnet_semantic_vec",
+    "Dimensions": 1024,
+    "Precision": "float",
+    "DistanceType": "l2",
+    "MetadataManagement": [
+     {
+      "MappingField": "AMAZON_BEDROCK_TEXT_CHUNK",
+      "DataType": "text",
+      "Filterable": true
+     },
+     {
+      "MappingField": "AMAZON_BEDROCK_METADATA",
+      "DataType": "text",
+      "Filterable": false
+     }
+    ]
+   },
+   "DependsOn": [
+    "KbSemanticKBIndexManageIndexPolicy05B7A1B2",
+    "ZapnetKbCollectionAOSSApiAccessAllF02B88C9",
+    "ZapnetKbCollectionDataAccessPolicyF169F8A2",
+    "ZapnetKbCollectionEncryptionPolicy816E4A84",
+    "ZapnetKbCollectionNetworkPolicyBCA7BA86",
+    "ZapnetKbCollectionVectorCollection74125946"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbSemantic/KBIndex/VectorIndex/Default"
+   }
+  },
+  "KbSemanticMyCfnKnowledgeBase06F7E8A2": {
+   "Type": "AWS::Bedrock::KnowledgeBase",
+   "Properties": {
+    "KnowledgeBaseConfiguration": {
+     "Type": "VECTOR",
+     "VectorKnowledgeBaseConfiguration": {
+      "EmbeddingModelArn": {
+       "Fn::Join": [
+        "",
+        [
+         "arn:",
+         {
+          "Ref": "AWS::Partition"
+         },
+         ":bedrock:",
+         {
+          "Ref": "AWS::Region"
+         },
+         "::foundation-model/amazon.titan-embed-text-v2:0"
+        ]
+       ]
+      },
+      "EmbeddingModelConfiguration": {
+       "BedrockEmbeddingModelConfiguration": {
+        "Dimensions": 1024,
+        "EmbeddingDataType": "FLOAT32"
+       }
+      }
+     }
+    },
+    "Name": "zapnet-kb-semantic",
+    "RoleArn": {
+     "Fn::GetAtt": [
+      "KbSemanticRoleD19304AE",
+      "Arn"
+     ]
+    },
+    "StorageConfiguration": {
+     "OpensearchServerlessConfiguration": {
+      "CollectionArn": {
+       "Fn::GetAtt": [
+        "ZapnetKbCollectionVectorCollection74125946",
+        "Arn"
+       ]
+      },
+      "FieldMapping": {
+       "MetadataField": "AMAZON_BEDROCK_METADATA",
+       "TextField": "AMAZON_BEDROCK_TEXT_CHUNK",
+       "VectorField": "zapnet_semantic_vec"
+      },
+      "VectorIndexName": "zapnet-kb-semantic-idx"
+     },
+     "Type": "OPENSEARCH_SERVERLESS"
+    }
+   },
+   "DependsOn": [
+    "KbSemanticKBCRPolicy2B90C1DE",
+    "KbSemanticKBIndexManageIndexPolicy05B7A1B2",
+    "KbSemanticKBIndexVectorIndex7450B245",
+    "KbSemanticRoleDefaultPolicy4725A568",
+    "KbSemanticRoleD19304AE"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbSemantic/MyCfnKnowledgeBase"
+   }
+  },
+  "KbSemanticKBCRPolicy2B90C1DE": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": "bedrock:CreateKnowledgeBase",
+       "Effect": "Allow",
+       "Resource": "*"
+      },
+      {
+       "Action": [
+        "bedrock:DeleteKnowledgeBase",
+        "bedrock:TagResource",
+        "bedrock:UpdateKnowledgeBase"
+       ],
+       "Effect": "Allow",
+       "Resource": "arn:aws:bedrock:us-west-2:509852961276:knowledge-base/*"
+      },
+      {
+       "Action": "iam:PassRole",
+       "Effect": "Allow",
+       "Resource": {
+        "Fn::GetAtt": [
+         "KbSemanticRoleD19304AE",
+         "Arn"
+        ]
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "KbSemanticKBCRPolicy2B90C1DE",
+    "Roles": [
+     {
+      "Ref": "KbSemanticRoleD19304AE"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbSemantic/KBCRPolicy/Resource",
+    "cdk_nag": {
+     "rules_to_suppress": [
+      {
+       "reason": "Bedrock CreateKnowledgeBase can't be restricted by resource.",
+       "id": "AwsSolutions-IAM5"
+      }
+     ]
+    }
+   }
+  },
+  "OpenSearchIndexCRProviderCRRole466FC04E": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "lambda.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "ManagedPolicyArns": [
+     {
+      "Fn::Join": [
+       "",
+       [
+        "arn:",
+        {
+         "Ref": "AWS::Partition"
+        },
+        ":iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+       ]
+      ]
+     },
+     {
+      "Ref": "ZapnetKbCollectionAOSSApiAccessAllF02B88C9"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/OpenSearchIndexCRProvider/CRRole/Resource",
+    "cdk_nag": {
+     "rules_to_suppress": [
+      {
+       "reason": "CDK CustomResource Lambda uses the AWSLambdaBasicExecutionRole AWS Managed Policy.",
+       "id": "AwsSolutions-IAM4"
+      }
+     ]
+    }
+   }
+  },
+  "OpenSearchIndexCRProviderCustomResourcesFunction4F9ADEA2": {
+   "Type": "AWS::Lambda::Function",
+   "Properties": {
+    "Code": {
+     "S3Bucket": "cdk-hnb659fds-assets-509852961276-us-west-2",
+     "S3Key": "9b137217ff2c32ce675d82e516023de74aded1621ad207e9e7a7bd5ef455b495.zip"
+    },
+    "Description": "Custom Resource Provider",
+    "Handler": "custom_resources.on_event",
+    "MemorySize": 128,
+    "Role": {
+     "Fn::GetAtt": [
+      "OpenSearchIndexCRProviderCRRole466FC04E",
+      "Arn"
+     ]
+    },
+    "Runtime": "python3.13",
+    "Timeout": 900
+   },
+   "DependsOn": [
+    "OpenSearchIndexCRProviderCRRole466FC04E"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/OpenSearchIndexCRProvider/CustomResourcesFunction/Resource",
+    "aws:asset:path": "asset.9b137217ff2c32ce675d82e516023de74aded1621ad207e9e7a7bd5ef455b495",
+    "aws:asset:is-bundled": false,
+    "aws:asset:property": "Code",
+    "cdk_nag": {
+     "rules_to_suppress": [
+      {
+       "reason": "Lambda runtime version is managed upstream by CDK.",
+       "id": "AwsSolutions-L1"
+      }
+     ]
+    }
+   }
+  },
+  "OpenSearchIndexCRProviderCustomResourcesFunctionLogRetentionC32546EF": {
+   "Type": "Custom::LogRetention",
+   "Properties": {
+    "ServiceToken": {
+     "Fn::GetAtt": [
+      "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aFD4BFC8A",
+      "Arn"
+     ]
+    },
+    "LogGroupName": {
+     "Fn::Join": [
+      "",
+      [
+       "/aws/lambda/",
+       {
+        "Ref": "OpenSearchIndexCRProviderCustomResourcesFunction4F9ADEA2"
+       }
+      ]
+     ]
+    },
+    "RetentionInDays": 7
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/OpenSearchIndexCRProvider/CustomResourcesFunction/LogRetention/Resource",
+    "cdk_nag": {
+     "rules_to_suppress": [
+      {
+       "reason": "Lambda runtime version is managed upstream by CDK.",
+       "id": "AwsSolutions-L1"
+      }
+     ]
+    }
+   }
+  },
+  "OpenSearchIndexCRProviderProviderRole87B4E831": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "lambda.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "ManagedPolicyArns": [
+     {
+      "Fn::Join": [
+       "",
+       [
+        "arn:",
+        {
+         "Ref": "AWS::Partition"
+        },
+        ":iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+       ]
+      ]
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/OpenSearchIndexCRProvider/ProviderRole/Resource",
+    "cdk_nag": {
+     "rules_to_suppress": [
+      {
+       "reason": "CDK CustomResource Lambda uses the AWSLambdaBasicExecutionRole AWS Managed Policy.",
+       "id": "AwsSolutions-IAM4"
+      },
+      {
+       "reason": "CDK CustomResource Provider has a wildcard to invoke any version of the specific Custom Resource function.",
+       "id": "AwsSolutions-IAM5",
+       "applies_to": [
+        {
+         "regex": "/^Resource::<OpenSearchIndexCRProviderCustomResourcesFunction[A-Z0-9]+\\.Arn>:\\*$/g"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "OpenSearchIndexCRProviderProviderRoleDefaultPolicy9810CB1F": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": "lambda:InvokeFunction",
+       "Effect": "Allow",
+       "Resource": [
+        {
+         "Fn::GetAtt": [
+          "OpenSearchIndexCRProviderCustomResourcesFunction4F9ADEA2",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::Join": [
+          "",
+          [
+           {
+            "Fn::GetAtt": [
+             "OpenSearchIndexCRProviderCustomResourcesFunction4F9ADEA2",
+             "Arn"
+            ]
+           },
+           ":*"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "Action": "lambda:GetFunction",
+       "Effect": "Allow",
+       "Resource": {
+        "Fn::GetAtt": [
+         "OpenSearchIndexCRProviderCustomResourcesFunction4F9ADEA2",
+         "Arn"
+        ]
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "OpenSearchIndexCRProviderProviderRoleDefaultPolicy9810CB1F",
+    "Roles": [
+     {
+      "Ref": "OpenSearchIndexCRProviderProviderRole87B4E831"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/OpenSearchIndexCRProvider/ProviderRole/DefaultPolicy/Resource",
+    "cdk_nag": {
+     "rules_to_suppress": [
+      {
+       "reason": "CDK CustomResource Provider has a wildcard to invoke any version of the specific Custom Resource function.",
+       "id": "AwsSolutions-IAM5",
+       "applies_to": [
+        {
+         "regex": "/^Resource::<OpenSearchIndexCRProviderCustomResourcesFunction[A-Z0-9]+\\.Arn>:\\*$/g"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "OpenSearchIndexCRProviderframeworkonEvent6CAE4696": {
+   "Type": "AWS::Lambda::Function",
+   "Properties": {
+    "Code": {
+     "S3Bucket": "cdk-hnb659fds-assets-509852961276-us-west-2",
+     "S3Key": "07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57.zip"
+    },
+    "Description": "AWS CDK resource provider framework - onEvent (ZapnetDataStack/OpenSearchIndexCRProvider/Provider)",
+    "Environment": {
+     "Variables": {
+      "USER_ON_EVENT_FUNCTION_ARN": {
+       "Fn::GetAtt": [
+        "OpenSearchIndexCRProviderCustomResourcesFunction4F9ADEA2",
+        "Arn"
+       ]
+      }
+     }
+    },
+    "Handler": "framework.onEvent",
+    "LoggingConfig": {
+     "ApplicationLogLevel": "FATAL",
+     "LogFormat": "JSON"
+    },
+    "Role": {
+     "Fn::GetAtt": [
+      "OpenSearchIndexCRProviderProviderRole87B4E831",
+      "Arn"
+     ]
+    },
+    "Runtime": "nodejs22.x",
+    "Timeout": 900
+   },
+   "DependsOn": [
+    "OpenSearchIndexCRProviderProviderRoleDefaultPolicy9810CB1F",
+    "OpenSearchIndexCRProviderProviderRole87B4E831"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/OpenSearchIndexCRProvider/Provider/framework-onEvent/Resource",
+    "aws:asset:path": "asset.07a90cc3efdfc34da22208dcd9d211f06f5b0e01b21e778edc7c3966b1f61d57",
+    "aws:asset:is-bundled": false,
+    "aws:asset:property": "Code",
+    "cdk_nag": {
+     "rules_to_suppress": [
+      {
+       "reason": "Lambda runtime version is managed upstream by CDK.",
+       "id": "AwsSolutions-L1"
+      }
+     ]
+    }
+   }
+  },
+  "OpenSearchIndexCRProviderframeworkonEventLogRetention64E7FA2B": {
+   "Type": "Custom::LogRetention",
+   "Properties": {
+    "ServiceToken": {
+     "Fn::GetAtt": [
+      "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aFD4BFC8A",
+      "Arn"
+     ]
+    },
+    "LogGroupName": {
+     "Fn::Join": [
+      "",
+      [
+       "/aws/lambda/",
+       {
+        "Ref": "OpenSearchIndexCRProviderframeworkonEvent6CAE4696"
+       }
+      ]
+     ]
+    },
+    "RetentionInDays": 7
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/OpenSearchIndexCRProvider/Provider/framework-onEvent/LogRetention/Resource"
+   }
+  },
+  "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRole9741ECFB": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "lambda.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "ManagedPolicyArns": [
+     {
+      "Fn::Join": [
+       "",
+       [
+        "arn:",
+        {
+         "Ref": "AWS::Partition"
+        },
+        ":iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+       ]
+      ]
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/ServiceRole/Resource"
+   }
+  },
+  "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRoleDefaultPolicyADDA7DEB": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": [
+        "logs:DeleteRetentionPolicy",
+        "logs:PutRetentionPolicy"
+       ],
+       "Effect": "Allow",
+       "Resource": "*"
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRoleDefaultPolicyADDA7DEB",
+    "Roles": [
+     {
+      "Ref": "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRole9741ECFB"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/ServiceRole/DefaultPolicy/Resource"
+   }
+  },
+  "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aFD4BFC8A": {
+   "Type": "AWS::Lambda::Function",
+   "Properties": {
+    "Handler": "index.handler",
+    "Runtime": "nodejs22.x",
+    "Timeout": 900,
+    "Code": {
+     "S3Bucket": "cdk-hnb659fds-assets-509852961276-us-west-2",
+     "S3Key": "2819175352ad1ce0dae768e83fc328fb70fb5f10b4a8ff0ccbcb791f02b0716d.zip"
+    },
+    "Role": {
+     "Fn::GetAtt": [
+      "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRole9741ECFB",
+      "Arn"
+     ]
+    }
+   },
+   "DependsOn": [
+    "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRoleDefaultPolicyADDA7DEB",
+    "LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8aServiceRole9741ECFB"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/LogRetentionaae0aa3c5b4d4f87b02d85b201efdd8a/Resource",
+    "aws:asset:path": "asset.2819175352ad1ce0dae768e83fc328fb70fb5f10b4a8ff0ccbcb791f02b0716d",
+    "aws:asset:is-bundled": false,
+    "aws:asset:property": "Code"
+   }
+  },
+  "KbHierarchicalRole3FAB7B99": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Condition": {
+        "StringEquals": {
+         "aws:SourceAccount": "509852961276"
+        },
+        "ArnLike": {
+         "aws:SourceArn": "arn:aws:bedrock:us-west-2:509852961276:knowledge-base/*"
+        }
+       },
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "bedrock.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "ManagedPolicyArns": [
+     {
+      "Ref": "ZapnetKbCollectionAOSSApiAccessAllF02B88C9"
+     }
+    ],
+    "RoleName": "AmazonBedrockExecutionRoleForKnowledgeBaseZapnetDrchicalE732D0EC"
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbHierarchical/Role/Resource",
+    "cdk_nag": {
+     "rules_to_suppress": [
+      {
+       "reason": "Bedrock Knowledge Base requires wildcard permissions to invoke embedding models",
+       "id": "AwsSolutions-IAM5"
+      },
+      {
+       "reason": "The KB role needs read only access to all objects in the data source bucket.",
+       "id": "AwsSolutions-IAM5"
+      }
+     ]
+    }
+   }
+  },
+  "KbHierarchicalRoleDefaultPolicy6CDCF8AD": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": [
+        "bedrock:GetFoundationModel",
+        "bedrock:InvokeModel*"
+       ],
+       "Effect": "Allow",
+       "Resource": {
+        "Fn::Join": [
+         "",
+         [
+          "arn:",
+          {
+           "Ref": "AWS::Partition"
+          },
+          ":bedrock:",
+          {
+           "Ref": "AWS::Region"
+          },
+          "::foundation-model/amazon.titan-embed-text-v2:0"
+         ]
+        ]
+       }
+      },
+      {
+       "Action": [
+        "s3:GetBucket*",
+        "s3:GetObject*",
+        "s3:List*"
+       ],
+       "Effect": "Allow",
+       "Resource": [
+        {
+         "Fn::GetAtt": [
+          "KbSourceBucketF3D74AC4",
+          "Arn"
+         ]
+        },
+        {
+         "Fn::Join": [
+          "",
+          [
+           {
+            "Fn::GetAtt": [
+             "KbSourceBucketF3D74AC4",
+             "Arn"
+            ]
+           },
+           "/*"
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "KbHierarchicalRoleDefaultPolicy6CDCF8AD",
+    "Roles": [
+     {
+      "Ref": "KbHierarchicalRole3FAB7B99"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbHierarchical/Role/DefaultPolicy/Resource",
+    "cdk_nag": {
+     "rules_to_suppress": [
+      {
+       "reason": "Bedrock Knowledge Base requires wildcard permissions to invoke embedding models",
+       "id": "AwsSolutions-IAM5"
+      },
+      {
+       "reason": "The KB role needs read only access to all objects in the data source bucket.",
+       "id": "AwsSolutions-IAM5"
+      }
+     ]
+    }
+   }
+  },
+  "KbHierarchicalKBIndexManageIndexPolicy1D01520C": {
+   "Type": "AWS::OpenSearchServerless::AccessPolicy",
+   "Properties": {
+    "Name": "manageindexpolicyzapdexf9a6d483",
+    "Policy": {
+     "Fn::Join": [
+      "",
+      [
+       "[{\"Rules\":[{\"Resource\":[\"index/zapnet-kb/*\"],\"Permission\":[\"aoss:DescribeIndex\",\"aoss:CreateIndex\",\"aoss:DeleteIndex\",\"aoss:UpdateIndex\"],\"ResourceType\":\"index\"},{\"Resource\":[\"collection/zapnet-kb\"],\"Permission\":[\"aoss:DescribeCollectionItems\"],\"ResourceType\":\"collection\"}],\"Principal\":[\"",
+       {
+        "Fn::GetAtt": [
+         "OpenSearchIndexCRProviderCRRole466FC04E",
+         "Arn"
+        ]
+       },
+       "\"],\"Description\":\"\"}]"
+      ]
+     ]
+    },
+    "Type": "data"
+   },
+   "DependsOn": [
+    "ZapnetKbCollectionAOSSApiAccessAllF02B88C9",
+    "ZapnetKbCollectionDataAccessPolicyF169F8A2",
+    "ZapnetKbCollectionEncryptionPolicy816E4A84",
+    "ZapnetKbCollectionNetworkPolicyBCA7BA86",
+    "ZapnetKbCollectionVectorCollection74125946"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbHierarchical/KBIndex/ManageIndexPolicy"
+   }
+  },
+  "KbHierarchicalKBIndexVectorIndex6C633FFF": {
+   "Type": "Custom::OpenSearchIndex",
+   "Properties": {
+    "ServiceToken": {
+     "Fn::GetAtt": [
+      "OpenSearchIndexCRProviderframeworkonEvent6CAE4696",
+      "Arn"
+     ]
+    },
+    "Endpoint": {
+     "Fn::Join": [
+      "",
+      [
+       {
+        "Fn::GetAtt": [
+         "ZapnetKbCollectionVectorCollection74125946",
+         "Id"
+        ]
+       },
+       ".us-west-2.aoss.amazonaws.com"
+      ]
+     ]
+    },
+    "IndexName": "zapnet-kb-hierarchical-idx",
+    "VectorField": "zapnet_hierarchical_vec",
+    "Dimensions": 1024,
+    "Precision": "float",
+    "DistanceType": "l2",
+    "MetadataManagement": [
+     {
+      "MappingField": "AMAZON_BEDROCK_TEXT_CHUNK",
+      "DataType": "text",
+      "Filterable": true
+     },
+     {
+      "MappingField": "AMAZON_BEDROCK_METADATA",
+      "DataType": "text",
+      "Filterable": false
+     }
+    ]
+   },
+   "DependsOn": [
+    "KbHierarchicalKBIndexManageIndexPolicy1D01520C",
+    "ZapnetKbCollectionAOSSApiAccessAllF02B88C9",
+    "ZapnetKbCollectionDataAccessPolicyF169F8A2",
+    "ZapnetKbCollectionEncryptionPolicy816E4A84",
+    "ZapnetKbCollectionNetworkPolicyBCA7BA86",
+    "ZapnetKbCollectionVectorCollection74125946"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbHierarchical/KBIndex/VectorIndex/Default"
+   }
+  },
+  "KbHierarchicalMyCfnKnowledgeBase7692A07E": {
+   "Type": "AWS::Bedrock::KnowledgeBase",
+   "Properties": {
+    "KnowledgeBaseConfiguration": {
+     "Type": "VECTOR",
+     "VectorKnowledgeBaseConfiguration": {
+      "EmbeddingModelArn": {
+       "Fn::Join": [
+        "",
+        [
+         "arn:",
+         {
+          "Ref": "AWS::Partition"
+         },
+         ":bedrock:",
+         {
+          "Ref": "AWS::Region"
+         },
+         "::foundation-model/amazon.titan-embed-text-v2:0"
+        ]
+       ]
+      },
+      "EmbeddingModelConfiguration": {
+       "BedrockEmbeddingModelConfiguration": {
+        "Dimensions": 1024,
+        "EmbeddingDataType": "FLOAT32"
+       }
+      }
+     }
+    },
+    "Name": "zapnet-kb-hierarchical",
+    "RoleArn": {
+     "Fn::GetAtt": [
+      "KbHierarchicalRole3FAB7B99",
+      "Arn"
+     ]
+    },
+    "StorageConfiguration": {
+     "OpensearchServerlessConfiguration": {
+      "CollectionArn": {
+       "Fn::GetAtt": [
+        "ZapnetKbCollectionVectorCollection74125946",
+        "Arn"
+       ]
+      },
+      "FieldMapping": {
+       "MetadataField": "AMAZON_BEDROCK_METADATA",
+       "TextField": "AMAZON_BEDROCK_TEXT_CHUNK",
+       "VectorField": "zapnet_hierarchical_vec"
+      },
+      "VectorIndexName": "zapnet-kb-hierarchical-idx"
+     },
+     "Type": "OPENSEARCH_SERVERLESS"
+    }
+   },
+   "DependsOn": [
+    "KbHierarchicalKBCRPolicy439E9679",
+    "KbHierarchicalKBIndexManageIndexPolicy1D01520C",
+    "KbHierarchicalKBIndexVectorIndex6C633FFF",
+    "KbHierarchicalRoleDefaultPolicy6CDCF8AD",
+    "KbHierarchicalRole3FAB7B99"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbHierarchical/MyCfnKnowledgeBase"
+   }
+  },
+  "KbHierarchicalKBCRPolicy439E9679": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": "bedrock:CreateKnowledgeBase",
+       "Effect": "Allow",
+       "Resource": "*"
+      },
+      {
+       "Action": [
+        "bedrock:DeleteKnowledgeBase",
+        "bedrock:TagResource",
+        "bedrock:UpdateKnowledgeBase"
+       ],
+       "Effect": "Allow",
+       "Resource": "arn:aws:bedrock:us-west-2:509852961276:knowledge-base/*"
+      },
+      {
+       "Action": "iam:PassRole",
+       "Effect": "Allow",
+       "Resource": {
+        "Fn::GetAtt": [
+         "KbHierarchicalRole3FAB7B99",
+         "Arn"
+        ]
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "KbHierarchicalKBCRPolicy439E9679",
+    "Roles": [
+     {
+      "Ref": "KbHierarchicalRole3FAB7B99"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/KbHierarchical/KBCRPolicy/Resource",
+    "cdk_nag": {
+     "rules_to_suppress": [
+      {
+       "reason": "Bedrock CreateKnowledgeBase can't be restricted by resource.",
+       "id": "AwsSolutions-IAM5"
+      }
+     ]
+    }
+   }
+  },
+  "DsSemanticDataSourceB32CC93C": {
+   "Type": "AWS::Bedrock::DataSource",
+   "Properties": {
+    "DataSourceConfiguration": {
+     "S3Configuration": {
+      "BucketArn": {
+       "Fn::GetAtt": [
+        "KbSourceBucketF3D74AC4",
+        "Arn"
+       ]
+      }
+     },
+     "Type": "S3"
+    },
+    "KnowledgeBaseId": {
+     "Fn::GetAtt": [
+      "KbSemanticMyCfnKnowledgeBase06F7E8A2",
+      "KnowledgeBaseId"
+     ]
+    },
+    "Name": "zapnet-kb-semantic-s3",
+    "VectorIngestionConfiguration": {
+     "ChunkingConfiguration": {
+      "ChunkingStrategy": "SEMANTIC",
+      "SemanticChunkingConfiguration": {
+       "BreakpointPercentileThreshold": 95,
+       "BufferSize": 0,
+       "MaxTokens": 300
+      }
+     }
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/DsSemantic/DataSource"
+   }
+  },
+  "DsHierarchicalDataSource9B490F86": {
+   "Type": "AWS::Bedrock::DataSource",
+   "Properties": {
+    "DataSourceConfiguration": {
+     "S3Configuration": {
+      "BucketArn": {
+       "Fn::GetAtt": [
+        "KbSourceBucketF3D74AC4",
+        "Arn"
+       ]
+      }
+     },
+     "Type": "S3"
+    },
+    "KnowledgeBaseId": {
+     "Fn::GetAtt": [
+      "KbHierarchicalMyCfnKnowledgeBase7692A07E",
+      "KnowledgeBaseId"
+     ]
+    },
+    "Name": "zapnet-kb-hierarchical-s3",
+    "VectorIngestionConfiguration": {
+     "ChunkingConfiguration": {
+      "ChunkingStrategy": "HIERARCHICAL",
+      "HierarchicalChunkingConfiguration": {
+       "LevelConfigurations": [
+        {
+         "MaxTokens": 1500
+        },
+        {
+         "MaxTokens": 300
+        }
+       ],
+       "OverlapTokens": 60
+      }
+     }
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/DsHierarchical/DataSource"
+   }
+  },
+  "CustomersTableB554B793": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "customer_id",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "KeySchema": [
+     {
+      "AttributeName": "customer_id",
+      "KeyType": "HASH"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/CustomersTable/Resource"
+   }
+  },
+  "CasesTableABF7127D": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "case_id",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "KeySchema": [
+     {
+      "AttributeName": "case_id",
+      "KeyType": "HASH"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/CasesTable/Resource"
+   }
+  },
+  "CreditsTable13AC5EA8": {
+   "Type": "AWS::DynamoDB::Table",
+   "Properties": {
+    "AttributeDefinitions": [
+     {
+      "AttributeName": "credit_id",
+      "AttributeType": "S"
+     }
+    ],
+    "BillingMode": "PAY_PER_REQUEST",
+    "KeySchema": [
+     {
+      "AttributeName": "credit_id",
+      "KeyType": "HASH"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/CreditsTable/Resource"
+   }
+  },
+  "Paramkbsemanticid044941F0": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/kb/semantic/id",
+    "Type": "String",
+    "Value": {
+     "Fn::GetAtt": [
+      "KbSemanticMyCfnKnowledgeBase06F7E8A2",
+      "KnowledgeBaseId"
+     ]
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/Paramkb_semantic_id/Resource"
+   }
+  },
+  "Paramkbsemanticdsid894335CB": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/kb/semantic/ds_id",
+    "Type": "String",
+    "Value": {
+     "Fn::GetAtt": [
+      "DsSemanticDataSourceB32CC93C",
+      "DataSourceId"
+     ]
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/Paramkb_semantic_ds_id/Resource"
+   }
+  },
+  "ParamkbhierarchicalidFF4EE502": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/kb/hierarchical/id",
+    "Type": "String",
+    "Value": {
+     "Fn::GetAtt": [
+      "KbHierarchicalMyCfnKnowledgeBase7692A07E",
+      "KnowledgeBaseId"
+     ]
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/Paramkb_hierarchical_id/Resource"
+   }
+  },
+  "Paramkbhierarchicaldsid5567DF30": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/kb/hierarchical/ds_id",
+    "Type": "String",
+    "Value": {
+     "Fn::GetAtt": [
+      "DsHierarchicalDataSource9B490F86",
+      "DataSourceId"
+     ]
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/Paramkb_hierarchical_ds_id/Resource"
+   }
+  },
+  "Params3kbsourcebucketED224101": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/s3/kb_source_bucket",
+    "Type": "String",
+    "Value": {
+     "Ref": "KbSourceBucketF3D74AC4"
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/Params3_kb_source_bucket/Resource"
+   }
+  },
+  "Paramddbcustomers9B7C187A": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/ddb/customers",
+    "Type": "String",
+    "Value": {
+     "Ref": "CustomersTableB554B793"
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/Paramddb_customers/Resource"
+   }
+  },
+  "ParamddbcasesC304E0FB": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/ddb/cases",
+    "Type": "String",
+    "Value": {
+     "Ref": "CasesTableABF7127D"
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/Paramddb_cases/Resource"
+   }
+  },
+  "Paramddbcredits8351449A": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/ddb/credits",
+    "Type": "String",
+    "Value": {
+     "Ref": "CreditsTable13AC5EA8"
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/Paramddb_credits/Resource"
+   }
+  },
+  "Paramosscollectionarn068E4528": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/oss/collection_arn",
+    "Type": "String",
+    "Value": {
+     "Fn::GetAtt": [
+      "ZapnetKbCollectionVectorCollection74125946",
+      "Arn"
+     ]
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/Paramoss_collection_arn/Resource"
+   }
+  },
+  "CDKMetadata": {
+   "Type": "AWS::CDK::Metadata",
+   "Properties": {
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/+1XbW/bNhD+LdHHgVHbeOvQfJqSOEXXvHiWF2AIAoMiLw4bihRIyq0m+L/vSEq2nHjp1i3DsO6DYYp3vHvujnx4PEgPvvs2fblHP9p9xu/3pSjSNneU3ROcmrd2lLZHNbsHd90mtHb6BCQ4uCw+AHM2OXSmBpIUUrP7SV1IwTLGwKIg+SYhCShmmsoJrXAiH83Ps4vs7fgEJQZKvaRyonFJg0IO1hndoGQJxuIC4MnhLZUWVjfk+FatMZTik/DWhoA9UgQaRDaNqtkjrGgoiqJTtFWEz4B16GUt/6O+4gLMmoMS1NDVEbVwHVIRfzcroitQFqhhdxYMBisxXWmLznNgtRGuidY8nGMtJULHbPivmNkoXRFBy7Q9p4ougK8B2w2EEBTBmnE+AHZ43a5uYqxba8lUS0ADBv8uaAld/ai1dQn8CCvUJpURiomKSgSia+W2dPz6jHWVRs+d65me9Kv6UgcEXupwl929U1IoWMtiij4n5HwL/J9Y9xSeL46VJOUAjoCQ5q25JjOd7mcDeEL0jwJ8rsr9ayrwLAF+recnMIqPgXRc5EPrzc20lzzy8nh6B1X9/rRPte1Wk53M94zOd04/d8x/m/2vsDhhg/Z3ZwHcYMMSbt33Sn+UwBfgr2qvdEIdzXVtGKyIpGXBadqe1iqcTSQVpnl/uu+o4hJM92XwSIv1yZe0wT6mF4VowtCr6Lo/+yV2QabJxa+9eFmxzSivCwWuN2K79uCt0XXVT0q9mGKLoyJxfE98H8WMqAbUuAX5ofgh7O2QtsGir4VQi1NtSurnfswvLzx/VRVmlXqTZ3pxBkuQVwcoPs1m2dkuiDgRYvjCkAfJvO3KMmBcUEthtPKlHw+bz3UzNN4oxA0W27KwP/oyr4gdzZGXEUma+T+CmG16NoiE8EbRUnPslme0CL1TRY0TXvYeAt+rDSrXVH6Y+5uqEBLZdXEeizLJfplPxtP5dPzTz+N89kRn7PH/B1yERIeUYZZt6R8beKMsJtSgIwcmJjKOB3W1QeuKyhrW1fxf7y/oRULsNbHfOK6t0+UUbOC+rUdLuNw7wQO9idFLwcEE9gxnBanX00R8vyge9hJZr2Zh9dx03zbtDXj9y9pVtVuRl+mrdPTq9d4P+OiStLAvFqDAIMUsYZ+K8BRjWmFINb7r0nbni+oKH07aDF5Qa9KPkm3ez0dD2t8YnC+DslAcPnUm3/nxikwad6fVi1H6Jn2998EKsd8xaTqN/78BRNkvhloPAAA="
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetDataStack/CDKMetadata/Default"
+   }
+  }
+ },
+ "Conditions": {
+  "ZapnetKbCollectionIsDataAccessPolicyNotEmpty2B3E2639": {
+   "Fn::Not": [
+    {
+     "Fn::Equals": [
+      0,
+      2
+     ]
+    }
+   ]
+  }
+ },
+ "Outputs": {
+  "ParamkbsemanticidOutput": {
+   "Description": "/zapnet/kb/semantic/id",
+   "Value": {
+    "Fn::GetAtt": [
+     "KbSemanticMyCfnKnowledgeBase06F7E8A2",
+     "KnowledgeBaseId"
+    ]
+   }
+  },
+  "ParamkbsemanticdsidOutput": {
+   "Description": "/zapnet/kb/semantic/ds_id",
+   "Value": {
+    "Fn::GetAtt": [
+     "DsSemanticDataSourceB32CC93C",
+     "DataSourceId"
+    ]
+   }
+  },
+  "ParamkbhierarchicalidOutput": {
+   "Description": "/zapnet/kb/hierarchical/id",
+   "Value": {
+    "Fn::GetAtt": [
+     "KbHierarchicalMyCfnKnowledgeBase7692A07E",
+     "KnowledgeBaseId"
+    ]
+   }
+  },
+  "ParamkbhierarchicaldsidOutput": {
+   "Description": "/zapnet/kb/hierarchical/ds_id",
+   "Value": {
+    "Fn::GetAtt": [
+     "DsHierarchicalDataSource9B490F86",
+     "DataSourceId"
+    ]
+   }
+  },
+  "Params3kbsourcebucketOutput": {
+   "Description": "/zapnet/s3/kb_source_bucket",
+   "Value": {
+    "Ref": "KbSourceBucketF3D74AC4"
+   }
+  },
+  "ParamddbcustomersOutput": {
+   "Description": "/zapnet/ddb/customers",
+   "Value": {
+    "Ref": "CustomersTableB554B793"
+   }
+  },
+  "ParamddbcasesOutput": {
+   "Description": "/zapnet/ddb/cases",
+   "Value": {
+    "Ref": "CasesTableABF7127D"
+   }
+  },
+  "ParamddbcreditsOutput": {
+   "Description": "/zapnet/ddb/credits",
+   "Value": {
+    "Ref": "CreditsTable13AC5EA8"
+   }
+  },
+  "ParamosscollectionarnOutput": {
+   "Description": "/zapnet/oss/collection_arn",
+   "Value": {
+    "Fn::GetAtt": [
+     "ZapnetKbCollectionVectorCollection74125946",
+     "Arn"
+    ]
+   }
+  },
+  "ExportsOutputFnGetAttCustomersTableB554B793Arn983124AF": {
+   "Value": {
+    "Fn::GetAtt": [
+     "CustomersTableB554B793",
+     "Arn"
+    ]
+   },
+   "Export": {
+    "Name": "ZapnetDataStack:ExportsOutputFnGetAttCustomersTableB554B793Arn983124AF"
+   }
+  },
+  "ExportsOutputFnGetAttCasesTableABF7127DArnA5EF4699": {
+   "Value": {
+    "Fn::GetAtt": [
+     "CasesTableABF7127D",
+     "Arn"
+    ]
+   },
+   "Export": {
+    "Name": "ZapnetDataStack:ExportsOutputFnGetAttCasesTableABF7127DArnA5EF4699"
+   }
+  },
+  "ExportsOutputFnGetAttCreditsTable13AC5EA8ArnB299C72C": {
+   "Value": {
+    "Fn::GetAtt": [
+     "CreditsTable13AC5EA8",
+     "Arn"
+    ]
+   },
+   "Export": {
+    "Name": "ZapnetDataStack:ExportsOutputFnGetAttCreditsTable13AC5EA8ArnB299C72C"
+   }
+  },
+  "ExportsOutputRefCustomersTableB554B793C1CB863D": {
+   "Value": {
+    "Ref": "CustomersTableB554B793"
+   },
+   "Export": {
+    "Name": "ZapnetDataStack:ExportsOutputRefCustomersTableB554B793C1CB863D"
+   }
+  },
+  "ExportsOutputRefCasesTableABF7127DF003CC3B": {
+   "Value": {
+    "Ref": "CasesTableABF7127D"
+   },
+   "Export": {
+    "Name": "ZapnetDataStack:ExportsOutputRefCasesTableABF7127DF003CC3B"
+   }
+  },
+  "ExportsOutputRefCreditsTable13AC5EA80B87C786": {
+   "Value": {
+    "Ref": "CreditsTable13AC5EA8"
+   },
+   "Export": {
+    "Name": "ZapnetDataStack:ExportsOutputRefCreditsTable13AC5EA80B87C786"
+   }
+  }
+ },
+ "Parameters": {
+  "BootstrapVersion": {
+   "Type": "AWS::SSM::Parameter::Value<String>",
+   "Default": "/cdk-bootstrap/hnb659fds/version",
+   "Description": "Version of the CDK Bootstrap resources in this environment, automatically retrieved from SSM Parameter Store. [cdk:skip]"
+  }
+ },
+ "Rules": {
+  "CheckBootstrapVersion": {
+   "Assertions": [
+    {
+     "Assert": {
+      "Fn::Not": [
+       {
+        "Fn::Contains": [
+         [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+         ],
+         {
+          "Ref": "BootstrapVersion"
+         }
+        ]
+       }
+      ]
+     },
+     "AssertDescription": "CDK bootstrap stack version 6 required. Please run 'cdk bootstrap' with a recent version of the CDK CLI."
+    }
+   ]
+  }
+ }
+}

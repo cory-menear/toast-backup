@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Configure and Report on Deferred Amounts and Sales - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Configuring-Deferred-Sales-for-Gift-Certificates-and-Other-Menu-Items" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to configure a menu item or gift certificate to defer sales in Toast reporting."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Configuring-Deferred-Sales-for-Gift-Certificates-and-Other-Menu-Items English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Reporting---Business-Analytics All-POS---Location-Operations-Reporting---Business-Analytics-Sales-Reports User-Guide gift-certificates sales revenue store sold house-accounts reporting payments hide-columns general-message location-filter Advanced-properties Bulk-management integration-partner private-event
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Configure and Report on Deferred Amounts and Sales</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to configure a menu item or gift certificate to defer sales in Toast reporting.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><span style="font-size: 18px;"><a id="top" name="top"></a><span style="color: #ff4c00;">In this Article:</span></span></p>
+<ul><li><a href="#Overview">Deferred Amount Overview</a></li><li><a href="#config">Configure Deferred Sales</a></li><li><a href="#foind">Deferred Sales in Reporting</a></li><li><a href="#additional">Additional Resources</a></li></ul>
+<p> </p>
+<h2><a id="Overview" name="Overview"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Deferred Amount Overview</span></span></strong></h2>
+<p>A deferred amount is a sale that is excluded from your net sales calculation. In most cases, this figure would indicate that a gift certificate was sold or the value was added, as it's merely store credit being extended to a customer to be redeemed later -- it's not actual revenue. The revenue for the store is realized when the gift certificate is later redeemed/spent in the store. Another example of deferred amounts is adding value to a house account that has not yet been paid by your guest (see <a href="https://central.toasttab.com/s/article/House-Accounts-1492809352564" target="_blank">Get Started With House Accounts</a> to learn more). </p>
+<p> </p>
+<p><img alt="deferred amount on Sales Summary report" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOLf&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NKUf" style="width: 329px;height: 238px;"/><div class="image-description">📷 Image: deferred amount on Sales Summary report</div></p>
+<p> </p>
+<p><strong>Deferred sales</strong> shows the net amount of sales (like gift cards or house accounts) that were sold on a given day and that are <em>excluded</em> from net sales (since it's a sale for a future date without payment). <br/><br/><strong>Paid in total</strong> shows payments received in your chosen date range for orders that are <em>not</em> within that same date range. For example, a prepaid future order, or a prepaid invoice for catering or a private event.<br/><br/>Any menu item can be configured to be a deferred amount in overview and financial reporting. Examples include gift certificates, vouchers, charitable items, and more.</p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> Online orders and orders placed through a delivery integration partner will <em>not</em> automatically be counted as deferred sales in Toast reporting.</p>
+<p><br/><br/> </p>
+<h2><span style="color: #ff4c00;"><strong><a id="config" name="config" style="color: #ff4c00;">Configure Deferred Sales</a></strong></span></h2>
+<p>To configure deferred sales, follow these steps:</p>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <b><i>Menus</i></b> &gt;<strong><em> Bulk management </em></strong>&gt; <strong><em>Advanced properties.</em></strong></li><li>Expand your menu by using the <b><i>&gt;</i></b> icons on the left until you find the desired item. Select the name of the<i><b> item</b></i>. </li><li>Scroll down the item details page until you reach the <strong>Reporting</strong> section. Select <i><b>Yes</b></i> for the <strong><em>Defer Revenue</em></strong> setting. Note that if you select <b>Yes</b>, you can't add a sales category to this item, since deferred items don't get categorized with the rest of the revenue items.</li><li><strong><em>Save</em></strong> and <strong><em>publish</em></strong> your changes.</li></ol>
+<p><br/><br/> </p>
+<h2><strong><span style="color: #ff4c00;"><a id="foind" name="foind" style="color: #ff4c00;">Deferred Sales in Reporting</a></span></strong></h2>
+<p>Navigate to <strong><em>Menus </em></strong>&gt; <strong><em>Reports</em></strong> &gt; <strong><em>Product mix</em></strong>. Select your desired date and location filter, and then select <strong><em>Update</em></strong> to run the PMIX report. On the table of items, an icon will appear next to the name of deferred revenue items. You can mouse over them to reveal a description. While the description says, "Gift card is not included in the total amount"<strong> </strong>- this is a general message that the item listed is deferred and, therefore, not contributing to net sales for that period of time.<br/> </p>
+<p><img alt="deferred sales tooltip" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOLf&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NKVT" style="width: 386px;height: 181px;"/><div class="image-description">📷 Image: deferred sales tooltip</div></p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note: </span>Accepting payment for a balance to pay off house accounts is <em><strong>Deferred</strong></em> in overview and financial reporting. Any kind of payment can pay these balances.</p>
+<p> </p>
+<p>On the Sales Summary report, you'll see the Revenue Summary section that will show <strong>Deferred (gift cards)</strong> and <strong>Deferred (house accounts) </strong>when applicable. These values will also be shown on the Accounting Overview report:</p>
+<p> </p>
+<p><img alt="Deferred Sales on accounting overview report" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOLf&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NKVs" style="width: 417px;height: 133px;"/><div class="image-description">📷 Image: Deferred Sales on accounting overview report</div> </p>
+<p><br/>If you want to view a list of items that make up the deferred sales amount that you see on a report, navigate to <i><b>Reports</b></i> &gt; <strong><em>Menus</em></strong> &gt; <strong><em>Item details. </em></strong>Select <b>S<em>how/hide columns</em></b><em>,</em> and make sure <strong><em>Deferred</em></strong><strong> </strong>is checked off so that it appears on your report.<br/> </p>
+<div id="" style="left: 60px;top: 2966.95px;"><br/> </div>
+<h2 style="left: 60px;top: 2966.95px;"><strong><a id="additional" name="additional"><span style="color: #ff4c00;"><span style="font-size: 20px;">Additional Resources for Deferred Sales</span></span></a></strong></h2>
+<ul><li style="left: 60px;top: 2966.95px;"><a href="https://central.toasttab.com/s/article/Sales-Summary-Report" target="_blank">Sales Summary Report Overview</a></li><li style="left: 60px;top: 2966.95px;"><a href="https://central.toasttab.com/s/article/Accounting-Reports-Overview" target="_blank">Accounting Reports Overview</a></li></ul>
+<div style="left: 60px;top: 2966.95px;"><br/><br/> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

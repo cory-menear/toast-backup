@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Configure and Assign Prep Stations - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Prep-Stations-Basics" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to add prep stations, configure your printers to print the correct prep station&#x27;s tickets, and assign menu items to the appropriate prep station."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Prep-Stations-Basics English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Order-Management All-POS---Location-Operations-Order-Management-Item-Routing---Prep-Stations Configuration User-Guide prep-stations Toast-Web assignments configuring printers tickets expediter advanced-properties fulfillment instructions preparation try-power
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Configure and Assign Prep Stations</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to add prep stations, configure your printers to print the correct prep station&#x27;s tickets, and assign menu items to the appropriate prep station.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p style="text-align: center;"><b><i>Learn essential Toast Web configurations for going live! </i></b><strong><i>Select</i></strong><b><i> the button below to start this learning path.</i></b><br/> </p>
+<p style="text-align: center;"><a href="https://toast-classroom.workramp.io/paths/01915659-1453-72db-afbc-d302686dfcb5" style="display: inline-block;padding: 11px 24px 13px;font-size: 16px;margin: 0 0.3em 0.3em 0;border-radius: 8px;text-decoration: none;font-weight: 600;color: #ffffff;background-color: #ff4c00;text-align: center;transition: all 0.2s;" target="_blank">Getting Started With Toast Web</a></p>
+<p> </p>
+<p><span style="font-size: 18px;"><a id="top" name="top"><span style="color: #ff4c00;">In this Article: </span></a></span></p>
+<ul><li><a href="#prep_stations">Configure Your Prep Stations </a></li><li><a href="#printers">Set Up Your Printers</a></li><li><a href="#routing">Route Your Menu to Prep Stations</a></li><li><a href="#twoprinters">Print One Prep Station's Tickets at Two Printers</a></li></ul>
+<p> </p>
+<h2><span style="font-size: 20px;"><a id="prep_stations" name="prep_stations"><b><span style="color: #ff4c00;">Configure Your Prep Stations </span></b></a></span></h2>
+<div>
+<p>To learn how to configure your prep stations and route your menu to them, watch the following video or read the steps below. </p>
+ 
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;width: 100%;">
+<p>If no prep stations are set to <strong>Send to Expediter:</strong></p>
+<ul><li>ALL prep stations will then send to the Expediter KDS device</li><li>The Expediter will show items from all prep stations</li></ul>
+</td></tr></tbody></table>
+<br/>
+<p style="text-align: center;">Overview of configuring and assigning prep stations.</p>
+ 
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <strong><em>Kitchen </em></strong>&gt; <strong><em>Kitchen stations </em></strong>&gt; <strong><em>Prep stations</em></strong>.
+<ul><li>If you wish to create a prep station, select <strong><em>+ Add</em></strong> then proceed to Step 2.</li><li>If you wish to configure an existing prep station, find the prep station from the list and change its settings as needed. Then,<strong> save</strong> and<strong> publish</strong> your changes.</li></ul>
+</li><li>Fill out the following for each new prep station:
+<ul><li><b>Station Name</b> - This can be something as simple as "Grill." </li><li><b>Send to </b>- You can select <strong>Expediter only</strong>, <strong>Prep Station only</strong>, or <strong>Prep station and Expediter </strong>depending on your kitchen preferences. To learn more, see the <strong>Expediter</strong> section of our <a href="https://central.toasttab.com/s/article/Basic-Kitchen-Configuration?r=239&amp;ui-knowledge-components-aura-actions.KnowledgeArticleVersionCreateDraftFromOnlineAction.createDraftFromOnlineArticle=1" target="_blank">Get Started with Kitchen Configuration</a> article. 
+<ul><li><strong>Expediter only </strong>- Item will not appear at prep stations and will be sent directly to expo. This is typically used for drinks or sauces that don't require preparation.</li><li><strong>Prep station only</strong> - Item will not go to expo.</li><li><strong>Prep station and Expediter </strong>- Item will appear at both prep stations and expo.</li></ul>
+</li><li><b>Other Stations</b> - If you're looking to configure items to go to more than one prep station, set your additional prep stations here. For example, if you have a bakery and would like certain orders to go to the baked goods station <em>and</em> the bagging station, you can add the bagging station as the <strong>Other Station</strong>.</li><li><b>Ticket Printer</b> - Here you can link a printer you've added in Toast Web to your prep station. Simply open the drop-down menu and select the printer you'd like to use. </li><li><b>Always Print Tickets</b> - If this option is checked, tickets will automatically be printed when items are routed to the prep station. If it's not checked, tickets will only print in Offline Mode. </li><li><b>Changing Prep Station Printers - If at any point you'd like to switch the printer assigned to a given prep station, ensure that the printer is set up in Toast Web and select the new printer from the drop-down menu under the prep station in question<br/></b></li></ul>
+</li><li><em><strong>Save </strong></em>and <em><strong>publish</strong></em> your changes.</li></ol>
+</div>
+<p> </p>
+<p><br/> </p>
+<h2><span style="font-size: 20px;"><a id="printers" name="printers"><b><span style="color: #ff4c00;">Set Up Your Prep Station Printer(s)</span></b></a></span></h2>
+<p>Next, you'll set up your printers and connect them to their appropriate prep stations.<br/> </p>
+<ol><li>To set up your new printer using the Printer Plug &amp; Play, make sure your printer is powered on and plugged into your Toast device using the provided cable.</li><li>Then, navigate to <strong><em>Setup </em></strong>&gt; <em><strong>Printer Setup </strong></em>on the main menu of your Toast app, and follow the on-screen instructions.  <br/><br/><table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;width: 100%;">
+<p>If a printer is already configured and you're just <em>replacing</em> an existing printer, you should check your prep stations and make sure they're appropriately assigned after following the<strong> Printer Setup</strong> steps directly on your device. The prep stations may have been re-routed. </p>
+</td></tr></tbody></table>
+</li><li>Select your desired printer from the list (for printing prep station tickets).</li><li>Select <strong><em>Prep Stations</em></strong>.</li><li>Choose your desired prep station.</li><li>Select <strong><em>Save Changes</em></strong> to confirm your selection.</li></ol>
+<p><br/><span style="color: #ff4c00;">Note:</span> You can't assign multiple printers to a prep station. If you'd like to use additional printers (for example, if you have a Pizza prep station and you want to print the tickets near the cold ingredients and also by the oven's exit), you'll need to create a duplicate prep station for it ​​​​​​.</p>
+<p><br/>You can also enable sequenced prep station to expediter fulfillment. This ensures that the expo can't fulfill the ticket until all work at applicable prep stations is fulfilled. <br/><br/></p>
+<ol style="list-style-type: decimal;"><li>In Toast Web, navigate to <em><strong>Kitchen</strong></em> &gt; <em><strong>Printers, tickets, &amp; KDS devices</strong></em> &gt; <em><strong>Kitchen</strong></em>.</li><li>Scroll down to the <strong>Expediter</strong> section. Select the<em><strong> checkbox </strong></em>next to the <strong>Sequenced Prep to Expo Fulfillment</strong> setting to enable the setting. </li><li><strong><em>Save </em></strong>and <strong><em>publish </em></strong>any changes.<br/><br/></li></ol>
+<p>When this setting is enabled, if you try to fulfill an order at the expediter station before the prep stations have been fulfilled, you will receive an error pop-up preventing you from proceeding until all prep stations have been fulfilled. This pop-up can be overridden by a manager passcode or swipe if necessary. <br/><br/>With this setting, it is recommended to set up an expo-only prep station to be used for drinks or sauces that don't require preparation. For more information, see <a href="https://central.toasttab.com/s/article/Setting-Up-an-Expediter" target="_self">Set Up an Expediter</a>.<br/><br/><br/> </p>
+<h2><strong><span style="font-size: 20px;"><a id="routing" name="routing"><span style="color: #ff4c00;">Route Your Menu to Prep Stations</span></a></span></strong></h2>
+<p>Getting your orders to the right places in your kitchen is a vital aspect of the business. With printers and prep stations properly created in Toast Web, you can route specific menu items to your prep stations. </p>
+<p><br/><span style="color: #ff4c00;">Note: </span>Menu items that are not assigned to <b>ANY</b> prep stations will by default route to<b> ALL</b> prep stations.<br/> </p>
+<ol><li>In Toast Web, navigate to <strong><em>Menus </em></strong>&gt; <strong><em>Menu management </em></strong>&gt; <strong><em>Advanced properties.</em></strong></li><li>Open the <strong><em>Show/Hide </em></strong>drop-down and select <strong><em>Prep Stations</em></strong>. If other options are checked, select them again to remove them from the advanced properties table to. </li><li>Use the <strong><em>caret (arrow)</em></strong><strong><em> icons</em></strong> to expand your menu to see menu groups and items as needed, and then use the <strong>Prep Stations </strong>drop-down to route the item, group, or menu to its appropriate prep station. If there's a specific item within a group that goes to a different prep station, you can configure the group first and then change the prep station assignment for that particular item.
+<ol><li><span style="color: #ff4c00;">Note: </span>Items and groups will inherit prep station assignments from the parent. You can use the Advanced Properties page to change the prep station for a specific item if it should be <em>different</em> than the inherited prep station - there is no reason you would need to select prep stations that are already inherited from the parent (for example, if the <strong>Hot </strong>prep station is already inherited for an item, you don't need to select <strong>Hot</strong> from the prep station drop-down). </li></ol>
+</li><li><strong><em>Save</em></strong> and <strong><em>publish</em></strong> your changes.</li></ol>
+<p> </p>
+<p>If items aren't printing where you want them to print, ensure that you have the correct prep station(s) assigned to that part of your menu and that the prep stations themselves are assigned to the desired printers. Additionally, try power cycling your devices after the above Step 4. Items that are not assigned to <i>any</i> prep stations will send to <u><b>ALL</b></u> prep stations by default.</p>
+<p><br/><br/> </p>
+<h2><a id="twoprinters" name="twoprinters"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Print One Prep Station's Tickets at Two Printers</strong></span></span></a></h2>
+<p>If you want to use two different printers to print tickets from one prep station, try this setup using the instructions provided earlier in the <a href="#routing" target="_self">Route Your Menu to Prep Stations</a> section of this article:<br/> </p>
+<ol><li>Create two different prep stations.</li><li>Choose two printers to use and connect one prep station to each printer.</li><li>Route the same menus/items to <em>both</em> prep stations. Since they'll be going to both prep stations, tickets will print at both printers.</li></ol>
+<p><br/><br/> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

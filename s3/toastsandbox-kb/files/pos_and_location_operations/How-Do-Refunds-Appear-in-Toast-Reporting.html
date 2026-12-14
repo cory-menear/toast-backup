@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>View Refunds in Toast Reporting - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/How-Do-Refunds-Appear-in-Toast-Reporting" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to review data on refunds in Toast Web or on the POS in your Sales Summary, Sales, and Accounting reports."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/How-Do-Refunds-Appear-in-Toast-Reporting English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Reporting---Business-Analytics All-POS---Location-Operations-Reporting---Business-Analytics-Payment-Reports User-Guide reporting cash payments card Toast-Web general-ledger net-sales mandatory-gratuities service-charges automatically-subtracted dining-options
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>View Refunds in Toast Reporting</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to review data on refunds in Toast Web or on the POS in your Sales Summary, Sales, and Accounting reports.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="Top" name="Top"><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></a></p>
+<ul><li><a href="#refundsreport" target="_self">Refunds Report</a></li><li><a href="#Refunds_in_sales_summary_report" target="_self">Refunds in Sales Summary Report</a>
+<ul><li><a href="#Net_sales_tax_gratuity_tips" target="_self">Net Sales, Tax, Mandatory Gratuity, and Tips</a></li><li><a href="#Payments_Table" target="_self">Payments Summary Table</a></li><li><a href="#Custom_amount_refunds" target="_self">Custom Amount Refunds</a></li></ul>
+</li><li><a href="#Refunds_in_labor_and_menu_reports" target="_self">Refunds in Menu and Labor Reports</a></li><li><a href="#Refunds_in_accounting_reports" target="_self">Refunds in Accounting Reports</a></li><li><a href="#Cash_refunds_in_reporting" target="_self">Cash Refunds in Reporting</a></li></ul>
+<p> </p>
+<h2><a id="refundsreport" name="refundsreport"><span style="font-size: 20px;"><span style="color: #ff4c00;"><strong>Refunds Report</strong></span></span></a></h2>
+<p>The Refunds report can be found in <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a> by navigating to <strong><em>Reports</em></strong> &gt; <strong><em>Cash and loss management</em></strong> &gt; <strong><em>Refunds</em></strong>. All refunds within the selected date range appear here. You may review card details, original and refunded payments, the user who performed the refund, and comments related to the refund if applicable. Select each refund to open the Order Details page for more insight.<br/> </p>
+<p><br/> </p>
+<h2><strong><a id="Refunds_in_sales_summary_report" name="Refunds_in_sales_summary_report"><span style="color: #ff4c00;"><b><span style="font-size: 20px;">Refunds in the Sales Summary Report</span></b></span></a></strong></h2>
+<p>Refunds processed using the new refunds workflow will appear in the following areas of the Sales Summary report. <br/> </p>
+<h3><span style="font-size: 18px;"><a id="Net_sales_tax_gratuity_tips" name="Net_sales_tax_gratuity_tips"><span style="color: #ff4c00;">Net Sales, Tax, Mandatory Gratuity, and Tips</span></a></span></h3>
+<p>Refunds will decrease all relevant financial reporting figures on the day of the refund in Toast reports and nightly emails. This includes net sales, tax, <a href="https://central.toasttab.com/s/article/Mandatory-Gratuity-and-Service-Charges-in-Toast-POS-and-Payroll" target="_blank">mandatory gratuity</a>, and tips depending on the refund type selected (i.e. by item, entire check, tax only, or tip only). <br/><br/>If a refund is performed on a tip, it will appear in the <strong>Tips refunded</strong> field on the <strong>Tips Summary</strong> card of the Sales Summary report.</p>
+<p><br/>Adjustments to the above figures may also shift the value of other aspects of the report including Sales Categories, Revenue Centers, Dining Options, Tax Rates, Discounts, Service Charges, Service periods, and Service Areas. <br/><br/>Gross sales will not be reduced by refunded amounts because gross sales are calculated by adding net sales, refund amounts, and discount amounts together. <br/><br/>The following example shows how each type of refunded amount will appear within Toast Reporting. </p>
+<div style="margin-left: 40px;">
+<p><br/><strong>Scenario: </strong>A dine-in check closed during the Breakfast service in the Main Dining Room on December 14, contains the following refunds amounts on December 15th:</p>
+ 
+<div style="overflow-x: auto;">
+<table border="1" style="width: 100%;height: 380.359px;"><tbody><tr style="height: 34.5781px;"><td colspan="1" rowspan="1" style="width: 150px;text-align: center;background-color: #fce8e5;"><b>Reporting Component</b></td><td colspan="1" rowspan="1" style="text-align: center;background-color: #fce8e5;width: 150px;"><b>Refund Impact</b></td><td colspan="1" rowspan="1" style="background-color: #fce8e5;text-align: left;"><b>Notes</b></td></tr><tr style="height: 34.5781px;"><td colspan="1" rowspan="1">Total Net Sales</td><td colspan="1" rowspan="1" style="text-align: center;"><span style="color: #000000;">-$10.00</span></td><td colspan="1" rowspan="1">$5.00 Cheeseburger item + $5.00 Employer-Kept Service Charge</td></tr><tr style="height: 34.5781px;"><td colspan="1" rowspan="1" style="width: 150px;background-color: #f7f7f7;">Mandatory Gratuity</td><td colspan="1" rowspan="1" style="text-align: center;background-color: #f7f7f7;"><span style="color: #000000;">-$2.00</span></td><td colspan="1" rowspan="1" style="text-align: center;background-color: #f7f7f7;">---</td></tr><tr style="height: 34.5781px;"><td colspan="1" rowspan="1">Sales Category</td><td colspan="1" rowspan="1" style="text-align: center;"><span style="color: #000000;">-$5.00</span></td><td colspan="1" rowspan="1">Falls under <em><strong>"Food" </strong></em>sales category in the breakdown. </td></tr><tr style="height: 34.5781px;"><td colspan="1" rowspan="1" style="background-color: #f7f7f7;">Tax</td><td colspan="1" rowspan="1" style="text-align: center;background-color: #f7f7f7;"><span style="color: #000000;">-$1.50</span></td><td colspan="1" rowspan="1" style="text-align: center;background-color: #f7f7f7;">---</td></tr><tr style="height: 34.5781px;"><td colspan="1" rowspan="1">Tips</td><td colspan="1" rowspan="1" style="text-align: center;"><span style="color: #000000;">-$3.00</span></td><td colspan="1" rowspan="1" style="text-align: center;">---</td></tr><tr style="height: 34.5781px;"><td colspan="1" rowspan="1" style="background-color: #f7f7f7;">Tips Refunded</td><td colspan="1" rowspan="1" style="text-align: center;background-color: #f7f7f7;">$3.00</td><td colspan="1" rowspan="1" style="background-color: #f7f7f7;">Note, this figure displays the amount of tips refunded on this day as a positive value. </td></tr><tr style="height: 34.5781px;"><td colspan="1" rowspan="1">Dining Option</td><td colspan="1" rowspan="1" style="text-align: center;"><span style="color: #000000;">-$10.00</span></td><td colspan="1" rowspan="1">Falls under <em><strong>"Dine-In"</strong></em> dining option in the breakdown. This includes $5.00 for the Cheeseburger item and $5.00 for the Employer-Kept Service Charge. </td></tr><tr style="height: 34.5781px;"><td colspan="1" rowspan="1" style="background-color: #f7f7f7;">Revenue Center</td><td colspan="1" rowspan="1" style="text-align: center;background-color: #f7f7f7;"><span style="color: #000000;">-$10.00</span></td><td colspan="1" rowspan="1" style="text-align: center;background-color: #f7f7f7;">---</td></tr><tr style="height: 34.5781px;"><td colspan="1" rowspan="1">Service</td><td colspan="1" rowspan="1" style="text-align: center;"><span style="color: #000000;">-$10.00</span></td><td colspan="1" rowspan="1">Falls under <em><strong>"Breakfast"</strong></em> service period in the breakdown. This included $5.00 for the Cheeseburger item and $5.00 for the Employer-Kept Service Charge. </td></tr><tr style="height: 34.5781px;"><td colspan="1" rowspan="1" style="background-color: #f7f7f7;">Service Area</td><td colspan="1" rowspan="1" style="text-align: center;background-color: #f7f7f7;"><span style="color: #000000;">-$10.00</span></td><td colspan="1" rowspan="1" style="background-color: #f7f7f7;">Falls under <em><strong>"Main Dining Room"</strong></em> service area in the breakdown. This included $5.00 for the Cheeseburger item and $5.00 for the Employer-Kept Service Charge.</td></tr></tbody></table>
+</div>
+</div>
+<p><br/><br/> </p>
+<h2><span style="font-size: 18px;"><a id="Payments_Table" name="Payments_Table"><span style="color: #ff4c00;">Payments Summary Table</span></a></span></h2>
+<p>In the Payments Summary table on the Sales Summary report, a refunds column shows any refund amounts issued on each payment type. Please note that refunds are only currently supported on credit, Toast Gift Card, and cash payments. </p>
+<div style="margin-left: 40px;"><br/><img alt="Payments Summary table showing a Refunds column" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Aoes&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008g5b2" style="width: 438px;height: 256px;"/><div class="image-description">📷 Image: Payments Summary table showing a Refunds column</div></div>
+<p><br/>Additionally, the Refunds column does not contain any refunded tip amounts. These amounts are automatically subtracted from the <i><b>Tips</b></i> column in the table. Please note, this does not however apply to the <i><b>Gratuity</b></i> column (Tip/Grat %) - refunded mandatory gratuity service charges <i><b>are not</b></i> automatically subtracted from the Gratuity column but are instead represented in the <i><b>Refunds</b></i> column. <br/> </p>
+<p><br/> </p>
+<p><span style="font-size: 18px;"><a id="Custom_amount_refunds" name="Custom_amount_refunds"><span style="color: #ff4c00;">Custom Amount Refunds</span></a></span></p>
+<p>The <i><b>Custom Amount</b></i> refund type can be used to issue partial refunds, allowing you to enter a specific amount to be refunded on a payment. Because this refund type is not associated with specific items or any other check information, custom amount refunds are only able to affect top-level net sales figures and tips figures in reporting. <br/><br/>As a result, custom amount refunds do not have any effect on revenue centers, dining options, tax rates, discounts, service periods, and service areas. These refunds will still appear however in the Payments Summary card and in a separate line in the Sales Category Summary card on the day of the refund, which enables reconciliation between the Sales Category and Revenue Summary figures. </p>
+<p><br/><br/> </p>
+<h2><strong><a id="Refunds_in_labor_and_menu_reports" name="Refunds_in_labor_and_menu_reports"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Refunds in Labor and Menu Reports</span></span></b></a></strong></h2>
+<p>Menu reports, including Product Mix, Top Items, and Top Modifiers reports, and Labor reports <i><b>are not affected by refunds</b></i>. The net sales, item count, and jobs/employee reports will not be reduced on either the day of the original transaction or the day of the refund. </p>
+<p><br/><br/><br/><a id="Refunds_in_accounting_reports" name="Refunds_in_accounting_reports" style="background-color: #ffffff;"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Refunds in Accounting Reports</span></span></b></a></p>
+<p>In your accounting reports, general ledger (GL) codes that are mapped to the sales, tips, <a href="https://central.toasttab.com/s/article/Mandatory-Gratuity-and-Service-Charges-in-Toast-POS-and-Payroll" target="_blank">mandatory gratuities, employer-kept service charges</a>, and tax entities (depending on what was refunded) will be reduced by the refunded amount on the day of the refund. <br/><br/>There are now five general ledger (GL) entities related to refunds that can be mapped to a configured general ledger (GL) code:<br/> </p>
+<ul><li><b>Credit Card Refunds -</b> Represent the total refund amount issued on credit card payments on the day of the refund. </li><li><b>Cash Refunds</b> - Represent the total refund amount issued on cash payments on the day of the refund. </li><li><b>Gift Card Refunds</b> - Represent the total refund amount issued on gift card payments on the day of the refund. </li><li><b>Custom Amount Refunds</b> - Counterbalances refunds issued with the custom amount refund type as these refunds are not associated with specific net sales, tax, mandatory gratuity, or employer-kept service charges. This refund type prevents an "over" or "short" balance in the general ledger (GL) column within accounting reports when it is issued.</li><li><strong>Fundraising Refunds</strong> - Represent the total fundraising contributions refund amount on the day of the refund.</li></ul>
+<div style="margin-left: 40px;"> </div>
+<p><span style="color: #ff4c00;">Note: </span>If all of these entities are mapped to configured general ledger (GL) codes, refunds will no longer create an "over" or "short" amount in the general ledger (GL) columns of these reports. </p>
+<p><br/><br/> </p>
+<h2><strong><a id="Cash_refunds_in_reporting" name="Cash_refunds_in_reporting"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Cash Refunds in Reporting</span></span></b></a></strong></h2>
+<p>Cash refunds will appear summed in their own row in the Cash Drawer History report and as separate entries in the Cash Activity Audit report.</p>
+<div style="margin-left: 40px;"><br/><img alt="Sample Cash Activity Audit report showing a refund" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Aoes&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008fRDl" style="width: 382px;height: 164px;"/><div class="image-description">📷 Image: Sample Cash Activity Audit report showing a refund</div></div>
+<p><br/>Cash refunds are subtracted from the <strong>Expected Closeout Cash</strong> figure on the day the refund took place. This will be synonymous with all reports that display<strong> Expected Closeout Cash</strong>. <br/><br/>When completing a cash refund, we recommend issuing it on a device that is not associated with a cash drawer, it will not be reflected in cash reports. </p>
+<p><br/><br/> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

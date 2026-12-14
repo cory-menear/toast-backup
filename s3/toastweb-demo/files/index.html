@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Toast Customer Care</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --toast-orange: #FF6A00;
+      --toast-dark: #1A1A1A;
+      --toast-gray: #F7F7F7;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+      background-image: url('https://images.unsplash.com/photo-1552566626-52f8b828add9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-color: var(--toast-gray);
+      color: var(--toast-dark);
+      position: relative;
+    }
+
+    body::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.3);
+      z-index: 0;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      background: transparent;
+      padding: 3rem 1rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .toast-logo {
+      width: 180px;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-top: 2rem;
+      color: #ffffff;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #ffffff;
+      margin-bottom: 2.5rem;
+      max-width: 600px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #ffffff;
+      position: relative;
+      z-index: 1;
+    }
+
+    .user-nav {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      z-index: 10;
+    }
+
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .user-icon {
+      background: transparent;
+      border: none;
+      cursor: pointer;
+    }
+
+    svg {
+      fill: white;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      right: 0;
+      background-color: white;
+      min-width: 220px;
+      border-radius: 6px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 12px;
+      z-index: 3;
+      text-align: left;
+    }
+
+    .dropdown-content p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .dropdown-content p:last-child {
+      font-weight: 600;
+      color: var(--toast-dark);
+    }
+
+    .quick-links a {
+      display: inline-block;
+      margin: 0.5rem;
+      padding: 12px 20px;
+      background-color: var(--toast-orange);
+      color: white;
+      font-weight: 600;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .quick-links a:hover {
+      background-color: #e25900;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .quick-links a {
+        width: 100%;
+        box-sizing: border-box;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="user-nav">
+    <div class="dropdown">
+      <button class="user-icon" aria-label="User menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24">
+          <path d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z"/>
+        </svg>
+      </button>
+      <div class="dropdown-content" role="menu" aria-hidden="true">
+        <p>Signed in as:</p>
+        <p>avery.johnson@example.com</p>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <img class="toast-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/35/Toast_logo.png" alt="Toast Logo" onerror="this.src='https://dummyimage.com/180x60/ff6a00/ffffff&text=Toast';" />
+    
+    <h1>Welcome, Avery Johnson, to Toast Customer Care</h1>
+
+    <p>We’re here to help — whether it’s orders, hardware, setup, or anything in between. Let’s get started.</p>
+
+    <p>Thank you for reaching out to Toast Support. You can browse help topics, raise a support request, or chat with our support team using the options below.</p>
+    
+    <div class="quick-links" role="region" aria-label="Quick links">
+      <a href="#" tabindex="0">View Knowledge Base</a>
+      <a href="#" tabindex="0">Open a Support Ticket</a>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Toast, Inc. | All rights reserved
+  </footer>
+
+  <script>
+    const dropdown = document.querySelector(".dropdown");
+    const content = dropdown.querySelector(".dropdown-content");
+
+    dropdown.addEventListener("click", () => {
+      const isVisible = content.style.display === "block";
+      content.style.display = isVisible ? "none" : "block";
+      content.setAttribute("aria-hidden", isVisible);
+    });
+
+    window.addEventListener("click", function(e) {
+      if (!dropdown.contains(e.target)) {
+        content.style.display = "none";
+        content.setAttribute("aria-hidden", "true");
+      }
+    });
+  </script>
+
+  <script type="text/javascript">
+    function startToastChat() {
+      document.getElementById('chat-loading').style.display = 'block';
+      amazon_connect('openChat');
+    }
+
+    (function(w, d, x, id){
+      var s = d.createElement('script');
+      s.src = 'https://toastsandbox-west.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+      s.async = 1;
+      s.id = id;
+      s.onerror = function() {
+        // Assuming chat-loading element exists if needed in future
+        // document.getElementById('chat-loading').textContent = 'Failed to load chat. Please try again later.';
+      };
+      d.getElementsByTagName('head')[0].appendChild(s);
+      w[x] = w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments); };
+    })(window, document, 'amazon_connect', '32595d27-86f3-4001-94c7-2001dc8acad1');
+
+    amazon_connect('styles', {
+      iconType: 'CHAT_VOICE',
+      openChat: {
+        color: '#ffffff',
+        backgroundColor: '#FF6A00'
+      },
+      closeChat: {
+        color: '#ffffff',
+        backgroundColor: '#FF6A00'
+      }
+    });
+
+    amazon_connect('snippetId', 'QVFJREFIaGd3azZ2UUJrWFFOZGpBWHBPNndFSlRqYk4yLzRtc1ZFclBVSmZpU0hvNHdGUmNDdStDalpsSWUzdHpMQmRpRTkyQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNSnhGaFpSNjIxWVJqMTBKdUFnRVFnQ3Vob0FmR0FjZ0YxL3drdEw3a3BvRm1kNzc0TCtMUWpNM2hIMWpOVURFcG5nOVdvdW5sUzFRcXZEelc6OktMRlVVZEtVSCt3VlZubjBqSlU1aGVWbS9hUmJRWlJ1N1ZHdE04eTZjNmhoL3ZpU0JVK2w4eGFTMXdSSVRRVlJOV0hDYWVMYmJDbkpyaUkxczJ3UjA1TVF4a3ZJMHh4VEhmdHlCSWRoMDRDaVFLNmZra1NJcU9KdFlwT1NkakN4MmRBM21SZHNyVXZVSDNKQStNNC92R1gzb283cjh4Yz0=');
+    amazon_connect('supportedMessagingContentTypes', [
+      'text/plain',
+      'text/markdown',
+      'application/vnd.amazonaws.connect.message.interactive',
+      'application/vnd.amazonaws.connect.message.interactive.response'
+    ]);
+
+    amazon_connect('contactAttributes', { profileSearchValue: "avery.johnson@example.com" });
+
+    amazon_connect('customerDisplayName', function (callback) {
+                const displayName = 'Avery Johnson';
+                callback(displayName);
+            });
+
+  </script>
+</body>
+</html>

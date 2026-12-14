@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>新手入门：Grubhub整合功能 (Getting Started: Grubhub Integration) - Takeout &amp; Catering - Takeout &amp; Catering</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/zh-Hans-Grubhub-Integration-Overview" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="了解如何将Grubhub和Toast账户绑定，无缝管理菜单和收到的订单。"/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/zh-Hans-Grubhub-Integration-Overview English en_US United-States Takeout---Catering All All-Takeout---Catering All-Takeout---Catering-To-Go-and-Delivery-Orders All-Takeout---Catering-To-Go-and-Delivery-Orders-Online-Ordering---Delivery-Integrations User-Guide grubhub receiving Toast-backend delivery-fees pickup-methods setup select aggregation-platform restaurants self-delivery confirmation questionnaire-included Specialists
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Takeout & Catering
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>新手入门：Grubhub整合功能 (Getting Started: Grubhub Integration)</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> 了解如何将Grubhub和Toast账户绑定，无缝管理菜单和收到的订单。
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">了解如何链接您的 Grubhub 和 Toast 帐户以无缝管理您的菜单和收到的订单。</font> </font> </font> </font> </span></span></p>
+<p><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">让 Grubhub 订单立即直达厨房！</font> </font> </font> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">将 Toast 与 Grubhub 集成，无需单独的平板电脑或打印机，从而释放宝贵的柜台空间，并允许前台员工通过 Grubhub 批准和认证的 POS 集成专注于为客户提供服务。</font> </font> </font> </font> </span></span></p>
+<p><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">通过与主要食品配送品牌的直接集成，吸引更多食客，同时降低劳动力成本并消除重新输入订单的需要。</font> </font> </font> </font> </span></span><br/> </p>
+<p style="text-align: center;"> </p>
+<p><a id="top" name="top"><span style="font-size: 18px;"><span style="color: #ff4b00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">本文内容包括：</font> </font> </font> </font> </span></span></a></p>
+<ul><li><a href="#gettingstartedvideo"><span style="font-size: 16px;"><span style="color: #1154cc;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">入门视频播放列表</font> </font> </font> </font> </span></span></a></li><li><a href="#grubhubintegrationoverview"><span style="font-size: 16px;"><span style="color: #1154cc;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Grubhub集成功能简介</font> </font> </font> </font> </span></span></a></li><li><a href="#timelineandprocess"><span style="font-size: 16px;"><span style="color: #1154cc;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">时间表和流程一览</font> </font> </font> </font> </span></span></a></li><li><a href="#addingthegrubhubintegration"><span style="font-size: 16px;"><span style="color: #1154cc;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">添加Grubhub集成功能</font> </font> </font> </font> </span></span></a></li><li><a href="#menudiningoptionssettings"><span style="font-size: 16px;"><span style="color: #1154cc;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">菜单、取货方法和设置</font> </font> </font> </font> </span></span></a></li><li><a href="#faq"><span style="font-size: 16px;"><span style="color: #1154cc;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">经常问的问题</font> </font> </font> </font> </span></span></a></li></ul>
+<p> </p>
+<p><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">如果您要与 Grubhub 集成，请单击</font> </font> </font> </font> </span><a href="https://central.toasttab.com/s/article/Understanding-Marketplace-Facilitator-Laws-How-They-Affect-Your-Restaurant" target="_blank"><span style="color: #1154cc;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">此处</font> </font> </font> </font> </span></a></span> <span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">查看我们的常见问题解答摘要，了解有关市场服务税及其对餐厅影响的信息。</font> </font> </font> </font> </span></span><br/><br/> </p>
+<p><a id="gettingstartedvideo" name="gettingstartedvideo"><strong><span style="font-size: 20px;"><span style="color: #ff4b00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">入门视频播放列表</font> </font> </font> </font> </span></span></strong></a></p>
+<p><br/><span style="color: #252034;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">观看这组视频，了解新手需要了解的有关与 Grubhub 集成的知识：</font> </font> </font> </font> </span></span><br/> </p>
+<p> </p>
+<p><br/><br/><a id="grubhubintegrationoverview" name="grubhubintegrationoverview"><span style="color: #ff4b00;"><strong><span style="font-size: 20px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Grubhub集成功能简介</font> </font> </font> </font> </span></strong></span></a></p>
+<p><br/><span style="color: #252034;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Grubhub now offers direct integration of the Toast POS system with the Grubhub platform. </font> <font style="vertical-align: inherit;">With this integration, your restaurant can:</font> </font> </span></span><br/> </p>
+<ol><li><span style="font-size: 16px;"><span style="color: #ff4b00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Receive orders received on Grubhub.com or Seamless.com directly in the Toast POS system. </font> </font> </span><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">So there is no need to manually enter orders from Grubhub tablets into the Toast system.</font> </font> </span></span></li><li><span style="font-size: 16px;"><span style="color: #ff4b00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Manage menus via Toast POS to update Grubhub's platform menus. </font> </font> </span><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">The menu in the Toast system is updated every night. </font> <font style="vertical-align: inherit;">If a dish is sold out in the POS system, Grubhub will change the status of the corresponding menu item to "sold out" in real time.</font> </font> </span></span></li></ol>
+<p> </p>
+<p></p>
+<p><br/><a id="timelineandprocess" name="timelineandprocess"><span style="color: #ff4b00;"><strong><span style="font-size: 20px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Timetable and process at a glance</font> </font> </span></strong></span></a></p>
+<p><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">View the images below to learn more about how long each setup step takes, how to contact customer service, and who is responsible for each setup step.</font> </font> </span></span><br/> </p>
+<div style="overflow-x: auto;">
+<table border="1" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="text-align: center;vertical-align: middle;width: 75px;"><img alt="JET_Grubhub_logo_stacked_sRGB-R-Orange.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NB2p" style="width: 88.9844px;height: 71.9727px;"/><div class="image-description">📷 Image: JET_Grubhub_logo_stacked_sRGB-R-Orange.png</div></td><td colspan="1" rowspan="1" style="background-color: #fce8e5;vertical-align: middle;text-align: center;width: 125px;"><span style="font-size: 16px;"><span style="font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">register</font> </font> </span></span></span></span></span></span></span></td><td colspan="1" rowspan="1" style="background-color: #ffa788;vertical-align: middle;text-align: center;width: 125px;"><span style="font-size: 16px;"><span style="font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Complete checklist</font> </font> </span></span></span></span></span></span></span></td><td colspan="1" rowspan="1" style="background-color: #ff4c00;vertical-align: middle;text-align: center;width: 125px;"><span style="font-size: 16px;"><span style="font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Complete menu and pricing details</font> </font> </span></span></span></span></span></span></span></td><td colspan="1" rowspan="1" style="background-color: #dd3b11;vertical-align: middle;text-align: center;width: 125px;"><span style="font-size: 16px;"><span style="font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Receive toast confirmation</font> </font> </span></span></span></span></span></span></span></td><td colspan="75" rowspan="1" style="background-color: #c12700;vertical-align: middle;width: 125px;">
+<p style="line-height: 1.38;margin-left: 15px;margin-right: 15px;margin-top: 7px;text-align: center;"><span style="font-size: 16px;"><span style="font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Receive cooperation platform</font> </font> </span></span></span></span></span></span></span></p>
+<p style="line-height: 1.2;margin-left: 15px;margin-right: 15px;text-align: center;"><span style="font-size: 16px;"><span style="font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">confirm</font> </font> </span></span></span></span></span></span></span></p>
+</td></tr><tr><td colspan="1" rowspan="1"><span style="font-size: 16px;"><strong><span style="color: #ff4c00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">process</font> </font> </span></strong></span></td><td colspan="1" rowspan="1" style="vertical-align: top;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Subscribe to third-party </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">integrations (via Toast Shop). </font> <font style="vertical-align: inherit;">(Note: This step is only </font> <font style="vertical-align: inherit;">required </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">if the integration was </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">not purchased through </font> <font style="vertical-align: inherit;">a</font> <font style="vertical-align: inherit;"> </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">sales representative </font> <font style="vertical-align: inherit;">.)</font> </font> </span><br/><br/><br/> </td><td colspan="1" rowspan="1" style="vertical-align: top;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">The integration </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">will be automatically added </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">to your Toast </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">backend. </font> <font style="vertical-align: inherit;">You will be prompted to start the activation process for each integrated feature </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">.</font> </font> </span><br/> </td><td colspan="1" rowspan="1" style="vertical-align: top;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">As you begin </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">the onboarding process, you'll be prompted </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">to answer a few questions to set up your menu, decide on menu prices, and sign </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">a Grubhub contract (if you don't currently have one). </font> <font style="vertical-align: inherit;">This process can be completed quickly.</font> </font> </span><br/> </td><td colspan="1" rowspan="1" style="vertical-align: top;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">When Toast completes setting up your menu and pricing in the background, you will </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">receive an </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">email </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">informing you of next steps, timeline, and your current progress.</font> </font> </span><br/> </td><td colspan="1" rowspan="1" style="vertical-align: top;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">You will receive a confirmation email from the partner platform. At this time, you have completed the preparation for the integration function and can start receiving orders.</font> </font> </span></td></tr><tr><td colspan="1" rowspan="1"><strong><span style="color: #ff4c00;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">time required</font> </font> </span></span></strong></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">3-5 minutes</font> </font> </span></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">not applicable</font> </font> </span></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">3-5 minutes</font> </font> </span></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">3 to 4 days</font> </font> </span></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">1-2 weeks</font> </font> </span></td></tr><tr><td colspan="1" rowspan="1"><strong><span style="color: #ff4c00;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Responsible party</font> </font> </span></span></strong></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">restaurant/you</font> </font> </span></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">restaurant/you</font> </font> </span></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">restaurant/you</font> </font> </span></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;">Toast</span></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Grubhub</font> </font> </span></td></tr><tr><td colspan="1" rowspan="1"><strong><span style="color: #ff4c00;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Customer service contact information</font> </font> </span></span></strong></td><td colspan="1" rowspan="1" style="vertical-align: middle;"><a href="https://central.toasttab.com/s/article/How-to-Submit-a-Ticket-to-Customer-Care" target="_blank"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Submit a customer service ticket</font> </font> </span></a></td><td colspan="1" rowspan="1" style="vertical-align: middle;"><a href="https://central.toasttab.com/s/article/How-to-Submit-a-Ticket-to-Customer-Care" target="_blank"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Submit a customer service ticket</font> </font> </span></a></td><td colspan="1" rowspan="1" style="vertical-align: middle;"><a href="https://central.toasttab.com/s/article/How-to-Submit-a-Ticket-to-Customer-Care" target="_blank"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Submit a customer service ticket</font> </font> </span></a></td><td colspan="1" rowspan="1" style="vertical-align: middle;"><a href="https://central.toasttab.com/s/article/How-to-Submit-a-Ticket-to-Customer-Care" target="_blank"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Submit a customer service ticket</font> </font> </span></a></td><td colspan="1" rowspan="1" style="vertical-align: middle;"><a href="mailto:restaurant-integrations@grubhub.com" target="_blank"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">restaurant-integrations@grubhub.com</font> </font> </span></a><br/><br/><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Note: Once the process on the Toast side is completed (previous step), Toast customer service staff will not be able to help solve the integration function issues of the cooperative platform.</font> </font> </span></td></tr><tr><td colspan="1" rowspan="1"><span style="color: #ff4c00;"><strong><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Toast Central </font> </font><br/><font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Resources</font> </font> </span></strong></span></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Register via Toast Shop</font> </font> </span></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">This Toast Central article</font> </font> </span></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">This Toast Central article</font> </font> </span></td><td colspan="1" rowspan="1" style="text-align: center;"><span style="font-size: 16px;">- </span></td><td colspan="1" rowspan="1"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Toast will send your account information to Grubhub so that it can activate the integration for you.</font></font><br/></span></td></tr></tbody></table>
+<div>
+<p> </p>
+<p><br/> </p>
+<p><a id="addingthegrubhubintegration" name="addingthegrubhubintegration"><span style="font-size: 20px;"><strong><span style="color: #ff4b00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Add Grubhub integration function</font> </font> </span></strong></span></a></p>
+<p><span style="font-size: 16px;"><span style="color: #252034;"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">With a few simple steps, you can connect your Toast POS system to the Grubhub platform:</font> </font> </span></span><br/> </p>
+<ol><li><span style="font-size: 16px;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';">In </span><strong style="font-size: 16px;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';">Toast Shop</strong><span style="font-size: 16px;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';">, select</span><em style="font-size: 16px;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';"> <strong>Learn More</strong></em><span style="font-size: 16px;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';"> next to the Grubhub icon. Add the integration to your shopping cart and check out to complete the purchase process. <br/><br/></span><img alt="Screen_Shot_2022-07-25_at_11_07_02_AM.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005dKwx" style="width: 200px;height: 212px;"/><div class="image-description">📷 Image: Screen_Shot_2022-07-25_at_11_07_02_AM.png</div><br/><br/></li><li><span style="font-size: 16px;"><span style="color: #252034;"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">The system will display a confirmation page. </font><font style="vertical-align: inherit;">Select </font> </font> </span> <font style="vertical-align: inherit;"><span style="color: #252034;"><em> <font style="vertical-align: inherit;"><strong>Confirm Selections</strong> </font> </em></span></font><span style="color: #252034;"><strong><em> </em></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">to</font></font><strong><em> </em></strong></span> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> add integration functionality.<br/><br/></font></span></font></span><img alt="Screen_Shot_2022-07-25_at_11_14_25_AM.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005dKyU" style="width: 499px;height: 335px;"/><div class="image-description">📷 Image: Screen_Shot_2022-07-25_at_11_14_25_AM.png</div><br/><br/></li><li><span style="font-size: 16px;"><span style="color: #252034;"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">The new page that appears will display the terms and conditions. </font> <font style="vertical-align: inherit;">Please be sure to read the full text carefully, check </font> </font> </span> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;">I </font> </span></font><span style="color: #252034;"><strong><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">accept the terms and conditions</font></font></em></strong></span><span style="color: #252034;"><em><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">,</font> </font> </em></span><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> and then select </font> </font> </span><span style="color: #252034;"><strong><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Submit</font></font></em></strong></span><span style="color: #252034;"><em><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">.</font></font></em></span></span></li><li><span style="font-size: 16px;"><span style="color: #252034;"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">You will then be taken directly to the setup process behind the scenes. </font> <font style="vertical-align: inherit;">You can choose the menu you want to use on Grubhub, increase the prices if you wish, and you will be prompted to sign a Grubhub contract if necessary.</font> </font> <br/><br/></span></span><img alt="简介_a (1).png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005dL1n" style="width: 447px;height: 280px;"/><div class="image-description">📷 Image: 简介_a (1).png</div><br/> </li><li><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"><font style="vertical-align: inherit;">You can</font></font><em><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> </font></font></em><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">follow the</font></font></strong><em><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> </font></font></em><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Setup Checklist</font></font></strong><em> </em></span> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> listed in the Toast backend </font> </span></font><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">to track the setup progress of the integration function. </font> <font style="vertical-align: inherit;">Once everything on the checklist is completed, </font> </font> </span><span style="color: #252034;"><strong><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">the status of the Grubhub integration</font> </font> </em></strong></span><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> will be unlocked. <br/><br/></font></font></span></span><img alt="屏幕截图 2022-07-25 11.42.34 AM.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005dL3o" style="width: 553px;height: 311px;"/><div class="image-description">📷 Image: 屏幕截图 2022-07-25 11.42.34 AM.png</div> <br/><br/></li><li><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">You can then select or set up your menu and adjust prices.<br/></font> </font> </span></span><br/><img alt="屏幕截图 2022-07-25 11.44.10 AM.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005dL5B" style="width: 591px;height: 214px;"/><div class="image-description">📷 Image: 屏幕截图 2022-07-25 11.44.10 AM.png</div><br/><br/><img alt="屏幕截图 2022-07-25 11.45.04 AM.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005dL5Q" style="width: 588px;height: 291px;"/><div class="image-description">📷 Image: 屏幕截图 2022-07-25 11.45.04 AM.png</div><br/> </li><li><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Next, add your Grubhub account. </font> <font style="vertical-align: inherit;">If you do not have a Grubhub account, select </font> </font> </span> <font style="vertical-align: inherit;"><span style="color: #252034;"><em> <font style="vertical-align: inherit;">Set up a Grubhub account </font> </em></span></font><span style="color: #252034;"><strong><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">,</font> </font> </em></strong></span> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> and then the system will guide you to the Grubhub website to create an account. </font> </span><span style="color: #252034;"> <font style="vertical-align: inherit;">After creating a new account, you can select </font> </span><span style="color: #252034;"><strong><em> <font style="vertical-align: inherit;">Yes, I have</font> </em></strong></span><span style="color: #252034;"><em> <font style="vertical-align: inherit;"> a</font> </em></span><span style="color: #252034;"> <font style="vertical-align: inherit;"> Grubhub account and then </font> </span><span style="color: #252034;"><em> <font style="vertical-align: inherit;">Continue</font> </em></span><span style="color: #252034;"> <font style="vertical-align: inherit;"> .</font> </span></font> </span><br/><br/><img alt="屏幕截图 2022-07-25 11.49.21 AM.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005dL6J" style="width: 593px;height: 254px;"/><div class="image-description">📷 Image: 屏幕截图 2022-07-25 11.49.21 AM.png</div><br/> </li><li><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">You will receive the following message showing that your integration setup is in progress, along with recommended next steps. </font> </font> </span> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;">This step will also unlock </font> </span></font><span style="color: #252034;"><strong><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">the status of the Grubhub integration feature</font> </font> </em></strong></span> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> in the setup checklist</font></span><span style="color: #252034;"><em><font style="vertical-align: inherit;">.<br/></font> </em></span></font> </span><br/><img alt="屏幕截图 2022-07-25 11.51.01 AM.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005dL6Y" style="width: 552px;height: 270px;"/><div class="image-description">📷 Image: 屏幕截图 2022-07-25 11.51.01 AM.png</div><br/><br/><img alt="检查清单_DD (4).png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005dL98" style="width: 348px;height: 331px;"/><div class="image-description">📷 Image: 检查清单_DD (4).png</div><br/> </li><li><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">After the integration is set up and you receive your first order, the login page will be updated to the following page.</font> </font> <br/></span></span><br/><img alt="屏幕截图 2022-07-25 12.01.16 PM.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005dL9w" style="width: 643px;height: 274px;"/><div class="image-description">📷 Image: 屏幕截图 2022-07-25 12.01.16 PM.png</div></li></ol>
+<p></p>
+<p><br/><br/><a id="menudiningoptionssettings" name="menudiningoptionssettings"><strong><span style="font-size: 20px;"><span style="color: #ff4b00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Menus, pickup methods and settings</font> </font> </span></span></strong></a></p>
+<p><br/><span style="font-size: 18px;"><span style="color: #ff4b00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">menu</font> </font> </span></span></p>
+<p><br/><span style="color: #252034;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Grubhub gets its menu directly from Toast. </font> <font style="vertical-align: inherit;">To allow Grubhub to display the menu, make sure </font> </font> </span></span><a href="https://central.toasttab.com/s/article/How-to-Manage-your-Menu-Visibility-Settings" target="_blank"><span style="color: #1154cc;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"><span style="font-size: 16px;">the menu visibility</span> </font> </font> </span></a><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">is set to </font> </font> </span> <font style="vertical-align: inherit;"><span style="color: #252034;"><em> <font style="vertical-align: inherit;">Online Orders: </font> </em></span></font><span style="color: #252034;"><strong><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Partners</font> </font> </em></strong></span> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> .</font> </span></font> </span><br/> </p>
+<p style="margin-left: 40px;"><img alt="屏幕截图 2021-07-02 11.57.06 AM.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000002x5FF" style="width: 285px;height: 243px;"/><div class="image-description">📷 Image: 屏幕截图 2021-07-02 11.57.06 AM.png</div><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Additionally, you will receive a confirmation email after adding the integration, so be sure to fill out the questionnaire included. </font> <font style="vertical-align: inherit;">Toast Menu Specialists will make sure your menu is set up correctly so Grubhub can retrieve it.</font> </font> </span></span></p>
+<p><br/><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">If you have partnered with Grubhub, you will not be able to add items/categories to your menu through the Grubhub portal after switching to Toast integration. </font> <font style="vertical-align: inherit;">You need to edit the menu in the Toast backend so that Grubhub can catch these updates when syncing the menu.</font> </font> </span></span></p>
+<p><br/><br/><span style="color: #ff4b00;"><span style="font-size: 18px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">How to pick up meals</font> </font> </span></span></p>
+<p><br/><span style="color: #252034;"><span style="font-size: 16px;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">To allow Grubhub orders to enter the Toast system, you need to set up two Grubhub-specific pickup methods. </font> </font> </span></span><span style="font-size: 16px;"><span style="color: #ff4b00;"><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">During the initial setup process, Toast will set up a pickup method for you and create a pickup method for takeout and delivery:</font> </font> </em></span></span></p>
+<ul><li><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Grubhub "Take Out" pickup method</font> </font> </span></span></li><li><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Grubhub "Delivery" pickup method</font> </font> </span></span></li></ul>
+<div style="margin-left: 80px;"><br/><img alt="屏幕截图 2021-08-16 10.47.08 AM.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000003GuIK" style="width: 677px;height: 57px;"/><div class="image-description">📷 Image: 屏幕截图 2021-08-16 10.47.08 AM.png</div><br/> </div>
+<table border="0" style="width: 750px;"><tbody><tr><td colspan="1" rowspan="1" style="width: 50px;text-align: center;"><img alt="信息.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000003GtiY" style="width: 32px;height: 32px;"/><div class="image-description">📷 Image: 信息.png</div></td><td colspan="1" rowspan="1" style="background-color: #fce8e5;"><span style="font-size: 16px;"><span style="color: #ff4b00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">NOTE: </font> </font> </span><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">These pickup options will be grayed out as they are not editable and cannot be deleted.</font> </font> </span></span></td></tr></tbody></table>
+<p> </p>
+<p><br/><span style="font-size: 16px;"><span style="color: #252034;">即使您现有的</span><a href="https://central.toasttab.com/s/article/Dining-Options-1492794310377" target="_blank">取餐方式</a> <span style="color: #252034;">标记为“Grubhub”，仍会创建新的取餐方式。Grubhub将使用</span><span style="color: #252034;"><strong><em>配送</em></strong></span><span style="color: #252034;"><em>（Delivery）</em></span><span style="color: #252034;">订单（派送至顾客手中）和</span><span style="color: #252034;"><strong><em>外卖</em></strong></span><span style="color: #252034;"><em>（Takeout）</em></span><span style="color: #252034;">订单（自取）。如果您在Grubhub上不提供自取订单，则不会使用“自取”这一取餐方式。</span></span><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #252034;">借助这些取餐方式，您可以准确报告每种Grubhub订餐方式所产生的订单数量和收入。</span></span><br/><br/> </p>
+<p><span style="font-size: 18px;"><span style="color: #ff4b00;">在线订餐时间表</span></span><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #252034;">务必确保要在Grubhub中使用的时段设置为使用外卖在线订餐时间表（Online Ordering Schedule）。如果餐厅属于某个餐厅群组，则必须为每个门店单独设置在线订餐时间表。请注意，Grubhub平台不采用额外时间设置（Schedule Overrides）。</span></span><br/><br/> </p>
+<p><span style="font-size: 18px;"><span style="color: #ff4b00;">付款类型</span></span><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #252034;">为使订单从Grubhub成功进入Toast系统，Toast后台中需要有EatsGrubhub</span><a href="https://central.toasttab.com/s/article/Setting-Up-Other-Payment-Options" target="_blank"><span style="color: #1154cc;">其他付款方式（Other Payment Option）</span></a> <span style="color: #252034;">。</span><span style="color: #ff4b00;"><em>Toast将在初始设置过程中为您创建付款类型</em></span><span style="color: #ff4b00;">。</span></span></p>
+<p></p>
+ 
+<table border="0" style="width: 600px;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #e7eaf6;"><span style="font-size: 16px;"><span style="color: #252034;">了解如何通过</span><span style="color: #1154cc;">订单中心（Orders Hub）</span><span style="color: #252034;">更好地管理所收到的Gruhbub订单。</span></span></td></tr></tbody></table>
+<p><br/> </p>
+<p><a id="faq" name="faq"><strong><span style="font-size: 20px;"><span style="color: #ff4b00;">常见问题解答</span></span></strong></a></p>
+<p><br/><span style="font-size: 16px;"><span style="color: #ff4c00;">我的餐厅属于某个餐厅群组，我是否需要分别为每家餐厅设置整合功能？</span></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;">是的，对于要添加Grubhub-Toast整合功能的每家餐厅，您需要分别完成相同步骤。</span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;">我还没有完成整合功能设置，但页面超时了，这时应该怎么办？</span></span><br/> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><span style="color: #252034;">登录账户后，您可以轻松在Toast网页端中执行设置步骤。屏幕右下角将弹出检查清单，并会显示整合功能设置的明细项。</span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;">如何知道自己的注册和启用步骤已正确完成？</span></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;">注册整合功能并完成所有启用步骤后，Toast将开始在后台审核并设置配置。</span><span style="color: #252034;"><em>（3-4天）。</em></span><span style="color: #252034;">Toast启用团队审核设置后，Toast团队将向与Toast账户绑定的邮箱地址发送电子邮件，(1) 确认设置已成功完成并交至Grubhub以完成激活流程，或 (2) 要求餐厅进行更改。</span></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;">如果您尚未收到Toast的任何电子邮件，请向您的团队、销售代表或Toast客服团队确认绑定该账户的邮箱地址。需要完成所有启用步骤，才能触发Toast团队的审核和确认邮件。</span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;">Grubhub何时会就整合功能的有关事项联系我？</span></span></p>
+<p> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><span style="color: #252034;">在从Toast收到您的信息并检索到您的菜单后，Grubhub会通知您。在设置过程中，Grubhub将提供菜单预览供您查看。您会在1-2周内收到Grubhub的电子邮件。如果您在1-2周后仍未收到Grubhub的回复，但</span></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;">已收到Toast的确认邮件，确认设置已完成并传递给Grubhub，请发送电子邮件至</span><a href="mailto:restaurant-integrations@grubhub.com" target="_blank"><span style="color: #252034;">restaurant-integrations@grubhub.com。</span></a> <span style="color: #252034;">在设置已传递给Grubhub之后，由于对情况的掌握有限，Toast团队无法为合作平台的整合功能问题提供支持。但是，若问题仍未解决，请联系Toast客服团队。</span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;">我需要更改Grubhub菜单。应该在哪里更改，在Grubhub还是Toast系统中？</span></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;">在整合功能上线之后，所有菜单更改都应在Toast系统中完成，而不是在Grubhub门户中。可见性设置为</span><span style="color: #252034;"><strong><em>在线订单：订餐合作平台</em></strong></span><span style="color: #252034;"><em>（Online Orders: Ordering Partners）</em>的菜单，会显示在Grubhub和您可能使用的其他在线订餐合作平台上。要详细了解更改菜单可见性的设置，请查看</span><a href="https://central.toasttab.com/s/article/How-to-Manage-your-Menu-Visibility-Settings" target="_blank"><span style="color: #1154cc;">这篇文章</span></a> <span style="color: #252034;">。</span></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;">请注意，Toast每晚对菜单进行同步，因此白天在Toast系统所作的更新第二天将在Grubhub中显示出来。您在整合功能上线之后，您在Grubhub上的现有菜单将由Toast系统中的菜单和图片覆盖。如果距发布日期已过一天，但Grubhub中的菜单仍未更新，且Toast中没有未发布的更改，请联系Grubhub，因为他们需要重新同步菜单。</span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;">如何更改Grubhub上的营业时间？</span></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;">Grubhub使用您通过在线订餐时间表（Online Ordering Schedule）设置的外卖时间。无论您何时需要更改时间表，都可以使用屏幕左侧的导航栏，在</span><span style="color: #252034;"><strong><em>营业时间</em></strong></span><span style="color: #252034;"><em>(Availability）</em></span><span style="color: #252034;">下选择</span><span style="color: #252034;"><strong><em>在线订餐时间表</em></strong></span><span style="color: #252034;"><em>（Online Ordering Schedule）</em></span><span style="color: #252034;">，然后选择</span><span style="color: #252034;"><strong><em>外卖和配送</em></strong></span><span style="color: #252034;"><em>（Takeout &amp; delivery）</em>。如果餐厅通过Grubhub提供自助配送服务，则Grubhub会使用相同的配送时间（见下图中的两个标签卡）。</span></span><br/> </p>
+<p style="margin-left: 80px;"><span style="font-size: 16px;"><img alt="屏幕截图 2021-09-14 10.32.57 AM.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000003fTwn" style="width: 553px;height: 239px;"/><div class="image-description">📷 Image: 屏幕截图 2021-09-14 10.32.57 AM.png</div></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;">如需了解有关设置餐厅营业时间和服务的更多信息，请查看</span><a href="https://central.toasttab.com/s/article/Setup-Restaurant-Hours-and-Services" target="_blank"><span style="color: #1154cc;">这篇文章</span></a> <span style="color: #252034;">或这份</span><a href="https://www.toasttab.com/restaurants/admin/onlineorderingschedule?pendo=Z2Be_WW8R8jVx5OluEGHkgFI6N4" target="_blank"><span style="color: #1154cc;">分步指南</span></a> <span style="color: #252034;">。</span></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;">请注意，我们目前正在努力寻找解决方案，使Grubhub能够读取您在Toast系统中的在线订餐时间表，以代替您的餐厅时间表。敬请关注最新消息！</span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;">菜品在POS系统中售罄时，是否也会在Grubhub菜单中显示为售完？</span></span></p>
+<p> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><span style="color: #252034;">会，菜品在Toast POS系统中显示为“售罄”时，会实时在Grubhub菜单上显示这一状态。要回顾如何将菜品设置为“售罄”状态，请参阅</span><a href="https://central.toasttab.com/s/article/86-an-Item" target="_blank"><span style="color: #1154cc;">这篇文章</span></a> <span style="color: #252034;">。</span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;">可以为Grubhub和Toast POS系统菜单设置不同的菜单价格吗？</span></span></p>
+<p> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><span style="color: #252034;">可以，可以针对不同菜单设置不同价格，例如，可以将汉堡的价格在Toast POS系统菜单中设置为10美元，在Grubhub菜单中设置为12美元。如需更改菜单的价格设置，请参阅</span><a href="https://central.toasttab.com/s/article/Building-Happy-Hour-Menus-w-Menu-Specific-Pricing-1493004445781" target="_blank"><span style="color: #1154cc;">这篇文章</span></a> <span style="color: #252034;">，或联系我们的</span><a href="https://central.toasttab.com/s/article/How-to-Submit-a-Ticket-to-Customer-Care" target="_blank"><span style="color: #1154cc;">客服团队</span></a> <span style="color: #252034;">，获取帮助。</span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;">向顾客提供的出餐时间是如何计算的？</span></span><br/> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><span style="color: #252034;">默认情况下，Grubhub合作餐厅配送订单预计需要45-55分钟，自取订单预计需要20-30分钟。然后Grubhub会不断监控情况，并根据餐厅的情况更新估算的时间。</span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;">我只针对配送订单使用Grubhub-Toast整合功能，自取订单不使用。我看到整合功能设置时创建了两种取餐方式。这意味着我现在也会开始看到自取订单吗？</span></span><br/> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><span style="color: #252034;">如果餐厅不提供自取订单，系统不会使用自取方式，您也可以继续不通过Grubhub提供自取方式。</span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;">如果我是Grubhub自助配送客户，或希望由当地送餐员完成派送，该怎么办？</span></span><br/> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">If you sign a self-delivery contract with Grubhub, you will deliver the order yourself. </font> <font style="vertical-align: inherit;">You need to set the delivery range and delivery fee in Toast. </font> <font style="vertical-align: inherit;">Grubhub will use this information to determine which orders to accept and the delivery fees to charge customers. </font> <font style="vertical-align: inherit;">To learn more about setting up delivery in Toast, </font> </font> </span> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;">learn how to set up delivery </font> </span></font><a href="https://central.toasttab.com/s/article/How-do-I-set-up-my-take-out-and-delivery-options-1492745822028" target="_blank"><span style="color: #1154cc;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">here and learn about delivery fees </font> </font> </span></a> <font style="vertical-align: inherit;"><a href="https://central.toasttab.com/s/article/Configuring-Delivery-Fees-1493053499602" target="_blank"><span style="color: #1154cc;"> <font style="vertical-align: inherit;">here</font> </span></a><span style="color: #252034;"> <font style="vertical-align: inherit;"> . </font> </span><span style="color: #252034;"> <font style="vertical-align: inherit;">This setup should be completed immediately after adding Grubhub integration.</font> </span></font> </span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Please note that if you are a Grubhub self-delivery customer, you cannot use the Toast delivery service.</font> </font> </span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">What if I want to pause Grubhub integration?</font> </font> </span></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;">You can stop your restaurant from appearing on </font> </span></font><span style="color: #252034;"><strong><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Grubhub</font> </font> </em></strong></span> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> by logging into the Grubhub portal (or using a Grubhub tablet) and clicking </font> </span></font><span style="color: #252034;"><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Stop taking orders .</font> </font> </em></span> </span><br/> </p>
+<p style="margin-left: 80px;"><span style="font-size: 16px;"><img alt="" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BpVR&amp;feoid=00N3c000006fwBw&amp;refid=0EM3c000003PMha" style="width: 161px;height: 46px;"/><div class="image-description">📷 Image: rtaImage</div></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Please note that if you plan to continue using the integration in the future, you should not remove or delete this feature in Toast. </font> <font style="vertical-align: inherit;">If you delete the integration function in Toast, you need to add it again according to the above steps in the My Integrations page of the </font> </font> </span><span style="color: #252034;"><strong><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Toast</font> </font> </em></strong></span><span style="color: #252034;"><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> backend</font> </font> </em></span><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> .</font> </font> </span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">What should I do if I want to permanently stop using Grubhub integration?</font> </font> </span></span><br/> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Please </font> </font> </span> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;">contact Grubhub by email at </font> </span></font><a href="mailto:pos-help@grubhub.com" target="_blank"><span style="color: #ff4b00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">pos-help@grubhub.com</font> </font> </span></a><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> or call </font> </font> </span><span style="color: #ff4b00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">(617) 870-0253 . </font> </font> </span><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">The team is able to assist with converting restaurants to using tablets or other methods to take orders. </font> <font style="vertical-align: inherit;">Once Grubhub confirms that you have changed the ordering method, you will start receiving orders through your Grubhub tablet. </font> <font style="vertical-align: inherit;">After Grubhub is set up, you can log in to the Toast system, and then </font> </font> </span> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;">delete the Grubhub </font> </span></font><span style="color: #252034;"><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">integration function on the My Integrations page under the "Integrations" section of the Toast backend.</font> </font> </em></span> </span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">If I use an aggregation platform to consolidate all delivery orders, can I still use an aggregation platform?</font> </font> </span></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Toast 可以通过此集成功能直接集成您的 Grubhub 和 Seamless 订单。</font> </font> </font> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">如您拟停止使用信息聚合平台服务，请与对方协调。</font> </font> </font> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">如果使用tablet协议，需要调用Grubhub，然后停止聚合平台的服务，防止Grubhub订单丢失。</font> </font> </font> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">使用平板协议后，您可以使用</font> </font> </font> </font> </span> <font style="vertical-align: inherit;"><span style="color: #252034;"><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">我的集成</font> </font> </font> </em></span></font><span style="color: #252034;"><strong><em> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">页面</font> </font> </font> </font> </em></strong></span> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">注册在Toast后端直接集成。</font> </font> </font> </span></font> </span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">请注意，如果您使用其他配送平台，我们建议您继续使用信息聚合平台，将所有订单整合到Toast POS系统中。</font> </font> </font> </font> </span></span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Grubhub 菜单里可以卖酒吗？</font> </font> </font> </font> </span></span><br/> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">目前，我们不支持使用此集成在 Grubhub 平台上销售酒精饮料。</font> </font> </font> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">目前，Toast 中的葡萄酒菜单饮品不应设置为对 Grubhub 可见。</font> </font> </font> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">如果 Grubhub 错误地看到任何饮料，Grubhub 团队将在集成完成之前删除它们。</font> </font> </font> </font> </span></span></p>
+<p><br/><br/><span style="font-size: 16px;"><span style="color: #ff4c00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">您支持虚拟厨房品牌吗？</font> </font> </font> </font> </span></span></p>
+<p style="margin-left: 40px;"><br/><span style="font-size: 16px;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">可以，只要将 Grubhub 平台上的品牌映射到 Toast 系统中独特的餐厅设置即可。</font> </font> </font> </font> </span></span></p>
+<p><br/><br/><span style="font-size: 16px;"><span style="color: #ff4c00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">如果您遇到集成问题，您应该联系 Toast 还是 Grubhub？</font> </font> </font> </font> </span></span><br/> </p>
+<p style="text-align: justify;margin-left: 40px;"><span style="font-size: 16px;"><a href="https://central.toasttab.com/s/article/How-to-Submit-a-Ticket-to-Customer-Care" target="_blank"><span style="color: #1154cc;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">菜单和配置相关问题可以由Toast客户服务团队</font> </font> </font> </font> </span></a> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">解决</font> </font> </font> </span></font><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">。</font> </font> </font> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">但是，如果问题与送货人员或过去/当前的订单有关，请联系 Grubhub 客户服务。</font> </font> </font> </font> </span> </span><br/><br/> </p>
+<p><span style="font-size: 16px;"><span style="color: #ff4c00;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">Toast报告和Gubhub报告不一致，怎么办？</font> </font> </font> </font> </span></span><br/> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><a href="https://www.toasttab.com/restaurants/admin/menus/servicecharges" target="_blank"><span style="color: #1154cc;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">如果您是自配送客户，请务必通过此处</font> </font> </font> </font> </span></a> <font style="vertical-align: inherit;"><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">的Toast后端在服务费下添加配送费，</font> </font> </font> </span></font><span style="color: #252034;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">以便该费用与您在Grubhub中设置的费用相符。</font> </font> </font> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;"> <font style="vertical-align: inherit;">这将确保您的 Toast 和 Grubhub 报告保持一致。</font> </font> </font> </font> </span> </span><br/> </p>
+<p></p>
+<div id="" style="left: 21.25px;top: 1747.17px;"> </div>
+</div>
+</div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

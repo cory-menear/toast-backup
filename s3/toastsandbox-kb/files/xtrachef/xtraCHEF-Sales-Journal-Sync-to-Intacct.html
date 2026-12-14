@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>xtraCHEF: Sync Sales Journal Entries to Intacct - xtraCHEF - xtraCHEF</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/xtraCHEF-Sales-Journal-Sync-to-Intacct" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="xtraCHEF offers the capability to sync your sales data into Intacct as journal entries"/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/xtraCHEF-Sales-Journal-Sync-to-Intacct English en_US United-States xtraCHEF All All-xtraCHEF All-xtraCHEF-Accounting---Invoicing All-xtraCHEF-Accounting---Invoicing-Journal-Entries---General-Ledger-Codes Configuration User-Guide journal-entries sales POS xtraCHEF adjustments audit-trail Intacct credit upper-right-corner special-events food-truck Notifications navigation
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    xtraCHEF
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>xtraCHEF: Sync Sales Journal Entries to Intacct</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> xtraCHEF offers the capability to sync your sales data into Intacct as journal entries
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <h3><a id="top" name="top"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></h3>
+<ul><li><a href="#viewing_a_journal_entry">View a Journal Entry</a></li><li><span style="color: #ff4c00;">NEW! </span><a href="#editing_a_journal_entry">Edit a Journal Entry</a></li><li><a href="#view_your_sync_audit_trail">View Your Audit Trail</a></li><li><a href="#view_your_sales_journals_in_intacct">View Your Sales Journal in Intacct</a></li></ul>
+<h2><a id="viewing_a_journal_entry" name="viewing_a_journal_entry"></a><span style="font-size: 20px;"> <span style="color: #ff4c00;"><b>View a Journal Entry</b></span></span></h2>
+<ol><li>Begin by navigating to <i><b>Sync Monitor</b></i> on the left navigation menu of the xtraCHEF dashboard.</li><li>Select a date to view that day's journal entries.</li><li>Select a link to open a journal entry.</li></ol>
+<p> </p>
+<p style="margin-left: 40px;"><img alt="View a Journal Entry" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Aovx&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gU3o" style="width: 488px;height: 256px;"/><div class="image-description">📷 Image: View a Journal Entry</div></p>
+<p><br/><br/> </p>
+<h2><a id="editing_a_journal_entry" name="editing_a_journal_entry"></a> <b><span style="color: #ff4c00;"><span style="font-size: 20px;">Edit a Journal Entry</span></span></b></h2>
+<p>The Sync Monitor sales entries can edited directly in xtraCHEF. When sales have synced from Toast POS on a given day, you will have the ability to edit the sales data to include alternate sales sources (food truck sales, special events) that may not be available from the POS. Two modes will be available: <strong>View </strong>and <strong>Edit</strong>.<br/><br/>When in edit mode, the ability to update the data will be available.<br/> </p>
+<p><img alt="Edit Sales data2.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Aovx&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV000005CHOn"/><div class="image-description">📷 Image: Edit Sales data2.png</div></p>
+<p><br/> You can add an adjustment to sales journal entries. Select <em><strong>+ Add adjustment</strong></em> at the bottom.</p>
+<p><br/><img alt="Add Adjustment.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Aovx&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV000005CIMU"/><div class="image-description">📷 Image: Add Adjustment.png</div></p>
+<p><br/>You'll first need to select the adjustment type (the first drop-down menu). Once added, you'll see the GL Code associated with the adjustment. Next, add a <em><strong>Debit</strong></em> or <em><strong>Credit</strong></em> amount.<br/> </p>
+<p><img alt="Setup Adjustment.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Aovx&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV000005CJGv"/><div class="image-description">📷 Image: Setup Adjustment.png</div></p>
+<p><br/>When adding adjustments, you'll typically need to add both a credit and a debit adjustment to keep the sales journal balanced. Once all adjustments are added and the journal entry is balanced, select <em><strong>Save</strong></em> to save the work.<br/><br/><br/> </p>
+<h2><a id="view_your_sync_audit_trail" name="view_your_sync_audit_trail"></a><span style="font-size: 20px;"> <b><span style="color: #ff4c00;">View Your Sync Audit Trail</span></b></span></h2>
+<p>You may view the audit trail related to your journal sales entry by selecting <i><b>Actions &gt; View Audit</b></i>.<br/> </p>
+<div style="margin-left: 40px;"><img alt="Actions &gt; View audit" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Aovx&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gddb" style="width: 850px;height: 198px;"/><div class="image-description">📷 Image: Actions &gt; View audit</div></div>
+<p><br/>This will provide you information on when the sync started and ended.<br/> </p>
+<div style="margin-left: 40px;"><img alt="Sales Journal Audit" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Aovx&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gdYm" style="width: 307px;height: 379px;"/><div class="image-description">📷 Image: Sales Journal Audit</div></div>
+<div> </div>
+<p>In the same way, you may view your sales audit trail. If your data is successfully synced to Intacct, the journal entry will appear in green. If any errors occur in data sync, it will appear in red. Select the <em><strong>Notifications</strong></em> button from the upper-right corner of the page to view more about this error.<br/> </p>
+<div style="margin-left: 40px;"><img alt="Successful and Unsuccessful Syncs" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Aovx&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gdeP" style="width: 506px;height: 213px;"/><div class="image-description">📷 Image: Successful and Unsuccessful Syncs</div></div>
+<div><br/><br/> </div>
+<h2><span style="font-size: 20px;"><a id="view_your_sales_journals_in_intacct" name="view_your_sales_journals_in_intacct"></a> <b><span style="color: #ff4c00;">View Your Sales Journals in Intacct</span></b></span></h2>
+<p>Once the data is posted, your journal will appear in Intacct. Navigate to <i><b>Sales Journals</b></i> to view the transactions.<br/> </p>
+<div style="margin-left: 40px;"><img alt="Sample Sales Journal - Journal Entries" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Aovx&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000004Rpfx" style="width: 810px;height: 477px;"/><div class="image-description">📷 Image: Sample Sales Journal - Journal Entries</div></div>
+<div> </div>
+<div style="margin-left: 40px;"><img alt="Sample Entries" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Aovx&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000004RpgC" style="width: 810px;height: 477px;"/><div class="image-description">📷 Image: Sample Entries</div></div>
+<div><br/><br/> </div>
+<div id="" style="left: 60px;top: 4229.52px;"> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

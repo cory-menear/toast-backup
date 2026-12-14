@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Toast Retail: Manage Your Inventory - Menu &amp; Items - Menu &amp; Items</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Manage-Your-Inventory-for-Restaurant-Retail" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to set receiving units for your inventory, use Periodic Automatic Replacement (PAR), and enable the track inventory feature for Toast Retail."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Manage-Your-Inventory-for-Restaurant-Retail English en_US United-States Canada Ireland United-Kingdom Menu---Items All All-Menu---Items All-Menu---Items-Advanced-Configuration All-Menu---Items-Advanced-Configuration-Inventory---Item-Counts User-Guide Toast-Retail inventory businesses pricing optimize receiving-units item-library select-Set alternate-packages adjustments groupings permission drop-down checkboxes
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Menu & Items
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Toast Retail: Manage Your Inventory</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to set receiving units for your inventory, use Periodic Automatic Replacement (PAR), and enable the track inventory feature for Toast Retail.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="top" name="top"><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></a></p>
+<ul><li><a href="#inventorytracking" target="_self">Enable Inventory Tracking</a></li><li><a href="#par" target="_self">Periodic Automatic Replacement (PAR) Overview</a>
+<ul><li><a href="#setmaxmin" target="_self">Set the PAR Maximum and Minimum per Item</a></li><li><a href="#mlm" target="_self">PAR for Toast Multilocation Management</a></li></ul>
+</li><li><a href="#configure" target="_self">Configure Receiving Units</a>
+<ul><li><a href="#receive" target="_self">Receive Inventory by Unit</a></li></ul>
+</li><li><a href="#inventoryhistory" target="_self">View Inventory Adjustment/Change History</a></li><li><a href="#bestpractices" target="_self">Inventory Tracking Best Practices</a></li><li><a href="#linkinventory" target="_self">Link Inventory</a></li><li><a href="#additional" target="_self">Additional Resources</a></li></ul>
+<p> </p>
+<h2><a id="inventorytracking" name="inventorytracking"></a><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Enable Inventory Tracking for Toast Retail</strong></span></span></h2>
+<p>Inventory tracking for Toast Retail helps you maintain accurate inventory levels, optimize your product assortment and ordering schedule, and make informed business decisions about pricing, promotions, and marketing campaigns.</p>
+<p> </p>
+<p>Certain actions in Toast Retail will automatically turn on inventory tracking for an item, such as receiving an item in Toast Web or importing a new item with an inventory quantity included. To manually turn on inventory tracking for an individual item, follow these steps:</p>
+<ol><li>In Toast Web, navigate to <em><strong>Retail</strong></em> &gt; <strong><em>Item management </em></strong>&gt; <b><i>Item Library<strong><em>.</em></strong></i></b></li><li>Search for and select the item you'd like to track inventory for to open the item details page.</li><li>Scroll down to the <b>Inventory<strong> </strong></b>section of the item details page and select the <strong><em>Track</em></strong> toggle to move it to the O<strong><em>n</em></strong> position.</li><li>You can adjust your inventory on hand and set values for <strong>PAR max </strong>and <strong>PAR min</strong> in the same section of the item details page (learn more <a href="#par" target="_self">below</a>).</li><li><strong><em>Save</em></strong> your changes.</li></ol>
+<p><br/>To turn on inventory tracking for multiple items:</p>
+<ol><li>On your item library, select the <strong><em>checkboxes</em></strong> for each item you'd like to track inventory for.</li><li>Open the<em> </em><b><em>Set values</em><strong> </strong></b>drop-down that appears at the bottom of the page, then select <b><i>Set quantity. </i></b>Inventory tracking will be enabled for any items that have it turned off.</li></ol>
+<p><br/>Items that have inventory tracking enabled will show the amount of inventory on hand in the <strong>Status</strong> column of the item library, as well as the <strong>Quantity</strong> column. Items that don't have inventory tracking will only show "In stock" or "Out of stock" as their status, and the quantity will display as "not tracked". Examples are shown below:<br/> </p>
+<div><img alt="example of inventory status and quantity for tracked and untracked retail items" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BPMT&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008O64B" style="width: 271px;height: 232px;"/><div class="image-description">📷 Image: example of inventory status and quantity for tracked and untracked retail items</div><br/> </div>
+<div> </div>
+<div><span style="color: #ff4c00;">Note: </span>Inventory counts for retail items may go into the negatives if the item has a barcode and was sold via scanning the barcode. There is no setting that will prevent this behavior.</div>
+<div> </div>
+<p>You can adjust your quantity from the item details page, or directly on the item library by selecting the <strong>Quantity</strong> value and using the pop-up window to enter the information for your inventory adjustment. Learn about the different inventory adjustment types in this Toast Central article, <a href="https://central.toasttab.com/s/article/Toast-Retail-Adjust-Inventory-to-Optimize-COGS-Calculations" target="_self">Toast Retail: Adjust Inventory to Optimize COGS Calculations</a>.<br/> </p>
+<div> </div>
+<p>You can turn off inventory tracking by following the steps above and moving the toggle to the <b><i>off</i></b> position. Any previous inventory history will remain visible even after tracking is disabled.</p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> If inventory tracking is on and the item has a barcode, the inventory quantity can go into the negative if you scan and sell more than the quantity on hand. You will see a negative number in your Sales &amp; COGS Report, Inventory Snapshot Report, and the item library. There is no setting that will prevent this behavior.</p>
+<p><br/><br/> </p>
+<h2><a id="par" name="par"></a><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Periodic Automatic Replacement (PAR) Overview</strong></span></span></h2>
+<p>PAR is a common inventory tracking method for businesses to ensure they have sufficient inventory on hand at all times. Within Toast Retail, you can set a minimum and maximum PAR for each item.<br/><br/>The<strong> minimum PAR</strong> is the lowest quantity of an item you want to have on hand before being notified of low stock.<br/><br/>The <strong>maximum PAR </strong>is the highest quantity of an item you want to have on hand to avoid overstocking. You can think of this value as your optimal quantity, or the total amount you would want to have in stock.<br/><br/>Once you set your PAR levels, you’ll be able to filter to items that are below or above your minimum and maximum to efficiently manage items that need to be reordered. </p>
+<p><br/><br/> </p>
+<h3><a id="setmaxmin" name="setmaxmin"></a><span style="font-size: 18px;color: #ff4c00;">Set the PAR Maximum and Minimum per Item in Toast Retail</span></h3>
+<p>In order to access the PAR maximum and minimum settings, you’ll need the <strong>4.5 Edit Full Menu</strong> permission. If your business uses multi-location management (MLM) you’ll need the <strong>4.5 Edit Full Menu</strong> permission for all locations/groups.<br/><br/>To set a PAR minimum or maximum for an item:</p>
+<ol><li>In Toast Web, navigate to <em><strong>Retail</strong></em> &gt; <strong><em>Item management </em></strong>&gt; <b><i>item library<strong><em>.</em></strong></i></b></li><li>Search for and select the checkbox for the item you’d like to edit. You can select multiple items if you want to apply the same PAR levels.</li><li>Open the <em><strong>Set values</strong></em> drop-down at the bottom of the page and select <em><strong>Set PAR levels.</strong></em></li><li>Toggle the <strong>PAR level tracking</strong> for these items setting to the <em><strong>On</strong></em> position.</li><li>Enter a <em><strong>PAR min</strong></em> and/or a<em><strong> PAR max </strong></em>as desired. PAR levels cannot use a decimal point value. </li><li>Select<em><strong> Set PAR. </strong></em>This action will override any existing PAR levels.</li></ol>
+<p><br/>You can also use the <strong>Columns</strong> button on the item library to add the <strong>PAR min </strong>and/or <strong>PAR max</strong> fields to your item library page and make edits directly on the table. Or, if you’re looking at item details, the <strong>Inventory</strong> section has the same settings available.</p>
+<p> </p>
+<p>Remember: you must have inventory tracking enabled and you must toggle PAR tracking <em><strong>On</strong></em> for the individual item in order to be able to add a <strong>PAR min</strong> or <strong>PAR max</strong> on that item.</p>
+<p><br/><br/> </p>
+<h3><a id="mlm" name="mlm"></a><span style="color: #ff4c00;font-size: 18px;">PAR for Toast Multilocation Management (MLM)</span></h3>
+<p>A few things to note for using PAR at businesses which are part of a multilocation group:<br/> </p>
+<ul><li>For MLM businesses, PAR can be set at the location level or the group level.</li><li>If a location-specific PAR is set, that location will ignore any group-level settings.</li><li>When a PAR is targeted and owned at the group level, and local PARs also exist, all locations will be able to view but not edit the local PARs.</li><li>PAR can be set on the item detail page, or in bulk in the item library. It cannot be edited directly via the PAR min/PAR max column in the item library.</li></ul>
+<p><br/></p>
+<p> </p>
+<h2><a id="configure" name="configure"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Configure Receiving Units for Retail Items</strong></span></span></a></h2>
+<p>If your business purchases items in cases or other groupings of inventory, you can configure your receiving units on the item level to make updating your stock easy and quick.<br/><br/>In order to access this setting, you’ll need the <strong>4.5 Edit Full Menu </strong>permission. If your business uses multilocation management (MLM) you’ll need the<strong> 4.5 Edit Full Menu</strong> permission for all locations/groups. For more information, see the <a href="https://central.toasttab.com/s/article/Access-Permissions-Reference" target="_blank">Permissions Reference Guide</a>.<br/><br/>To create a receiving unit:</p>
+<ol><li>In <a href="http://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <em><strong>Retail</strong></em> and then on the navigation menu on the left-hand side of the screen, navigate to <strong><em>Purchasing </em></strong>&gt; <strong><em>Receiving Units</em></strong>.</li><li>Select<em><strong> + Add receiving unit.</strong></em></li><li>Enter the name of the receiving unit (e.g. case, box). You’ll be able to indicate how many items come in each receiving unit later. </li></ol>
+<p><br/>Once you’ve created your receiving units, you can start adding them to the items they apply to. </p>
+<ol><li>Navigate to your<em><strong> item library </strong></em>within the Retail module.</li><li>Search for and select the checkbox for the item you’d like to edit. You can select multiple items if you want to apply the same receiving units.</li><li>Open the <em><strong>Set values</strong></em> drop-down at the bottom of the page and select <em><strong>Set receiving units.</strong></em></li><li>Enter the <em><strong>Receiving unit</strong></em> (which you created earlier) and the <em><strong>Quantity</strong></em> (the number of individual items that are part of that unit). You can also select <em><strong>+ Add receiving unit </strong></em>here if you need to create a new receiving unit. 
+<ol><li>In this example, the items selected can be received in a case of 12 items or a pallet of 120 items. <br/><br/><img alt="example of setting receiving units" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BPMT&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Nhyi" style="width: 392px;height: 333px;"/><div class="image-description">📷 Image: example of setting receiving units</div><br/> </li></ol>
+</li><li>Select <em><strong>Update</strong></em>. This action will override any existing receiving units.</li></ol>
+<p><br/>You can also use the <strong>Columns</strong> button on the item library to add the <strong>Receiving unit </strong>field to your item library page and make edits directly on the table. Or, if you’re looking at item details, the <strong>Receiving Units</strong> section has the same settings available.</p>
+<p><br/><span style="color: #ff4c00;">Note:</span></p>
+<ul><li>Receiving units are not shared across MLM locations.</li><li>You can’t create two receiving units with the exact same name.</li></ul>
+<p><br/><br/> </p>
+<h3><span style="color: #ff4c00;font-size: 18px;"><a id="receive" name="receive" style="color: #ff4c00;">Receive Inventory by Unit in Toast Retail</a></span></h3>
+<p>After you’ve created your receiving units and associated them with an item, you can receive inventory by unit in Toast Retail. You cannot create or assign a new receiving unit within this workflow:</p>
+<ol><li>From your <strong>Retail Dashboard</strong> or your<strong> item library</strong> (on desktop or mobile), select the<em><strong> three dot overflow menu</strong></em> next to the Retail search bar and select<em><strong> Receive stock.</strong></em></li><li>Search or scan a barcode of an existing item.</li><li>Open the <em><strong>Receive as </strong></em>drop-down and select an existing receiving unit assigned to the item. You cannot create or assign a new receiving unit from this page.</li><li>Enter the <em><strong>Cost</strong></em> of the receiving unit. The calculations at the top of the page will update to reflect the quantity, cost, price, gross margin, and markup for the item. 
+<ol><li>In this example, two cases of 20 items were received (40 items total) at a cost of $50 per case. The cost per individual item is $2.50. <br/><br/><img alt="example of receiving an item" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BPMT&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Ni18" style="width: 501.992px;height: 428.984px;"/><div class="image-description">📷 Image: example of receiving an item</div><br/> </li><li>You can select the <em><strong>Price</strong></em> field to increase the price by a dollar or percentage amount, set the price from margin, or choose the new item price yourself.</li></ol>
+</li><li>Select<em><strong> Receive and close </strong></em>to confirm your selection. </li></ol>
+<p><br/><br/> <br/> </p>
+<h2><span style="font-size: 20px;"><strong><a id="inventoryhistory" name="inventoryhistory"><span style="color: #ff4c00;">View Inventory Adjustment/Change History in Toast Retail</span></a></strong></span></h2>
+<p>On the item details page, the <strong>Inventory</strong> section will show a history of any inventory changes that were made. You'll be able to see the type of adjustment made, the amount of adjustment, the date and time, and the name of the person who made the adjustment.<br/><br/>The inventory history will remain even if tracking is later disabled. <br/> </p>
+<div><img alt="example of inventory history" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BPMT&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008O654" style="width: 499px;height: 366px;"/><div class="image-description">📷 Image: example of inventory history</div><br/> </div>
+<div>Learn about the different inventory adjustment types in this Toast Central article, <a href="https://central.toasttab.com/s/article/Toast-Retail-Adjust-Inventory-to-Optimize-COGS-Calculations" target="_self">Toast Retail: Adjust Inventory to Optimize COGS Calculations</a>.</div>
+<div> </div>
+<p><br/> </p>
+<h2><span style="font-size: 20px;"><strong><a id="bestpractices" name="bestpractices"><span style="color: #ff4c00;">Inventory Tracking Best Practices for Toast Retail</span></a></strong></span></h2>
+<p>To ensure your inventory counts are accurate, it’s important to make any changes to your inventory tracking settings or adjustments to your inventory count <strong>directly within the Toast Retail section of Toast Web</strong>. <br/><br/>If you make changes using other methods, like Quick Edit mode on the POS or by editing your menus, your reports might not be accurate.<br/><br/>If you notice any discrepancies, the best way to fix them is to perform a count of your inventory on hand and make adjustments in Toast Retail (<a href="https://central.toasttab.com/s/article/Use-Cycle-Counts-to-Manage-Retail-Inventory" target="_blank">Use Cycle Counts to Manage Retail Inventory</a>).<br/><br/><br/> </p>
+<h2><a id="linkinventory" target="_blank"><span style="color: #ff4c00;font-size: 20px;"><strong>Link Inventory in Toast Retail</strong></span></a></h2>
+<p>Inventory linking in Toast Retail lets you unify inventory accounts across multiple items by using two item types: bundles and alternate packages. This is useful if your business sells things like gift baskets, flights, or boards that are assembled on site, or if you sell a specific item in different quantities (e.g. wine by the bottle or BTG/by-the-glass).</p>
+<p> </p>
+<p>With bundles and alternate packages, you’ll be able to indicate how your items are related to each other and how inventory counts should be updated when one of the linked items is sold. To learn more, see this Toast Central article: <a href="https://central.toasttab.com/s/article/Toast-Retail-Create-Item-Bundles-Alternate-Packages" target="_blank">Create Item Bundles and Alternate Packages</a>.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><a id="additional" name="additional"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Additional Resources for Toast Retail</strong></span></span></a></h2>
+<ul><li><a href="https://central.toasttab.com/s/article/Optimizing-Toast-for-Restaurant-Retail" target="_blank">Optimize Toast Retail</a></li><li><a href="https://central.toasttab.com/s/article/Toast-Retail-Create-Item-Bundles-Alternate-Packages" target="_blank">Toast Retail: Create Item Bundles and Alternate Packages</a></li><li><a href="https://central.toasttab.com/s/article/Toast-Retail-Adjust-Inventory-to-Optimize-COGS-Calculations" target="_self">Toast Retail: Adjust Inventory to Optimize COGS Calculations</a></li><li><a href="https://central.toasttab.com/s/article/Use-Cycle-Counts-to-Manage-Retail-Inventory" target="_blank">Use Cycle Counts to Manage Retail Inventory</a></li></ul>
+<p><br/><br/> </p>
+<p><span style="display: none;"> </span></p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Create an Open Item or Open Priced Menu Item - Menu &amp; Items - Menu &amp; Items</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Creating-an-Open-Item-or-Open-Priced-Menu-Item-1492811097670" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to configure open price menu items, how to prompt for price on any menu item, and how to select these items on the POS."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Creating-an-Open-Item-or-Open-Priced-Menu-Item-1492811097670 English en_US United-States Canada Ireland United-Kingdom Menu---Items All All-Menu---Items All-Menu---Items-Setup---Management All-Menu---Items-Setup---Management-Items User-Guide open-items check manager-approval prep-stations POS selection configurations employee open-price permission daily-specials rewards-program one-off-events birthday-parties room-rentals corkage-fees
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Menu & Items
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Create an Open Item or Open Priced Menu Item</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to configure open price menu items, how to prompt for price on any menu item, and how to select these items on the POS.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="ToC" name="ToC"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#Overview">Open Pricing Overview</a></li><li><a href="#Configuringguide">Configure Open Items in Toast Web</a>
+<ul><li><a href="#Openitemsondevice">Use Open Items on Your Device</a></li></ul>
+</li><li><a href="#openpricedmenuitems">Configure Open-Priced Menu Items in a Menu or Group</a>
+<ul><li><a href="#Openpricedmenuitemsondevice">Use Open-Priced Menu Items on Your Device</a></li></ul>
+</li></ul>
+<p> </p>
+<h2><a id="Overview" name="Overview"></a><span style="font-size: 20px;"><strong><span style="color: #ff4c00;">Open Pricing Overview</span></strong></span></h2>
+<p>An open item can be used to ring up items or services that are not included in the menu. The amount/price of an open item is set at the time its added to a check and it can be increased or decreased any time another open item is added to a check. One example for this would be selling pre-loaded gift cards that need to be tax exempt.<br/><br/>As another option, you can make any menu item open price, requiring the server to enter the price when they choose that item on the POS.  <br/><br/>Open items can be used to account for corkage fees, room rentals, birthday parties, and one-off events or catering. <br/> </p>
+<p style="margin-left: 40px;"></p>
+<p style="text-align: center;">Video overview of adding an open item.</p>
+<p><br/><a href="#ToC">Back to top</a><br/> </p>
+<h2><a id="Configuringguide" name="Configuringguide"></a><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Configure Open Items in Toast Web</span></span></b></h2>
+<p>To configure open items in Toast Web, follow these steps:</p>
+<ol><li>In <a href="http://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <strong><em>Menus </em></strong>&gt;  <strong><em>Settings</em></strong> &gt; <strong><em>Open items</em></strong>.</li><li>Select <b><i>+Add</i></b> to create a new open item, or select an existing open item to edit it. </li><li>Enter a <strong><em>Name</em></strong> and, if desired, a shortened <strong><em>POS Name.</em></strong></li><li>Next, choose if the open item is taxed and if the open item will have a dining option-specific tax setting (i.e., no tax on takeout/delivery orders). </li><li>If you use courses, choose if the open item should be a specific course and if the open item should print at a specific prep station(s). Note that if you don't make a selection, the open item will print at all prep stations. </li><li>Choose the<i><b> Sales Category</b></i> for the open item, and select <strong><em>Yes</em></strong> for <strong>Defer Revenue </strong>if this open item should <em>not</em> contribute to net sales in reporting. </li><li>Next, choose if the item can be discounted and if it should be included in your rewards program. </li><li><strong><em>Save</em></strong> and <strong><em>publish</em></strong> your changes.</li><li>Employees will need manager approval in order to add an open item to a check. In order to "remove" the manager approval for open items, an employee should be <a href="https://central.toasttab.com/s/article/Assigning-User-Access-Permissions" target="_blank">granted permission 3.25 Open Items</a>.</li></ol>
+<p> </p>
+<p><span style="color: #ff4c00;">Note: </span>If you'd like your open item to have a specific name on the ticket, or KDS, check out <a href="https://central.toasttab.com/s/article/Basic-Kitchen-Configuration#Renaming_Kitchen_Names" target="_blank">Get Started With Kitchen Configuration</a>, to learn more about <strong>Kitchen Names</strong>. <br/><br/>You can use the Product Mix (PMIX) report (<b><i>Reports<strong><em> </em></strong></i></b>&gt; <strong><em>Menus</em></strong> &gt; <strong><em>Product mix</em></strong>) to view sales of open items. </p>
+<p><br/><br/> </p>
+<h3><a id="Openitemsondevice" name="Openitemsondevice"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Use Open Items on Your Device</span></span></h3>
+<p>Once you set these configuration items up as needed, you can select it on the POS by using the <i><b>+Open item</b></i> button above your menus. <br/> </p>
+<p><img alt="open items button" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOM7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NLIa" style="width: 564px;height: 153px;"/><div class="image-description">📷 Image: open items button</div></p>
+<p><br/>Choose the open item you've just created and enter a name and the price. The item will then appear on the check as you've entered it. In the example below, "soda water" was added as an open price item for $1.25<br/> </p>
+<p><img alt="open priced item added to a check" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOM7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NLJE" style="width: 313px;height: 198px;"/><div class="image-description">📷 Image: open priced item added to a check</div></p>
+<p><br/><span style="color: #ff4c00;">Note:</span> The maximum price of an open item is $10,000.<br/><br/>Employees who don't have the<b> 3.25 </b><strong>Open Items</strong><b> </b>permission will require a manager passcode to enter $0.00 open items. <br/><br/><br/> </p>
+<h2><a id="openpricedmenuitems" name="openpricedmenuitems"></a><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Configure Open-Priced Menu Items in a Menu or Group</span></span></b></h2>
+<p>To create an open-price item within a menu or menu group, use these configurations:</p>
+<ul style="margin-left: 40px;"><li>Make sure the <strong>Pricing Provider </strong>setting<i> </i>on the individual item is set to <b><i>Specify pricing on this item</i></b>.</li><li>For the item's <strong>Pricing Strategy</strong><i>, </i>choose <b><i>Open Price</i></b>.</li><li>Be sure to <i><b>Save</b></i> and <i><b>Publish</b></i> any changes.</li></ul>
+<p><br/>Using an open price on a menu item is very common for daily specials - this way, staff can enter in the current price when they select that menu item on the POS. </p>
+<p><br/><br/> </p>
+<h3><span style="font-size: 18px;"><a id="Openpricedmenuitemsondevice" name="Openpricedmenuitemsondevice"></a><span style="color: #ff4c00;">Use Open-Priced Menu Items In Your Device</span></span></h3>
+<p>Once an open-price menu item is configured in Toast Web, it will show up on the POS as a regular item but will prompt you for price when selected:<br/> </p>
+<p><img alt="enter price for daily special" class="" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOM7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NLJi" style="width: 234px;height: 240px;"/><div class="image-description">📷 Image: enter price for daily special</div></p>
+<p><br/><a href="#ToC">Back to top</a></p>
+<div id="" style="left: 20px;top: 2665.56px;"> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

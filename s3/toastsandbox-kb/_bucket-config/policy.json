@@ -1,0 +1,3 @@
+{
+    "Policy": "{\"Version\":\"2012-10-17\",\"Statement\":[{\"Sid\":\"AllowAppIntegrationsDataIntegrations\",\"Effect\":\"Allow\",\"Principal\":{\"Service\":\"app-integrations.amazonaws.com\"},\"Action\":[\"s3:ListBucket\",\"s3:GetObject\",\"s3:GetBucketLocation\"],\"Resource\":[\"arn:aws:s3:::toastsandbox-kb\",\"arn:aws:s3:::toastsandbox-kb/*\"],\"Condition\":{\"StringEquals\":{\"aws:SourceAccount\":\"509852961276\"},\"ArnEquals\":{\"aws:SourceArn\":\"arn:aws:app-integrations:us-west-2:509852961276:data-integration/*\"}}}]}"
+}

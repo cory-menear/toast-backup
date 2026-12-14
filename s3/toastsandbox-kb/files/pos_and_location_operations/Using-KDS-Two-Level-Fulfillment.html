@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Set Up KDS Two-Level Fulfillment - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Using-KDS-Two-Level-Fulfillment" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to enable two-level fulfillment for your KDS, so orders display on two different expediter screens (e.g. for the kitchen and for a food runner)."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Using-KDS-Two-Level-Fulfillment English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Order-Management All-POS---Location-Operations-Order-Management-Item-Routing---Prep-Stations Configuration FAQ Glossary Troubleshooting User-Guide expediter-screens fulfillment prep-stations kitchen-display dining-options Device-Setup food-runners select first-level manager-passcode tap-method proceeding
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Set Up KDS Two-Level Fulfillment</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to enable two-level fulfillment for your KDS, so orders display on two different expediter screens (e.g. for the kitchen and for a food runner).
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><span style="font-size: 18px;"><a id="top" name="top"><span style="color: #ff4c00;">In this Article:</span></a><span style="color: #ff4c00;">  </span></span></p>
+<ul><li><a href="#Overview">Two-Level Fulfillment Overview </a></li><li><a href="#Two_Level_Fulfillment">Enable </a><a href="#Two_Level_Fulfillment">Two-Level Fulfillment</a></li><li><a href="#Setting_Two_Level_Fulfillment_on_a_Device">Set Up Two-Level Fulfillment on a Device</a>
+<ul><li><a href="#using_a_new_kds">Setting Up A New Kitchen Display Screen</a> </li><li><a href="#using_an_existing_kds">Adjusting the Settings On An Existing Kitchen Display Screen</a></li></ul>
+</li><li><a href="#Require_fulfillment_per_expediter">Require Fulfillment per Expediter</a></li><li><a href="#Filter_by_dining_option_on_expediter">Filter by Dining Option on the Expediter Screen</a></li></ul>
+<p> </p>
+<h2><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong><a id="Overview" name="Overview"></a>Two-Level Fulfillment Overview</strong></span></span></h2>
+<p>Two level fulfillment allows you to to track and fulfill orders once at the prep station when they've been prepared, and again on your expediter screen when the prepared items have been delivered to a table or customer. This requires configuration in both Toast Web and within Device Setup on your KDS.</p>
+<p><br/><a href="#">Back to top</a></p>
+<p> </p>
+<h2><span style="font-size: 20px;"><strong><a id="Two_Level_Fulfillment" name="Two_Level_Fulfillment"><span style="color: #ff4c00;">Enable Two-Level Fulfillment</span></a></strong></span></h2>
+<p>To enable this feature, follow these steps:</p>
+<p> </p>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <em><strong>Kitchen</strong></em> &gt; <em><strong>Printers, tickets, &amp; KDS devices</strong></em> &gt; <em><strong>Kitchen</strong></em>.</li><li>Scroll to the <strong>Expediter</strong> settings section, and for the <strong>Two-Level Fulfillment</strong> setting, select <strong><em>Two levels</em></strong>.
+<ol><li><span style="color: #ff4c00;">Note:</span> For more information on the <strong>Sequenced Expediter Fulfillment </strong>setting that appears when you select two-level fulfillment, read the <a href="#Require_fulfillment_per_expediter">Require Fulfillment per Expediter</a> section of this article.</li></ol>
+</li><li><strong><em>Save </em></strong>and <strong><em>publish</em></strong> your changes.</li></ol>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><strong><span style="font-size: 20px;"><a id="Setting_Two_Level_Fulfillment_on_a_Device" name="Setting_Two_Level_Fulfillment_on_a_Device"><span style="color: #ff4c00;">Set Up Two-Level Fulfillment on a Device</span></a></span></strong></h2>
+<h3><span style="font-size: 18px;"><a id="using_a_new_kds" name="using_a_new_kds"><span style="color: #ff4c00;">Setting Up a New Kitchen Display Screen </span></a></span></h3>
+<p>The settings described below can all be changed in the future by navigating to the <strong>Device Setup</strong> menu. To get set up your new KDS screen, follow these steps from the initial login workflow:</p>
+<p> </p>
+<ol><li>When you're asked to determine what screen your employees should see first, select <em><strong>Kitchen Display/Expo Screen</strong></em>.</li><li>Select <strong><em>Save.</em></strong></li><li>The next screen asks you how you'd like to fulfill tickets on this kitchen display. Choose <em><strong>Expediter</strong></em> to allow this device to fulfill tickets for all prep stations.</li><li>Select <em><strong>Save</strong></em>.</li><li>Name this device appropriately and select <em><strong>Save</strong></em>. </li><li>Now you'll choose whether this is a first-level or second-level device.
+<ol><li><strong>First</strong> - most likely the kitchen staff will use this device at a "final" prep or expo station to say the order is complete.</li><li><strong>Second</strong> - most likely an expediter or food runner will use this device to fulfill tickets when guests receive their order. <br/><br/><img alt="When will tickets be fulfilled on this expediter? First: fulfill when order is ready. Second: Fulfill when order taken to guest." src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CCNB&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000089dPL" style="width: 415px;height: 279px;"/><div class="image-description">📷 Image: When will tickets be fulfilled on this expediter? First: fulfill when order is ready. Second: Fulfill when order taken to guest.</div><br/> <strong></strong></li></ol>
+</li><li>Select <strong><em>Save</em></strong>.</li><li>Lastly, select if you'd like to use the double tap method for fulfilling or unfulfilling kitchen tickets and select <em><strong>Save</strong></em>.</li><li>The final screen will indicate that you're finished. Complete this entire process for each new KDS screen to form the first and second levels of fulfillment.</li></ol>
+<p><br/></p>
+<p> </p>
+<h3><span style="font-size: 18px;"><a id="using_an_existing_kds" name="using_an_existing_kds"><span style="color: #ff4c00;">Adjusting the Settings On An Existing Kitchen Display Screen</span></a></span></h3>
+<ol><li>Select the <strong><em>back button</em></strong> (left-facing arrow) in the upper left corner of your KDS screen until you see the device menu. In the <strong>Setup </strong>section, select <strong><em>Device Setup</em></strong>.</li><li>Scroll down to the <strong>Kitchen Setup</strong> section and locate the <strong>Two-Level Fulfillment</strong> setting (remember, this must be an expediter KDS in order to use two-level fulfillment). Select the<em><strong> Two-Level Fulfillment </strong></em>setting to make a change.</li><li>Now you'll choose whether this is a first-level or second-level device.
+<ol><li><strong>First</strong> - most likely the kitchen staff will use this device at a "final" prep or expo station to say the order is complete.</li><li><strong>Second</strong> - most likely an expediter or food runner will use this device to fulfill tickets when guests receive their order. <br/><br/><img alt="When will tickets be fulfilled on this expediter? First: fulfill when order is ready. Second: Fulfill when order taken to guest." src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CCNB&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000089dPL" style="width: 415px;height: 279px;"/><div class="image-description">📷 Image: When will tickets be fulfilled on this expediter? First: fulfill when order is ready. Second: Fulfill when order taken to guest.</div><br/> <strong></strong></li></ol>
+</li><li>Select <strong><em>Save</em></strong>, and then tap the arrow in the top-left corner to return to your kitchen display screen.</li></ol>
+<p> </p>
+<div></div>
+<div> </div>
+<h2><strong><span style="font-size: 20px;"><a id="Require_fulfillment_per_expediter" name="Require_fulfillment_per_expediter"><span style="color: #ff4c00;">Require Fulfillment per Expediter</span></a><span style="color: #ff4c00;"> </span></span></strong></h2>
+<p>If you have multiple expediter screens, you can require tickets to get fulfilled on one screen before being able to fulfill from another. This feature can be used to limit food runners from fulfilling a ticket preemptively. By default, this feature will be automatically turned off. If you'd like to enable it, use the following steps: </p>
+<p> </p>
+<ol><li>In Toast Web, navigate to <em><strong>Kitchen</strong></em> &gt; <em><strong>Printers, tickets, &amp; KDS devices</strong></em> &gt; <em><strong>Kitchen</strong></em>.</li><li>Scroll down to the <strong>Expediter</strong> section. When the <strong><em>Two levels</em></strong> option is selected for the <strong>Two-Level Fulfillment </strong>setting, you'll also see a <strong>Sequenced Expediter Fulfillment</strong> setting show up right underneath it. </li><li>If you select the <em><strong>checkbox </strong></em>for this setting, you'll require tickets to be fulfilled at Expediter-1 (first level) before they can be fulfilled at Expediter-2 (second level). </li><li><strong><em>Save </em></strong>and <strong><em>publish </em></strong>any changes.<br/><br/></li></ol>
+<p>When this setting is enabled, if you try to fulfill an order at Expediter 2 before the Expediter 1 has been fulfilled, you will receive an error pop-up preventing you from proceeding until Expediter 1 has been fulfilled. This pop-up can be overridden by a manager passcode or swipe if necessary.<br/><br/></p>
+<p></p>
+<p> </p>
+<h2><span style="font-size: 20px;"><strong><a id="Filter_by_dining_option_on_expediter" name="Filter_by_dining_option_on_expediter"><span style="color: #ff4c00;">Filter by Dining Option on the Expediter Screen</span></a></strong></span></h2>
+<p><span style="color: #ff4c00;">Note: </span>This setup is device-specific and will only affect the tickets shown on the chosen expediter screen.</p>
+<p> </p>
+<ol><li>To filter tickets on the expediter screen based on dining options, navigate to <strong>Device Setup</strong> by selecting the <em><strong>three dots</strong></em> (overflow menu) in the top-right corner of the screen. <br/><br/><img alt="example kitchen display screen with top-right menu open and" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CCNB&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000089dBZ" style="width: 571px;height: 327px;"/><div class="image-description">📷 Image: example kitchen display screen with top-right menu open and</div><br/><br/></li><li>Scroll down to the <strong>Kitchen Setup</strong> section and select <em><strong>Ticket Display Options</strong></em>. </li><li>From here, select the <em><strong>Dining Options</strong></em> that you'd like to display on the kitchen display screen. <span style="color: #ff4c00;">Note: </span>If no dining options are selected on this list, then all of the options will be displayed on the device. </li><li>Once your desired dining options have been selected, select <em><strong>Continue</strong></em>. </li><li>Select the <strong><em>back arrow</em></strong> in the top-left corner of the screen to return to your kitchen display screen.</li></ol>
+<p><br/><br/> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

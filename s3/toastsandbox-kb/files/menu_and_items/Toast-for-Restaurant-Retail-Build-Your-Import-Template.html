@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Toast Retail: Build Your Import Template - Menu &amp; Items - Menu &amp; Items</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Toast-for-Restaurant-Retail-Build-Your-Import-Template" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="In this article, learn about best practices for creating your item import template for Toast Retail."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Toast-for-Restaurant-Retail-Build-Your-Import-Template English en_US United-States Canada Ireland United-Kingdom Menu---Items All All-Menu---Items All-Menu---Items-Setup---Management All-Menu---Items-Setup---Management-Setup-Methods Configuration variations Retail-template barcodes bulk matching Toast-Web receiving-units amount-type Google-Sheets Central-article selecting spreadsheet inventory suppliers separating configurations
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Menu & Items
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Toast Retail: Build Your Import Template</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> In this article, learn about best practices for creating your item import template for Toast Retail.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="top" name="top"><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></a></p>
+<ul><li><a href="#overview">Retail Import Template Overview</a></li><li><a href="#downloadtemplate">Download Your Template</a></li><li><a href="#buildyourtemplate">Build Your Template</a><br/><ul><li><a href="#weigheditems">Weighed Items</a></li></ul>
+</li><li><a href="#shareyourtemplate">Upload Your Template</a></li><li><a href="#faq" target="_self">Frequently Asked Questions</a>
+<ul><li><a href="#q1" target="_self">Can I add barcodes after I import my Retail template?</a></li><li><a href="#bulkupdates" target="_self">Can I make updates in bulk after I've uploaded my Retail template for the first time?</a></li><li><a href="#q3" target="_self">"Variants must have matching values for field description" error</a></li><li><a href="#Q4" target="_self">"Similar value already exists" warning</a></li><li><a href="#q5" target="_self">"Missing header names" error</a></li></ul>
+</li><li><a href="#additionalresources">Additional Resources</a></li></ul>
+<p> </p>
+<h2><a id="overview" name="overview"><span style="font-size: 20px;"><strong><span style="color: #ff4c00;">Retail Import Template Overview</span></strong></span></a></h2>
+<p>The retail import template allows you to set up your item library by adding an entire list of items all at once. This method is best if you have an export available from a prior POS, or if you’re building up a list of inventory items. The template can also be used after go-live to add more items to your library in bulk.</p>
+<p> </p>
+<p>For more information on the other ways to add items (selecting existing menu(s) or starting a new item library), check out this Toast Central article: <a href="https://central.toasttab.com/s/article/Toast-Retail-Set-Up-Your-Item-Library" target="_blank">Toast Retail: Set up Your Item Library</a>.</p>
+<p><br/>If you’re working with an Onboarding Consultant (OC), send them an email with your inventory spreadsheet or POS export file for help with formatting the import template.</p>
+<p><br/><br/> </p>
+<h2><a id="downloadtemplate" name="downloadtemplate"><span style="font-size: 20px;"><span style="color: #ff4c00;"><strong>Download Your Retail Template</strong></span></span></a></h2>
+<p>Ready to get started? Begin by selecting one of the links below.</p>
+<ul style="margin-left: 40px;"><li>Download <a href="https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/Retail-Template-v2.xlsx" target="_blank">Toast Retail Template</a></li><li>Download <a href="https://d2c9w5yn32a2ju.cloudfront.net/knowledgebase/Retail-Template-v2-MLM.xlsx" target="_blank">Toast Retail MLM Template</a></li></ul>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> If you don't have access to Excel, you can open these files using Google Sheets.</p>
+<p><br/><br/> </p>
+<h2><a id="buildyourtemplate" name="buildyourtemplate"><span style="font-size: 20px;"><span style="color: #ff4c00;"><strong>Build Your Retail Template</strong></span></span></a></h2>
+<p>To build your Toast Retail import template, you'll need to fill out all of the information you have about your items. The <strong>Template</strong> tab of the spreadsheet is where you’ll add your inventory information. Below is a description of the fields that are included in the template. </p>
+<p><br/><span style="color: #ff4c00;">Notes: </span></p>
+<ul><li>If any <strong>required</strong> fields are missing, your import will not be successful. It’s important to provide as many key item details as possible to import it all into Toast Web at once, so we recommend adding all data you have available.</li><li>If you sell bundles or alternate packages of certain products (e.g. selling individual bottles and 4-packs of the same beverage), you’ll be able to create those at a later point. You should add all individual items to your import template. </li></ul>
+<p> </p>
+<p>You can also review the <strong>Example</strong> tab of the spreadsheet to see a few items that are fully filled out. </p>
+<p> </p>
+<table border="1" style="width: 100.026%;height: 2265.07px;border-width: 1px;margin-left: auto;margin-right: auto;"><tbody><tr style="height: 34.8242px;background-color: #fce8e5;"><td colspan="1" rowspan="1" style="width: 8.13097%;"><strong>Column name</strong></td><td colspan="1" rowspan="1" style="width: 58.5114%;"><strong>Description</strong></td><td colspan="1" rowspan="1" style="width: 33.3212%;"><strong>Required?</strong></td></tr><tr style="height: 34.8242px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">name</td><td colspan="1" rowspan="1" style="width: 58.5114%;">The item name is what you’ll see in reports, and what your guest will see on their receipt.</td><td colspan="1" rowspan="1" style="width: 33.3212%;">Required for all items</td></tr><tr style="height: 245.352px;"><td colspan="1" rowspan="1" style="width: 8.13097%;background-color: #f7f7f7;">optional (variation)</td><td colspan="1" rowspan="1" style="width: 58.5114%;background-color: #f7f7f7;">
+<p>You’ll use this column to capture any items that come in different variations. “Size” is a common variation - you can look at the <strong>Example</strong> tab of the spreadsheet to see what this would look like. Basically, you’ll have the same item name listed on several different rows of your template, with each row representing a different variation (e.g. S/M/L/XL if you’re adding a size variation). </p>
+<p> </p>
+<p>To add more variation types, you can add more columns to the right or left and name it appropriately (e.g. <strong>color (variation)</strong>).</p>
+<p> </p>
+<p>Items can have more than one variation, for example, a t-shirt that is sold in different sizes and different colors. The total number of variations supported for an item is 256.  Each variation option set (e.g. size) is limited to 25 values.</p>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;background-color: #f7f7f7;">Recommended for items sold in different variations</td></tr><tr style="height: 34.8242px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">pos name</td><td colspan="1" rowspan="1" style="width: 58.5114%;">A shortened name that helps staff easily ID items on the POS.</td><td colspan="1" rowspan="1" style="width: 33.3212%;">Optional</td></tr><tr style="height: 34.8242px;"><td colspan="1" rowspan="1" style="width: 8.13097%;background-color: #f7f7f7;">description</td><td colspan="1" rowspan="1" style="width: 58.5114%;background-color: #f7f7f7;">The item description will appear on your online ordering site and kiosks.</td><td colspan="1" rowspan="1" style="width: 33.3212%;background-color: #f7f7f7;">Optional</td></tr><tr style="height: 123.184px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">category group</td><td colspan="1" rowspan="1" style="width: 58.5114%;">
+<p>The first level of organization for your retail items (e.g. <strong>Clothing</strong>).</p>
+<ul><li>If every item you offer will be scanned with a barcode, you can use one category group to contain all items.</li><li>If some items are not scannable, you can put them in a separate category group (or category – see below) to make them easier to find on the POS. </li></ul>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;">Required for all items.</td></tr><tr style="height: 91.8047px;"><td colspan="1" rowspan="1" style="width: 8.13097%;background-color: #f7f7f7;">category</td><td colspan="1" rowspan="1" style="width: 58.5114%;background-color: #f7f7f7;">
+<p>The second level of organization for your retail items (e.g. Women’s Clothing). This is useful for separating items into different groups for ease of reporting or ease of use on the POS.</p>
+<ul><li>You can group items into categories based on how you want to see total sales within Toast Retail reporting (learn more: <a href="https://central.toasttab.com/s/article/Toast-Retail-Reporting-Overview" target="_blank">Toast Retail Reporting Overview</a>).</li><li>Specific taxes, bottle deposits, and discounts can be applied at the category level, so consider grouping those items in a separate category to manage them more easily.</li></ul>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;background-color: #f7f7f7;">Required for all items.</td></tr><tr style="height: 136.172px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">subcategory</td><td colspan="1" rowspan="1" style="width: 58.5114%;">
+<p>An optional third level of organization for your retail items. </p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note: </span>Keep in mind that if you try to add more than 1,500 items to the same subcategory, the subcategory will automatically be split into multiple subcategories.</p>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;">Optional</td></tr><tr style="height: 34.8242px;"><td colspan="1" rowspan="1" style="width: 8.13097%;background-color: #f7f7f7;">price</td><td colspan="1" rowspan="1" style="width: 58.5114%;background-color: #f7f7f7;">A single, positive number (not a price range, or text as a price) that indicates <em>what your guests will pay</em> for the item.</td><td colspan="1" rowspan="1" style="width: 33.3212%;background-color: #f7f7f7;">Required for all items except items with a <strong>price composed </strong>embedded barcode.</td></tr><tr style="height: 34.8242px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">cost</td><td colspan="1" rowspan="1" style="width: 58.5114%;">The cost of the item (what <em>you</em> pay your <em>suppliers</em> for the item).</td><td colspan="1" rowspan="1" style="width: 33.3212%;">Necessary for tracking margins or COGS. </td></tr><tr style="height: 336.387px;"><td colspan="1" rowspan="1" style="width: 8.13097%;background-color: #f7f7f7;">barcode</td><td colspan="1" rowspan="1" style="width: 58.5114%;background-color: #f7f7f7;">
+<p><span style="color: #ff4c00;">Note:</span> If you copy and paste barcodes into this template, pay special attention to the barcodes to <strong>ensure that none of the leading zeros have gone missing</strong>. Not all barcodes start with zero, but if your spreadsheet auto-detects and removes a zero from the front of a barcode, it will not work properly after import. </p>
+<p> </p>
+<p>Scannable barcode number.</p>
+<ul><li>Note that <strong>SKU</strong> and <strong>barcode</strong> are interchangeable in Toast. </li><li>If you're able to get an export from your previous POS system, the easiest way to add barcodes to your items is to copy/paste them into the template.</li><li>You can use a scanner attached to your desktop or laptop to scan UPC codes directly into the Toast Retail template. Simply click into the barcode cell on the spreadsheet and then scan the barcode. This is far more efficient and accurate than individually typing in barcodes.</li><li>You can only add one barcode per item on the Toast Retail template. If you have multiple barcodes for a single item, you can add the other barcodes on the item details page after you've imported your items to Toast Web.</li></ul>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;background-color: #f7f7f7;">Required for items that will be tracked or sold via barcode scanning.</td></tr><tr style="height: 47.8125px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">plu</td><td colspan="1" rowspan="1" style="width: 58.5114%;">
+<p>Product look-up (PLU) codes are item numbers that can be helpful to manually search for items on your POS screen.</p>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;">Optional</td></tr><tr style="height: 115.391px;"><td colspan="1" rowspan="1" style="width: 8.13097%;background-color: #f7f7f7;">brand</td><td colspan="1" rowspan="1" style="width: 58.5114%;background-color: #f7f7f7;">
+<p>The name of the company that produced the item.</p>
+<p> </p>
+<p>You can only add one brand per item. If you have two items with the same name from different brands, the item should appear as separate rows on your template.</p>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;background-color: #f7f7f7;">Optional</td></tr><tr style="height: 47.8125px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">supplier</td><td colspan="1" rowspan="1" style="width: 58.5114%;">
+<p>Adding the supplier of an item enables you to create purchase orders in Toast Retail.</p>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;">Required if you want to add<strong> supplier item id</strong>.</td></tr><tr style="height: 47.8125px;"><td colspan="1" rowspan="1" style="width: 8.13097%;background-color: #f7f7f7;">supplier item id</td><td colspan="1" rowspan="1" style="width: 58.5114%;background-color: #f7f7f7;">
+<p>Used to identify the item according to a product code provided by your suppliers.</p>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;background-color: #f7f7f7;">Optional</td></tr><tr style="height: 47.8125px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">selling strategy</td><td colspan="1" rowspan="1" style="width: 58.5114%;">
+<p>The selling strategy determines if an item will be sold individually (<strong>EACH</strong>), or by weight. If you’re selling weighed items, review <a href="#weigheditems" target="_self">this section</a> of this article for best practices.</p>
+</td><td colspan="1" rowspan="4" style="width: 33.3212%;">
+<p>Required for some items sold by weight.</p>
+<p> </p>
+<p>See instructions <a href="#weigheditems" target="_self">here</a>.</p>
+</td></tr><tr style="height: 47.8125px;"><td colspan="1" rowspan="1" style="width: 8.13097%;background-color: #f7f7f7;">embedded amount type</td><td colspan="1" rowspan="1" style="width: 58.5114%;background-color: #f7f7f7;">
+<p><strong>PRICE COMPOSED </strong>or <strong>WEIGHT</strong>. See instructions <a href="#weigheditems" target="_self">here</a>.</p>
+</td></tr><tr style="height: 47.8125px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">unit of measure</td><td colspan="1" rowspan="1" style="width: 58.5114%;">
+<p>Units that an item is measured in (<strong>LB</strong>, <strong>OZ</strong>, <strong>KG</strong>, or <strong>G</strong>).</p>
+</td></tr><tr style="height: 115.391px;"><td colspan="1" rowspan="1" style="width: 8.13097%;background-color: #f7f7f7;">prompt for quantity</td><td colspan="1" rowspan="1" style="width: 58.5114%;background-color: #f7f7f7;">
+<p>This setting tells the register whether the cashier will enter a specific quantity when the item is sold.</p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> If your guests often purchase large quantities of an item (even if it’s not sold by weight), you may want to set this field as <strong>TRUE</strong>.</p>
+</td></tr><tr style="height: 115.391px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">inventory quantity</td><td colspan="1" rowspan="1" style="width: 58.5114%;">
+<p>Current amount of inventory on hand.</p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> We generally discourage entering inventory quantity if your counts will change prior to going live with Toast.</p>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;">
+<p>Optional</p>
+</td></tr><tr style="height: 81.6016px;"><td colspan="1" rowspan="1" style="width: 8.13097%;background-color: #f7f7f7;">receiving units</td><td colspan="1" rowspan="1" style="width: 58.5114%;background-color: #f7f7f7;">
+<p>If your business purchases items in cases or other groupings of inventory, you can configure your receiving units on the item level to make updating your stock easy and quick.</p>
+<ul><li>If you have multiple receiving units for an item, you can add them as a list separated by semi-colons with no spaces (e.g. <strong>Case;Pallet</strong>).</li></ul>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;background-color: #f7f7f7;">
+<p>Optional</p>
+</td></tr><tr style="height: 68.6133px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">receiving unit quantities</td><td colspan="1" rowspan="1" style="width: 58.5114%;">
+<p>This is where you can enter the quantity of items that come in a single receiving unit that you get from a supplier. If there are multiple unit quantities for an item, they should be listed in the same order as the receiving units were added, separated by semi-colons with no spaces (e.g. <strong>12;128</strong>).</p>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;">
+<p>Optional</p>
+</td></tr><tr style="height: 47.8125px;"><td colspan="1" rowspan="1" style="width: 8.13097%;background-color: #f7f7f7;">image URL</td><td colspan="1" rowspan="1" style="width: 58.5114%;background-color: #f7f7f7;">
+<p>A public-facing URL to the image for this item (a URL that anyone can access without needing an account or credentials).</p>
+</td><td colspan="1" rowspan="1" style="width: 33.3212%;background-color: #f7f7f7;">
+<p>Optional</p>
+</td></tr><tr style="height: 97.3828px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">custom attribute (select)</td><td colspan="1" rowspan="3" style="width: 58.5114%;">
+<p>Custom attributes (select, text, or number) allow you to capture additional information for more flexible item searching and reporting. For example, you might choose to add the region that wine comes from as a custom attribute.</p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> Custom attributes will not import unless they are created in Toast Web first. To learn more about how to configure custom attributes, check out the <strong>Custom Attributes</strong> section of this Toast Central article, <a href="https://central.toasttab.com/s/article/Optimizing-Toast-for-Restaurant-Retail" target="_blank">Optimize Toast Retail</a>.</p>
+<p> </p>
+<p>You can make multiple copies of this column if you’re using different custom attributes across your item library.</p>
+<p> </p>
+<p> </p>
+</td><td colspan="1" rowspan="3" style="width: 33.3212%;">
+<p>Optional</p>
+<p> </p>
+<p> </p>
+</td></tr><tr style="height: 97.3828px;"><td colspan="1" rowspan="1" style="width: 8.13097%;background-color: #f7f7f7;">custom attribute (text)</td></tr><tr style="height: 97.3828px;"><td colspan="1" rowspan="1" style="width: 8.13097%;">custom attribute (number)</td></tr></tbody></table>
+<p> </p>
+<p></p>
+<p> </p>
+<h3><span style="font-size: 18px;"><a id="weigheditems" name="weigheditems"><span style="color: #ff4c00;">Configure Weighed Items on Your Retail Template</span></a></span></h3>
+<div>There are two different ways to set up weighed items depending on the type of scale and workflow you want to use at your location.</div>
+<div> </div>
+<p><strong>If you’re selling pre-weighed items, using a produce scale, or using a scale attached to the POS,</strong> use these configurations:</p>
+<ul><li>In the <strong>selling strategy </strong>column, select <em><strong>WEIGHT</strong></em></li><li>Leave the <strong>embedded amount type</strong> column <em><strong>empty</strong></em></li><li>In the <strong>unit of measure</strong> column, select whichever unit will be used to weigh the item. The options are LB (pounds), OZ (ounces), KG (kilograms), or G (grams).</li><li>In the<strong> prompt for quantity </strong>column, select <em><strong>TRUE</strong></em></li></ul>
+<p><br/><strong>If you're using a deli scale that prints barcodes</strong>, use these configurations:<br/> </p>
+<ul><li>In the <strong>selling strategy</strong> column, select <em><strong>EMBEDDED BARCODE</strong></em></li><li>The<strong> embedded amount type column </strong>cannot be empty. You must either type in <em><strong>PRICE</strong></em>, <em><strong>PRICE COMPOSED</strong></em>, or <em><strong>WEIGHT</strong></em>. To learn more about the difference between these types, check out the <strong>Configuring the Embedded Amount Type</strong> section of this Toast Central article, <a href="https://central.toasttab.com/s/article/Setup-Embedded-Barcodes-and-Amount-Types-1492809781022" target="_blank">Set Up Embedded Barcodes/SKUs and Amount Types</a>.</li><li>In the <strong>unit of measure column</strong>, select whichever unit will be used to weigh the item. The options are LB (pounds), OZ (ounces), KG (kilograms), or G (grams).</li><li>In the <strong>prompt for quantity </strong>column, select <em><strong>FALSE</strong></em></li></ul>
+<div> </div>
+<p>Check out this video overview for instructions:</p>
+<div style="margin-left: 40px;"><br/></div>
+<div style="margin-left: 40px;text-align: center;">Video overview: set up items sold by weight in Toast Retail.</div>
+<div> </div>
+<p><br/> </p>
+<h2><a id="shareyourtemplate" name="shareyourtemplate"><span style="font-size: 20px;"><span style="color: #ff4c00;"><strong>Upload Your Retail Template</strong></span></span></a></h2>
+<p>With your template complete, you're ready to import items into Toast Retail.</p>
+<p> </p>
+<p>If you’re working with an Onboarding Consultant, email your Excel file or Google Sheets link to them for review. If you’re using Google Sheets, make sure you update the sharing settings to<em><strong> Anyone with the link can edit</strong></em>.</p>
+<p> </p>
+<p>If you’re importing items to Toast Retail yourself, follow the steps below.</p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> Importing a Toast Retail template using the steps below will always create new items -- it will not update items that have already been imported into Toast. For that reason, you should always use a new template (without the existing items) if you have new items to add to Toast Retail. </p>
+<p> </p>
+<ol><li>Navigate to the <em><strong>Item Library</strong></em> in Toast Web.</li><li>Select the <em><strong>three-dot overflow menu</strong></em> next to the search bar, and then select <em><strong>Import item</strong></em>.<br/><br/><img alt="import item button on Retail Item Library" height="109" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Bhcj&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000SHmRV" width="295"/><div class="image-description">📷 Image: import item button on Retail Item Library</div><br/> </li><li>Upload your file. If you used Excel, you can upload the XLSX file directly into the <strong>Import item</strong> workflow. If you’re using Google Sheets, you’ll have to select <em><strong>File</strong></em> &gt; <em><strong>Download</strong></em> &gt; <em><strong>Comma Separated Values (.csv)</strong></em> first to export your file for the import workflow. </li><li>Once your file is uploaded, the next step in the workflow is <strong>Map columns</strong>, where you’ll ensure that the column names in your uploaded file are correctly matched to the template columns.<br/><ol><li>If you didn’t change any column names on the import template, these mappings will automatically populate a matching value in the <strong>Template Columns </strong>drop-downs.</li><li>If a column is <em><strong>Unmapped</strong></em>, use the <strong>Template Columns</strong><em> </em>drop-down to select the correct match from the list of optional columns.</li><li>Custom attributes and variations will all need to be manually mapped. <br/><ol><li>Select the drop-down under <strong>Template Columns</strong> and then select<em><strong> + Add new</strong></em>.</li><li>Select the correct data type definition from the <strong>Data type</strong> drop-down:<br/><br/><img alt="Add new window on the map columns step of the Retail import" height="307" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Bhcj&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Au83a" width="671"/><div class="image-description">📷 Image: Add new window on the map columns step of the Retail import</div></li></ol>
+</li></ol>
+</li><li>After column mapping, you’ll be directed to the <strong>Review &amp; finalize</strong> screen, where you’ll see any errors or warnings detected that may impact the import. Details of the error can be reviewed by selecting a cell in the grid. Errors and warnings may be resolved directly in the grid, or you can make changes in your template file and reupload it. 
+<ol><li><strong>Warnings</strong> will appear in orange text with an exclamation alert symbol next to them. They will not prevent you from importing your Toast Retail template. You can address the warning, or you can leave it as-is and fix any item details at a later time. For example, the "Barcode: Check Digit Mismatch" message is a warning that will not prevent a successful import.</li><li><strong>Errors</strong> will appear in red text with an exclamation alert symbol, and will prevent you from a successful import. Be sure to make the appropriate edit before proceeding. <br/><br/><img alt="Review &amp; finalize screen of Retail import workflow in Toast Web" height="372" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Bhcj&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000AsekH" width="478"/><div class="image-description">📷 Image: Review &amp; finalize screen of Retail import workflow in Toast Web</div><br/><br/></li></ol>
+</li><li>Once you’re done resolving any errors or warnings, you can finalize your import.</li></ol>
+<p> </p>
+<p><a href="#">Back to top</a><br/> </p>
+<h2><a id="faq" target="_blank"><span style="color: #ff4c00;font-size: 20px;"><strong>Frequently Asked Questions: Retail Import Template</strong></span></a></h2>
+<h3><a id="q1" target="_blank"><span style="color: #ff4c00;">Can I add barcodes after I import my Retail template? What if I have to add hundreds of barcodes?</span></a></h3>
+<p style="padding-left: 40px;">Yes, if you don't have barcodes ready when you're creating your Toast Retail template, you can add a barcode to the items later (after you’ve imported your other item data). The quickest way to do this is to connect a barcode scanner to your computer (desktop/laptop), open the item details page and click into the <strong>Barcode</strong> field, and then scan the physical barcode. Even if you have a significant number of barcodes to add, using the scanning feature may be more efficient than importing the template, because the Toast Retail smart scan feature may find matches and populate some item data for you. </p>
+<p style="padding-left: 40px;"> </p>
+<p style="padding-left: 40px;">As a reminder, you can also use a scanner to add barcodes directly into the Toast Retail template. Scanning a barcode is always quicker and more accurate than manually typing it in.</p>
+<p> </p>
+<h3><a id="bulkupdates" target="_blank"><span style="color: #ff4c00;">Can I make updates in bulk after I've uploaded my Retail template for the first time?</span></a></h3>
+<p style="padding-left: 40px;">Yes, there are a couple of options for making bulk updates to your Retail item library:</p>
+<ul><li style="list-style-type: none;">
+<ul><li>Select multiple items in your item library using the check boxes to the left of the item names and use the <strong>bulk actions </strong>drop-down.</li><li>Export your item library, make changes in a spreadsheet, and then import the file to <strong>Update items</strong>.</li></ul>
+</li></ul>
+<p style="padding-left: 40px;"> </p>
+<p style="padding-left: 40px;">For detailed instructions on both of these methods, see the <strong>Bulk Update Items</strong> section of this Toast Central article, <a href="https://central.toasttab.com/s/article/Optimizing-Toast-for-Restaurant-Retail" target="_blank">Optimize Toast Retail</a>.</p>
+<h3><a id="q2" target="_blank"><span style="color: #ff4c00;"></span></a></h3>
+<h3><a id="q3" target="_blank"><span style="color: #ff4c00;">How do I fix the "Variants must have matching values for field description" error on the Toast Retail template?</span></a></h3>
+<p style="padding-left: 40px;">When importing items with variations, all of the variants need to have the same value for the following columns: <strong>name</strong>, <strong>description</strong>, <strong>category group</strong>, <strong>category</strong>, <strong>subcategory</strong>, <strong>brand</strong>, and <strong>custom attribute</strong>. Once you've confirmed that these columns match for each relevant item, continue with your import.</p>
+<p style="padding-left: 40px;"> </p>
+<h3><a id="Q4" target="_blank"><span style="color: #ff4c00;">How do I fix the "Similar value already exists" warning on the Toast Retail template?</span></a></h3>
+<p style="padding-left: 40px;">The "similar value" warning may indicate that you've misspelled something in the template, which could cause you to create separate versions of the same thing. For example, if you see "Brand: similar value already exists", that could mean there are two brand names with very similar spellings and the system is suggesting that you review the values before importing. Remember, a warning message will not prevent you from completing your Toast Retail import. </p>
+<p> </p>
+<h3><a id="q5" target="_blank"><span style="color: #ff4c00;">How do I fix the "Missing header names" error?</span></a></h3>
+<p style="padding-left: 40px;">If you see a message that says you are missing header names on your Toast Retail template, try the following steps:</p>
+<ul><li style="list-style-type: none;">
+<ul><li style="list-style-type: none;">
+<ul><li>Check for any hidden columns (indicated by two arrows facing away from each other, as pictured below).<br/><br/><img alt="arrow pointing to hidden columns indicator on spreadsheet headers" height="110" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Bhcj&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000KfLEg" width="411"/><div class="image-description">📷 Image: arrow pointing to hidden columns indicator on spreadsheet headers</div> <br/><br/></li><li>Ensure that all of your variants have the same values as described in a <a href="#q3" target="_self">previous FAQ question</a>.</li></ul>
+</li></ul>
+</li></ul>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><a id="additionalresources" name="additionalresources"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Toast Retail: Additional Resources</strong></span></span></a></h2>
+<ul><li><a href="https://central.toasttab.com/s/article/Get-Started-Toast-for-Restaurant-Retail" target="_blank">Get Started With Toast Retail</a></li><li><a href="https://central.toasttab.com/s/article/Optimizing-Toast-for-Restaurant-Retail" target="_blank">Optimize Toast Retail</a></li><li><a href="https://central.toasttab.com/s/article/Get-Help-Toast-for-Restaurant-Retail" target="_blank">Get Help With Toast Retail</a></li></ul>
+<div> </div>
+<p><br/> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

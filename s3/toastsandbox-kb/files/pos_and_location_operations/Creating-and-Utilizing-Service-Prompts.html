@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Create and Utilize Service Prompts - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Creating-and-Utilizing-Service-Prompts" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to generate service prompts and require servers to enter in specific menu items."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Creating-and-Utilizing-Service-Prompts English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Service-Management All-POS---Location-Operations-Service-Management-Hotel-PMS-Integrations All-POS---Location-Operations-Service-Management-Hours---Services All-POS---Location-Operations-Service-Management-Offline-Mode All-POS---Location-Operations-Service-Management-Reservation-Integrations All-POS---Location-Operations-Service-Management-Sections,-Tables,---Seats All-POS---Location-Operations-Service-Management-Service-Areas All-POS---Location-Operations-Service-Management-Toast-Tables User-Guide service-prompts servers guests drinks beverages POS reminder payment multi-location-management configuration mandatory waitstaff restaurant revenue-prior packaging-offerings
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Create and Utilize Service Prompts</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to generate service prompts and require servers to enter in specific menu items.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="top" name="top"></a><span style="font-size: 18px;"><span style="color: #ff4c00;">In this Article:</span></span></p>
+<ul><li><a href="#what_is_a_service_prompt">Service Prompt Overview </a></li><li><a href="#what_your_staff_will_see">Service Prompts on the POS</a></li><li><a href="#how_to_create_a_service_prompt">Create a Service Prompt</a></li><li><a href="#service_prompts_and_reporting">Service Prompts and Reporting </a></li></ul>
+<h2><strong><span style="font-size: 20px;"><b><a id="what_is_a_service_prompt" name="what_is_a_service_prompt"><span style="color: #ff4c00;">Service Prompt Overview</span></a></b></span></strong></h2>
+<p>Setting service prompts on the POS is a way to require your servers to add specific items to a guest's order. For example, if your servers pour beverages themselves, it's easy to forget to actually add the drink to the order. These service prompts will pop up during the ordering process or payment process as a reminder to add required items to each guest's order. <br/><br/>A service prompt reminds the server to add a required menu item to a guest's order. Until that requirement is met, the server will not be able to progress.<br/><br/>At a breakfast restaurant where servers pour their own drinks, they may forget to add them to the bill. For a restaurant with lots of to-go orders, they may forget to pack utensils. Either could be configured as a requirement to be added to an order. If a service prompt is set, the number of required menu items to complete the prompt is dependent on the number of guests. For example, if there are four guests at a table and a service prompt has been created to require drinks, four drinks will need to be added to complete the order, even if those drinks are water at no cost. <br/><br/>This prompt can be configured to appear when sending an order to the kitchen or when a guest is ready to pay. </p>
+<p><br/><br/> </p>
+<h2><b><span style="font-size: 20px;"><a id="what_your_staff_will_see" name="what_your_staff_will_see"><span style="color: #ff4c00;">Service Prompts on the POS</span></a></span></b></h2>
+<p>When prompted, your waitstaff will see this notification appear on the screen. They'll be required to add a menu item to the order to continue.</p>
+<div style="margin-left: 40px;"><br/><img alt="example of service prompt - for every guest on the order, remember to add at least one required soda" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJ9v&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008O2xl" style="width: 407px;height: 211px;"/><div class="image-description">📷 Image: example of service prompt - for every guest on the order, remember to add at least one required soda</div></div>
+<p><br/></p>
+<h2><b><span style="font-size: 20px;"><a id="how_to_create_a_service_prompt" name="how_to_create_a_service_prompt"><span style="color: #ff4c00;">Create a Service Prompt</span></a></span></b></h2>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <i><b>Front of house </b></i>&gt; <b><i>POS notifications </i></b>&gt; <b><i>Service prompts</i></b>. </li><li>Select the <i><b>+ New Prompt</b></i> button, which will bring you to the configuration page.</li><li>Enter a name for your prompt in the <em><strong>Prompt Name</strong></em> field. This is not seen by your waitstaff and is just for organizational purposes.</li><li>Enter text in the <strong>Customize Service Prompt </strong>field for your staff to see. For example, if you add "drink or water" to the service prompt field, the message the server will see on the POS would be "For every guest on the order, remember to add at least one <b>drink or water</b>" if they have not met the configured requirements.</li><li>If you have multi-location management (MLM) enabled, select a Target and an Owner from the drop-down menus (learn more about MLM configuration: <a href="https://central.toasttab.com/s/article/Getting-Started-Master-Menu-Management" target="_blank">Get Started With Multi-Location Management</a>). If you have only one location or don't have MLM enabled, you won't see these fields. </li><li>For the <b>Prompt server when<strong> </strong></b>setting, select <strong><em>Sending to kitchen</em></strong> or <strong><em>Paying</em></strong>. This is the moment in the order workflow when the server will see your prompt. At this time, you can't create time-based service prompts. Remember, the server will not be able to progress the order or take payment until the requirement is met.</li><li>Select your desired options for the <strong>Apply to which dining options?</strong> setting. For example, if you'd like utensils to be mandatory for takeout orders, you can select the <i><b>Take Out</b></i> check box. Keep in mind that prompts will only appear for orders taken on the POS. The prompt will not appear for online ordering, kiosk orders, Grubhub, etc. For online orders, see <a href="https://central.toasttab.com/s/article/Configure-Packaging-Preferences-for-Takeout-and-Delivery" target="_blank">Configure Packaging Preferences for Takeout and Delivery</a> to set your packaging offerings for guests.<br/><br/>It's important to note that if you're creating a service prompt for something like takeout utensils, menu items will need to be created so servers can fulfill the prompt requirements. In this scenario, you would need to create a menu item for "utensils" so it can be added to the order. If you'd like the prompt to be just a reminder for your staff, you can also create a menu item for "no utensils," that way the service prompt requirement is still met. For more information on how to create menu items, check out the article <a href="https://central.toasttab.com/s/article/Creating-Menu-Items-1492809350239?r=82&amp;ui-knowledge-components-aura-actions.KnowledgeArticleVersionCreateDraftFromOnlineAction.createDraftFromOnlineArticle=1" target="_blank">Create and Manage Menu Items</a>.</li><li>Lastly, select which items meet your service prompt requirements. If at least one item per guest is added from the configured list, a server will not see the service prompt. You also have the option of adding an entire menu group or full menu, so you don't have to add each item individually. <br/><br/><img alt="search for items, groups, and/or menus" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJ9v&amp;feoid=00N3c000006fwBw&amp;refid=0EM3c000001z1dD"/><div class="image-description">📷 Image: search for items, groups, and/or menus</div><br/><br/>Or, if you'd like a non-alcoholic beverage to be mandatory for each guest on the order, and you have a non-alcoholic beverage menu group, you can save time by adding the entire group to your requirements instead of adding each item individually. </li><li><em><strong>S</strong></em><strong style="font-style: italic;">ave</strong> and <em><strong>publish</strong></em> your work.</li></ol>
+<p><br/><br/> </p>
+<h2><b><span style="font-size: 20px;"><a id="service_prompts_and_reporting" name="service_prompts_and_reporting"><span style="color: #ff4c00;">Service Prompts and Reporting</span></a> <span style="color: #ff4c00;"> </span></span></b></h2>
+<p>To check on the success of your service prompts, you can take a look at your Menu reporting. We'd recommend exploring your drink revenue prior to enabling the prompt feature and comparing it to sales after enabling the feature. <br/><br/>You can learn more about menu reports in this Toast Central article: <a href="https://central.toasttab.com/s/article/Menu-Report-Overview-1492794696577?r=58&amp;ui-knowledge-components-aura-actions.KnowledgeArticleVersionCreateDraftFromOnlineAction.createDraftFromOnlineArticle=1" target="_blank">Menu Reports Overview</a>. </p>
+<p><br/></p>
+<div id="" style="left: 60px;top: 1639px;"> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

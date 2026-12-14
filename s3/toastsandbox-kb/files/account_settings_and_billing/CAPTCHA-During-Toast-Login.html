@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Log in to Toast Web Securely Using reCAPTCHA - Account Settings &amp; Billing - Account Settings &amp; Billing</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/CAPTCHA-During-Toast-Login" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="If you are logging into Toast&#x27;s back-end and you see a reCAPTCHA security check, read this article for more information."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/CAPTCHA-During-Toast-Login English en_US United-States Canada Ireland United-Kingdom Account-Settings---Billing All All-Account-Settings---Billing All-Account-Settings---Billing-Account-Management All-Account-Settings---Billing-Account-Management-Access---Login Configuration User-Guide reCAPTCHAs security login toasttab accounts customer Privacy-Pass third-party-cookies anti-virus-scan privacy-pass techniques recommendations algorithm non-human
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Account Settings & Billing
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Log in to Toast Web Securely Using reCAPTCHA</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> If you are logging into Toast&#x27;s back-end and you see a reCAPTCHA security check, read this article for more information.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="top" name="top"></a> Toast has implemented an additional layer of security called reCAPTCHA that you may encounter when logging into Toast Web at <a href="https://www.toasttab.com/login" target="_blank" title="https://www.toasttab.com/login"><u>https://www.toasttab.com/login</u></a>. The reCAPTCHA feature is legitimate and helps enhance customer account security at Toast.<br/> </p>
+<p><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#what_is_captcha">reCAPTCHA Overview</a> </li><li><a href="#faqs">Frequently Asked Questions</a></li><li><a href="#additional-resources" target="_self">Additional Resources</a></li></ul>
+<p> </p>
+<h2><a id="what_is_captcha" name="what_is_captcha"></a><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>What is reCAPTCHA?</strong></span></span></h2>
+<p>CAPTCHA (Completely Automated Public Turing test to tell Computers and Humans Apart) is a standard security measure used in many programs and websites online. It puts forth a question that a computer, bot, or malware service wouldn't be able to answer correctly. In our case, we use a simple checkbox that a non-human isn't able to click, but there are other varieties of reCAPTCHAs as well.<br/><br/>As you enter your email and password, you may see the following prompt:</p>
+<p> </p>
+<p><img alt="Toast login screen with &quot;I'm not a robot&quot; checkbox below the username and password fields" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CLG9&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005egDQ" style="width: 273px;height: 384px;"/><div class="image-description">📷 Image: Toast login screen with "I'm not a robot" checkbox below the username and password fields</div></p>
+<p><br/>Selecting the checkbox next to "I'm not a robot" will approve you as an authorized user. The algorithm then judges the risk of the user and may ask you to do a “select all images” reCAPTCHA verification. Once complete, you'll be logged in to Toast Web.</p>
+<p><br/>At this time, reCAPTCHA cannot be turned off, but Toast is working to limit the number of times users see a reCAPTCHA. If you feel you're receiving a large number of reCAPTCHA prompts, try these recommendations:</p>
+<ul><li>Avoid repeatedly refreshing the login or other web pages from the same device.</li><li>Avoid accessing the login screen from network anonymizers or proxies.</li><li>Make sure that your web browser is up to date and running the latest version.</li><li>Disable any blocking of third-party cookies on <a href="http://www.toasttab.com/" target="_blank">www.toasttab.com</a>.</li></ul>
+<p><br/><span style="color: #ff4c00;">Note: </span>reCAPTCHA is not available on Elo V1 devices. This doesn't affect Toast's POS, only the login to Toast Web.</p>
+<div> </div>
+<p><br/> </p>
+<h2><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong><a id="faqs" name="faqs"></a>Frequently Asked Questions</strong></span></span></h2>
+<h3><span style="color: #ff4c00;">Can I be sure reCAPTCHA is a legitimate feature in Toast?</span></h3>
+<p style="margin-left: 40px;">Yes. This check was implemented by our security team to improve security for our customer's accounts and their data.<br/> </p>
+<h3><span style="color: #ff4c00;">Do I need to run an anti-virus scan on my computer? Is my device or network infected?</span></h3>
+<p style="margin-left: 40px;">Receiving the reCAPTCHA on its own doesn't necessarily mean that your device or network is infected. While being infected with malware is one possible reason that the prompt could have been displayed, there are a number of other factors that could result in a reCAPTCHA challenge. Receiving the CAPTCHA on its own does not necessarily mean that your device or network is infected.</p>
+<p> </p>
+<h3><span style="color: #ff4c00;"><span>How can I reduce the number of times I have to solve a reCAPTCHA?</span></span></h3>
+<p style="padding-left: 40px;">Some techniques that may help reduce the number of reCAPTCHAs issued include:</p>
+<ul><li style="list-style-type: none;">
+<ul><li>Avoiding repeatedly refreshing the login or other webpages from the same device</li><li>Avoiding accessing the login screen from network anonymizers or proxies</li><li>Making sure that your web browser is up to date and running the latest version</li><li>Disabling any blocking of third-party cookies on <a href="http://www.toasttab.com/" target="_blank">www.toasttab.com</a></li></ul>
+</li></ul>
+<p style="padding-left: 40px;"><br/>For users of desktop web browsers, we also recommend trying the Privacy Pass browser extension, which should reduce the number of reCAPTCHAs that a specific device needs to solve. More information on Privacy Pass and how it works is available at <a href="https://www.hcaptcha.com/privacy-pass" target="_blank">https://www.hcaptcha.com/privacy-pass</a>.</p>
+<p><br/></p>
+<p id="" style="left: 60px;top: 389.641px;"> </p>
+<h2 style="left: 60px;top: 389.641px;"><a id="additional-resources" target="_blank"><span style="color: #ff4c00;"><strong>Additional Resources</strong></span></a></h2>
+<ul><li style="left: 60px;top: 389.641px;"><a href="https://central.toasttab.com/s/article/Setting-Up-Multi-Factor-Authentication" target="_blank" title="Set Up Multi-Factor Authentication">Set Up Multi-Factor Authentication</a></li></ul>
+<p style="left: 60px;top: 389.641px;"> </p>
+<p style="left: 60px;top: 389.641px;"></p>
+<p style="left: 60px;top: 389.641px;"> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

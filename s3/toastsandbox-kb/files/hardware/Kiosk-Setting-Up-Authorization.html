@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Kiosk: Set Up Authorization - Hardware - Hardware</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Kiosk-Setting-Up-Authorization" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="How can I set up my Toast Self-Ordering Kiosk to automatically log back in and seamlessly resume operations after going offline? ... How can I create a kiosk-specific server? ... In the event that you"/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Kiosk-Setting-Up-Authorization English en_US United-States Canada Ireland United-Kingdom Hardware All All-Hardware All-Hardware-Point-of-Sale---Kitchen-Equipment All-Hardware-Point-of-Sale---Kitchen-Equipment-Displays---Terminals Configuration User-Guide kiosk kiosk-specific-user server authorization profile offline Toast-Web employee tipping-enabled system-crash restaurant drop-down connection set-up-a-kiosk-specific-user-profile set-up-a-dummy-kiosk-server-user-account create-a-kiosk-specific-user-profile-that-will-serve-as-a-backup-in-case-device-loses-connection Toast-Kiosk
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Hardware
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Kiosk: Set Up Authorization</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> How can I set up my Toast Self-Ordering Kiosk to automatically log back in and seamlessly resume operations after going offline? ... How can I create a kiosk-specific server? ... In the event that your kiosk device(s) go offline during use, having a kiosk-specific user profile authorized will allow for the device to automatically log back in and pick up where it left off. ... Once configured, you&#x27;ll no longer have to manually log back in to the kiosk should it experience a system crash or los...
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <div class="question">
+<h2>❓ Question</h2>
+<ul><li>How can I set up my Toast Self-Ordering Kiosk to automatically log back in and seamlessly resume operations after going offline?</li><li>How can I create a kiosk-specific server?</li></ul>
+</div>
+<div class="answer">
+<h2>✅ Answer</h2>
+<p>In the event that your kiosk device(s) go offline during use, having a kiosk-specific user profile authorized will allow for the device to automatically log back in and pick up where it left off. Once configured, you'll no longer have to manually log back in to the kiosk should it experience a system crash or lose connection. The kiosk will assign all checks and kiosk-specific audit operations to this user.<br/> </p>
+<ol><li>In Toast Web, navigate to <strong><em>Employees </em></strong>&gt; <b><i>Employee management<strong><em> </em></strong></i></b>&gt; <strong><em>Employees</em></strong>.</li><li>Select <b><i>+ Add New Employee<strong><em>.</em></strong></i></b></li><li>Enter the following required fields:
+<ol><li>For <strong>Invite to create account</strong><em>, </em>ensure the setting is toggled to <strong><em>No</em></strong>.</li><li><strong>First Name</strong>: Enter "Kiosk" in this field</li><li><strong>Last Name</strong>: Enter "Server" in this field</li><li><strong>Passcode</strong>: Enter a numerical passcode in this field</li><li><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;">Note: </span>An actual person is <em><strong>not</strong></em><strong> </strong>tied to this employee profile, so you don't need to enter any information in the remaining fields.</li></ol>
+</li><li>Select <strong><em>Add </em></strong>to finish adding the employee.</li><li>Navigate to <strong><em>Front of house</em></strong> &gt;<strong><em> Mobile dining solutions</em></strong> &gt; <strong><em>Kiosk setup</em></strong>.</li><li>Scroll down to the <strong>Kiosk server</strong> section. Use the drop-down to select "Server, Kiosk" (the employee profile you just created).</li><li><strong><em>Save</em></strong> and <strong><em>publish</em></strong> your changes.</li></ol>
+<p><br/><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;">Note:</span> If your restaurant has tipping enabled and you've configured Kiosk authorization using the steps above, there is no need to perform a Shift Review for this kiosk-specific user.</p>
+</div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

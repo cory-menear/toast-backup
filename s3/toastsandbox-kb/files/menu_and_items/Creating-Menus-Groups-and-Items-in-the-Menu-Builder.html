@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Create Menus, Groups, Subgroups, and Items in the Menu Builder - Menu &amp; Items - Menu &amp; Items</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Creating-Menus-Groups-and-Items-in-the-Menu-Builder" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="In this article, learn how to use the menu builder to create menus, groups, subgroups, and items for your menu."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Creating-Menus-Groups-and-Items-in-the-Menu-Builder English en_US United-States Canada Ireland United-Kingdom Australia Menu---Items All All-Menu---Items All-Menu---Items-Setup---Management All-Menu---Items-Setup---Management-Groups Configuration User-Guide Toast-Web hierarchy builder menus subgroups POS pricing-strategy Prep-stations staff-members management Advanced-properties multi-location-restaurants Central-articles availability
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Menu & Items
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Create Menus, Groups, Subgroups, and Items in the Menu Builder</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> In this article, learn how to use the menu builder to create menus, groups, subgroups, and items for your menu.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="Top" name="Top"><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></a></p>
+<ul><li><a href="#overview" target="_self">Toast Menu Hierarchy Overview</a></li><li><a href="#create-a-menu-using-the-menu-builder" target="_self" title="Create a Menu in the Menu Builder">Create a Menu in the Menu Builder</a></li><li><a href="#create-a-menu-group-using-the-menu-builder" target="_self" title="Create a Menu Group in the Menu Builder">Create a Menu Group in the Menu Builder</a></li><li><a href="#create-a-menu-subgroup-using-the-menu-builder" target="_self" title="Create a Menu Subgroup in the Menu Builder">Create a Menu Subgroup in the Menu Builder</a></li><li><a href="#create-a-menu-item-using-the-menu-builder" target="_self" title="Create a Menu Item in the Menu Builder">Create a Menu Item in the Menu Builder</a>
+<ul><li><a href="#item_cost" target="_self">Set the Cost of a Menu Item</a></li></ul>
+</li></ul>
+<p> </p>
+<h2><a id="Toast-menu-hierarchy-overview" target="_blank"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Toast Menu Hierarchy Overview</strong></span></span></a></h2>
+<p>Toast uses a hierarchical structure to organize your menu into four different sections:<br/> </p>
+<ul><li>Menus
+<ul><li>Groups
+<ul><li>Items
+<ul><li>Modifiers</li></ul>
+</li></ul>
+</li></ul>
+</li></ul>
+<p> </p>
+<p>Watch the video for an overview of the menu hierarchy, and then read the <strong>Menu Hierarchy Overview</strong> section of this Toast Central article, <a href="https://central.toasttab.com/s/article/Menus-Menu-Groups-and-Subgroups" target="_blank">Create and Manage Menus, Menu Groups, and Subgroups</a> to understand how these sections fit together and how you can use menus, groups, items, and subgroups to organize your menu offerings.<br/><br/>This article will show you how to create menus, groups, subgroups, and items in the menu builder tool. If the menu builder isn't available for your restaurant, use these Toast Central articles below to learn how to create menu entities using the menu manager:</p>
+<ul><li><a href="https://central.toasttab.com/s/article/Menus-Menu-Groups-and-Subgroups" target="_blank" title="Create and Manage Menus, Menu Groups, and Subgroups">Create and Manage Menus, Menu Groups, and Subgroups</a></li><li><a href="https://central.toasttab.com/s/article/Creating-Menu-Items-1492809350239" target="_blank" title="Create and Manage Menu Items">Create and Manage Menu Items</a></li></ul>
+<p><br/></p>
+<p style="text-align: center;"><span style="font-size: 14px;">Overview of the Toast menu hierarchy.</span></p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note</span><span><span style="color: #ff4c00;">:</span></span><span> </span>Currently, the menu builder tool supports editing of menus and menu items for multi-location restaurants. However, if you need to create menus or menu items, you will need to create them first via the <strong>Advanced properties </strong>page in Toast Web (<em><strong>Menus &gt; Bulk Management &gt; Advanced properties</strong></em>) before you can edit them using the menu builder. Additionally, the menu builder does not yet support creating or editing menu groups, modifier groups, and/ or modifiers for multi-location restaurants.</p>
+<p><br/><br/> </p>
+<h2><a id="create-a-menu-using-the-menu-builder" target="_blank"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Create a Menu in the Menu Builder</span></span></b></a></h2>
+<p>To create a menu in the menu builder, follow these steps:<br/> </p>
+<ol><li>In <a href="http://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to the menu builder by selecting <strong><em>Menus </em></strong>&gt; <strong><em>Menu management</em></strong> &gt; <strong><em>Menu builder</em></strong>, or by selecting <strong><em>Menu builder</em></strong> from the <strong>Quick actions</strong> section of your Toast Web homepage. </li><li>Select <strong><em>+ Create menu</em></strong>.</li><li>A new menu page will appear. Take the following steps to customize and set up your new Menu:
+<ul><li><b>Menu name: </b>Name your new menu. For example: Food or Drinks.</li><li><b>POS nickname: </b>Customize the button employees will see on the POS with a nickname for the menu.</li><li><b>POS button color: </b>Set a button color so staff members can easily distinguish between the menus on the POS.</li><li><b>Tax rates: </b>Set the tax rates for the menu. Learn more: <a href="https://central.toasttab.com/s/article/Assigning-Tax-Rates-in-the-Menu-Builder" target="_blank">Assign Tax Rates in the Menu Builder</a>.</li><li><b>Prep stations: </b>Assign prep stations to this menu so items from this menu will get routed to the correct station(s). Learn more: <a href="https://central.toasttab.com/s/article/Assigning-Prep-Stations-in-the-Menu-Builder" target="_blank">Assign Prep Stations in the Menu Builder</a>.</li><li><b>Sales category: </b>Select a sales category for this menu. Learn more: <a href="https://central.toasttab.com/s/article/Assigning-Sales-Categories-in-the-Menu-Builder" target="_blank">Assign Sales Categories in the Menu Builder</a>.</li><li><b>Availability: </b>Set the availability for this menu if needed. For example: Breakfast will only appear Monday - Friday, 6 a.m. - 11 a.m. Learn more: <a href="https://central.toasttab.com/s/article/Setting-Menu-Availability-in-the-Menu-Builder" target="_blank">Set Menu Availability in the Menu Builder</a>.</li><li><b>Visibility: </b>Select what ordering channels this menu will appear in. Learn more: <a href="https://central.toasttab.com/s/article/Setting-Ordering-Channel-Visibility-in-the-Menu-Builder" target="_blank">Set Ordering Visibility in the Menu Builder</a>.</li></ul>
+</li><li>Once you're done creating your new menu, <b><i>save</i></b><i> </i>your changes and <strong><em>publish</em></strong> all changes when you're completely finished.</li></ol>
+<p> </p>
+<p>To make changes to your menu in the future, select the <b><i>menu name </i></b>on the left side of the menu builder page. Then select the <strong><em>three dot (⋮) </em></strong><i><b>overflow menu icon </b></i>to the right of the menu's name and select <i style="font-weight: bold;">Edit</i> or <b><i>Remove.</i></b> <b><i>Advanced edit</i></b> is also available from the overflow menu if you want to access the full settings page.</p>
+<div> </div>
+<p>You also have the option to change the order that your menus are displayed on the page. To do so, select the <strong><em>Set menu display order</em></strong> button right below <strong>+ Create menu</strong>, then drag and drop your menus to the order you'd like. Select <strong><em>Save</em></strong> when you're finished.<br/><br/>You can use the <strong>View POS layout</strong> button at the top of the menu builder to preview how your menus will look on your POS<b>. </b>To learn more, see <a href="https://central.toasttab.com/s/article/Can-I-preview-how-my-menus-will-look-on-my-POS" target="_blank">Can I preview how my menus will look on my POS?</a>.<br/> </p>
+<p><br/> </p>
+<h2><a id="create-a-menu-group-using-the-menu-builder" target="_blank"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Create a Menu Group in the Menu Builder</span></span></b></a></h2>
+<p>To create a menu group in the menu builder, follow these steps:</p>
+<ol><li>Navigate to the menu builder (<strong><em>Menus </em></strong>&gt; <strong><em>Menu management</em></strong> &gt; <strong><em>Menu builder</em></strong>, or by selecting <strong><em>Menu builder</em></strong> from the <strong>Quick actions</strong> section of your Toast Web homepage).</li><li>Select the <strong><em>name</em></strong> of the menu you'd like to add a group to, then select <strong><em>+ Add group</em></strong>.<br/><br/><img alt="Add group button on menu builder" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE0b&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NonN" style="width: 261px;height: 170px;"/><div class="image-description">📷 Image: Add group button on menu builder</div><br/> </li><li>A new group page will appear. Take the following steps to customize and set up your new group:
+<ul><li><b>Group name: </b>Name your new group. For example: Appetizers or Lunch.</li><li><b>POS nickname: </b>Customize the button employees will see on the POS with a nickname for the group.</li><li><b>POS button color: </b>Set a button color so staff members can easily distinguish between the group on the POS.</li><li><b>Tax rates: </b>Set the tax rates for the group if different than what is set as default. Learn more: <a href="https://central.toasttab.com/s/article/Assigning-Tax-Rates-in-the-Menu-Builder" target="_blank">Assign Tax Rates in the Menu Builder</a>.</li><li><strong>Subgroups:</strong> Create subgroups for the menu group. Learn more the <a href="https://central.toasttab.com/s/article/Menus-Menu-Groups-and-Subgroups#creating_subgroups" target="_blank">next section</a> of this article.</li><li><strong>Modifier groups:</strong> Create modifiers at the group level. Learn more: <a href="https://central.toasttab.com/s/article/Adding-Modifier-Groups-and-Modifiers-in-the-Menu-Builder" target="_blank">Add Modifier Groups and Modifies in the Menu Builder</a>.</li><li><b>Prep stations: </b>Assign prep stations to this group so items from this group will get routed to the correct station(s). Learn more: <a href="https://central.toasttab.com/s/article/Assigning-Prep-Stations-in-the-Menu-Builder" target="_blank">Assign Prep Stations in the Menu Builder</a>.</li><li><b>Sales category: </b>Select a sales category for this group. Learn more: <a href="https://central.toasttab.com/s/article/Assigning-Sales-Categories-in-the-Menu-Builder" target="_blank">Assign Sales Categories in the Menu Builder</a>.</li><li><b>Visibility: </b>Select what ordering channels this group will appear in. Learn more in <a href="https://central.toasttab.com/s/article/Setting-Ordering-Channel-Visibility-in-the-Menu-Builder" target="_blank">Set Menu Visibility in the Menu Builder</a>.</li></ul>
+</li><li>Select <i><b>save</b></i>. You've officially created a new menu group. Continue to the next sections to create subgroups or start adding menu items, or <strong><em>publish</em></strong> all changes if you're finished.</li></ol>
+<div>
+<p><br/>To make changes to your group in the future, select the <i><b>group name</b></i> on the left side of the menu builder page. Then, select the <strong><em>three dot (⋮) </em></strong><i><b>overflow menu icon </b></i>to the right of the group's name and select <b><i>Edit</i></b>, <b><i>Remove,</i></b> or <b><i>Advanced edit</i></b>. </p>
+<p><br/><br/> </p>
+<h2><a id="create-a-menu-subgroup-using-the-menu-builder" target="_blank"></a><span style="color: #ff4c00;"><strong><span style="font-size: 20px;">Create a Menu Subgroup in the Menu Builder</span></strong></span></h2>
+<p>Menu subgroups are created from within the menu group details page in the menu builder.<br/> </p>
+<ol><li>Navigate to the menu builder (<strong><em>Menus </em></strong>&gt; <strong><em>Menu management</em></strong> &gt; <strong><em>Menu builder</em></strong>, or by selecting <strong><em>Menu builder</em></strong> from the <strong>Quick actions</strong> section of your Toast Web homepage).</li><li>Next to the name of the menu group you'd like to create a subgroup for, select the <strong><em>three dot (⋮) </em></strong><i><b>overflow menu icon </b></i>to the right of the group's name and then select <b><i>Edit.</i></b></li><li>Scroll down to the <strong>Subgroups </strong>section.</li><li>Select <b><i>+ Add new<strong><em>.</em></strong></i></b></li><li>Enter the subgroup details, just as described in the <a href="#Groups">section above</a>.</li><li><strong><em>Save</em></strong> your changes when finished, and don't forget to <strong><em>publish</em></strong>.</li></ol>
+<p style="margin-left: 40px;"> </p>
+<p>When you select a menu group name, you'll also see a <b>Manage subgroups<strong> </strong></b>button above the list of menu items where you can easily manage your existing subgroups for that menu group.</p>
+<p style="margin-left: 40px;"> </p>
+<p><img alt="Manage subgroups button above the list of menu items in a menu group" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE0b&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Noou" style="width: 691px;height: 223px;"/><div class="image-description">📷 Image: Manage subgroups button above the list of menu items in a menu group</div></p>
+<p><br/><br/> </p>
+<h2><a id="create-a-menu-item-using-the-menu-builder" target="_blank"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Create a Menu Item in the Menu Builder</span></span></b></a></h2>
+To create menu items in the menu builder, follow these steps:
+<ol><li>Navigate to the menu builder (<strong><em>Menus </em></strong>&gt; <strong><em>Menu management</em></strong> &gt; <strong><em>Menu builder</em></strong>, or by selecting <strong><em>Menu builder</em></strong> from the <strong>Quick actions</strong> section of your Toast Web homepage).</li><li>Select the name of the <strong><em>menu group</em></strong> you'd like to add a menu item to. The menu group's items are displayed on the right side of the screen. <br/><br/><img alt="menu builder page showing menus and menu groups on the left, with corresponding menu items on the right" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE0b&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Noq7" style="width: 787px;height: 252px;"/><div class="image-description">📷 Image: menu builder page showing menus and menu groups on the left, with corresponding menu items on the right</div></li><li>Select <strong><em>+ Add Item</em></strong> at the bottom of the item list, or select<strong><em> + Add existing</em></strong> on the top right corner of the item list if you're adding an item that already exists elsewhere on your menus. </li><li>When you create a new item, the item details page will appear. Take the following steps to customize and set up your new item:
+<ul><li><b>Item name: </b>Name your new item.</li><li><b>POS nickname: </b>Customize the button employees will see on the POS with a nickname for the item.</li><li><b>POS button color: </b>Set a button color so staff members can easily distinguish between the items on the POS.</li><li><b>Upload an image: </b>Add an image to this item so your guests can easily see what they are ordering. The image will appear in multiple ordering channels such as your Online Ordering page. Learn more: <a href="https://central.toasttab.com/s/article/Adding-Images-to-Menu-Items-in-the-Menu" target="_blank" title="Add Images to Menu Items in the Menu Builder">Add Images to Menu Items in the Menu Builder</a>. </li><li><b>Add a description: </b>Describe your item with a few sentences. The description will appear in multiple ordering channels such as your Online Ordering page.</li><li><b>Add calories: </b>Add the number of calories specifically for this item.</li><li><strong>Add PLU/SKU:</strong> You can assign each menu item's SKU, which is a 5-digit item identification number (often referred to as a PLU). Learn more: <a href="https://central.toasttab.com/s/article/Setup-Embedded-Barcodes-and-Amount-Types-1492809781022" target="_blank" title="Use Barcodes with Toast">Use Barcodes with Toast</a>.</li><li><b>Set a price strategy: </b>Select how this item will be priced. Learn more: <a href="https://central.toasttab.com/s/article/Setting-Base-Prices-Size-Pricing-and-Open-Pricing-in-the-Menu-Builder" target="_blank" title="Configure Pricing Strategies in the Menu Builder">Configure Pricing Strategies in the Menu Builder</a>. </li><li><b>Tax rates: </b>Set the tax rates for the group if different than what is set as default. Learn more: <a href="https://central.toasttab.com/s/article/Assigning-Tax-Rates-in-the-Menu-Builder" target="_blank" title="Assign Tax Rates in the Menu Builder">Assign Tax Rates in the Menu Builder</a>.</li><li><strong>Modifier groups: </strong>Add new or existing modifier groups to this item. Learn more: <a href="https://central.toasttab.com/s/article/Adding-Modifier-Groups-and-Modifiers-in-the-Menu-Builder" target="_blank" title="Add Modifier Groups and Modifiers in the Menu Builder">Add Modifier Groups and Modifiers in the Menu Builder</a>. </li><li><b>Prep stations: </b>Assign prep stations to this group so items from this group will get routed to the correct station(s). Learn more: <a href="https://central.toasttab.com/s/article/Assigning-Prep-Stations-in-the-Menu-Builder" target="_blank" title="Assign Prep Stations in the Menu Builder">Assign Prep Stations in the Menu Builder</a>.</li><li><b>Kitchen name:</b> Add a different name for the menu item on kitchen tickets and KDS devices. </li><li><b>KDS color: </b>Customize the color your kitchen staff see for this item on a KDS device. </li><li><b>Sales category: </b>Select a sales category for this item if it's different than the one selected for the group. Learn more: <a href="https://central.toasttab.com/s/article/Assigning-Sales-Categories-in-the-Menu-Builder" target="_blank" title="Assign Sales Categories in the Menu Builder">Assign Sales Categories in the Menu Builder</a>.</li><li><b>Visibility: </b>Select what ordering channels this item will appear in if different from the group's. For example: If you have an item that cannot be ordered online, such as bananas foster made table-side, simply uncheck the channels you would like to remove the item from. Learn more: <a href="https://central.toasttab.com/s/article/Setting-Ordering-Channel-Visibility-in-the-Menu-Builder" target="_blank" title="Set Menu Visibility in the Menu Builder">Set Menu Visibility in the Menu Builder</a>.</li></ul>
+</li><li>Repeat as needed to create more menu items, then <em><strong>save</strong></em> and <em><strong>publish</strong></em> your changes when you're done.</li></ol>
+</div>
+<p> </p>
+<p> </p>
+<p>To make changes to your item in the future, select the <em><strong>gr</strong></em><i><b>oup name</b></i> on the left side of the menu builder page. Once the items appear to the right, select the <strong><em>three dot (⋮) </em></strong><i><b>overflow menu icon</b></i> and select from the options displayed:<br/> </p>
+<ul><li><b>Edit: </b>This button will take you to the item's page in the menu builder where you can make changes.</li><li><b>Update Stock:</b> Quickly update the stock count for items. </li><li><b>Move: </b>Easily move an item into another group.</li><li><b>Remove:</b> Delete the item. Note that the item will remove in the database and can be re-added if needed through the menu manager<strong> </strong>page. </li><li><b>Advanced edit: </b>This button will take you to advanced settings page for this item. </li></ul>
+<p> </p>
+<p>You can also view and manage items from menu group and subgroup detail pages in the menu builder:<br/> </p>
+<h2><img alt="items list on menu group details page in the menu builder" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE0b&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Norj" style="width: 512px;height: 333px;"/><div class="image-description">📷 Image: items list on menu group details page in the menu builder</div></h2>
+<p> </p>
+<p>From here, you can:</p>
+<ul><li>View all menu items contained in a menu group/subgroup</li><li>Add new and existing items to a menu group/subgroup</li><li>Remove items from a menu group/subgroup</li><li>Reorder items in a menu group/subgroup</li><li>Update the price of items in a menu group/subgroup (only applicable to items that use a base price pricing strategy)</li><li>Navigate directly to a menu item detail page</li></ul>
+<p> </p>
+<div>
+<p></p>
+<p> </p>
+<span style="font-size: 18px;color: #ff4c00;"><a id="item_cost" style="color: #ff4c00;" target="_blank">Set the Cost of a Menu Item</a></span></div>
+<div>
+<p> </p>
+<table border="0" style="width: 100%;background-color: #ffa788;"><tbody><tr><td colspan="1" rowspan="1" style="width: 97.8861%;">This feature is currently not available to Customers who use Toast Retail, Toast Multilocation Management (MLM) or xtraCHEF.</td></tr></tbody></table>
+<p> </p>
+<p><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';">The Cost field allows a customer to enter the monetary value it costs them to produce the Menu Item. Usually this will be the total value of the ingredients used to make the item, but it could also include labour or packaging costs. </span></p>
+<p> </p>
+<p>To set the cost of a menu item in the menu builder, follow these steps:</p>
+<ol><li>Navigate to the menu builder (<em><strong>Menus &gt; Menu management &gt; Menu builder</strong></em>).</li><li>Select the<strong> <em>item</em></strong> from the menu you'd like to add a cost to.</li><li>Scroll down to the <strong>Reporting</strong> section.</li><li>Enter the <em><strong>item</strong></em> cost. <span style="color: #ff4c00;">Note:</span> The cost must be calculated manually and entered into this field.</li><li><strong><em>Save</em></strong> your changes when finished, and don't forget to <em><strong>publish</strong></em>.<br/><br/></li></ol>
+<p style="padding-left: 40px;"> <img alt="Image of the cost field within the Reporting section of Toast Menu builder in Toast Web" height="399" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE0b&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000HcgEA" width="577"/><div class="image-description">📷 Image: Image of the cost field within the Reporting section of Toast Menu builder in Toast Web</div> </p>
+<p> </p>
+<p></p>
+</div>
+<div id="" style="left: 60px;top: 3808.02px;"> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

@@ -1,0 +1,372 @@
+{
+ "Resources": {
+  "RouterLambdaServiceRole7F77AF53": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "lambda.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "ManagedPolicyArns": [
+     {
+      "Fn::Join": [
+       "",
+       [
+        "arn:",
+        {
+         "Ref": "AWS::Partition"
+        },
+        ":iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+       ]
+      ]
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetComputeStack/RouterLambda/ServiceRole/Resource"
+   }
+  },
+  "RouterLambdaServiceRoleDefaultPolicy87203A61": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": [
+        "dynamodb:BatchGetItem",
+        "dynamodb:ConditionCheckItem",
+        "dynamodb:DescribeTable",
+        "dynamodb:GetItem",
+        "dynamodb:GetRecords",
+        "dynamodb:GetShardIterator",
+        "dynamodb:Query",
+        "dynamodb:Scan"
+       ],
+       "Effect": "Allow",
+       "Resource": {
+        "Fn::ImportValue": "ZapnetDataStack:ExportsOutputFnGetAttCustomersTableB554B793Arn983124AF"
+       }
+      },
+      {
+       "Action": [
+        "dynamodb:BatchGetItem",
+        "dynamodb:BatchWriteItem",
+        "dynamodb:ConditionCheckItem",
+        "dynamodb:DeleteItem",
+        "dynamodb:DescribeTable",
+        "dynamodb:GetItem",
+        "dynamodb:GetRecords",
+        "dynamodb:GetShardIterator",
+        "dynamodb:PutItem",
+        "dynamodb:Query",
+        "dynamodb:Scan",
+        "dynamodb:UpdateItem"
+       ],
+       "Effect": "Allow",
+       "Resource": [
+        {
+         "Fn::ImportValue": "ZapnetDataStack:ExportsOutputFnGetAttCasesTableABF7127DArnA5EF4699"
+        },
+        {
+         "Fn::ImportValue": "ZapnetDataStack:ExportsOutputFnGetAttCreditsTable13AC5EA8ArnB299C72C"
+        }
+       ]
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "RouterLambdaServiceRoleDefaultPolicy87203A61",
+    "Roles": [
+     {
+      "Ref": "RouterLambdaServiceRole7F77AF53"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetComputeStack/RouterLambda/ServiceRole/DefaultPolicy/Resource"
+   }
+  },
+  "RouterLambda6C00902F": {
+   "Type": "AWS::Lambda::Function",
+   "Properties": {
+    "Code": {
+     "S3Bucket": "cdk-hnb659fds-assets-509852961276-us-west-2",
+     "S3Key": "8b5464446d169f9f3be990d3a0045da66d50d175047f28fe4c2fb5d6e7ce8d48.zip"
+    },
+    "Environment": {
+     "Variables": {
+      "CUSTOMERS_TABLE": {
+       "Fn::ImportValue": "ZapnetDataStack:ExportsOutputRefCustomersTableB554B793C1CB863D"
+      },
+      "CASES_TABLE": {
+       "Fn::ImportValue": "ZapnetDataStack:ExportsOutputRefCasesTableABF7127DF003CC3B"
+      },
+      "CREDITS_TABLE": {
+       "Fn::ImportValue": "ZapnetDataStack:ExportsOutputRefCreditsTable13AC5EA80B87C786"
+      }
+     }
+    },
+    "Handler": "handler.handler",
+    "MemorySize": 256,
+    "Role": {
+     "Fn::GetAtt": [
+      "RouterLambdaServiceRole7F77AF53",
+      "Arn"
+     ]
+    },
+    "Runtime": "python3.12",
+    "Timeout": 15
+   },
+   "DependsOn": [
+    "RouterLambdaServiceRoleDefaultPolicy87203A61",
+    "RouterLambdaServiceRole7F77AF53"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "ZapnetComputeStack/RouterLambda/Resource",
+    "aws:asset:path": "asset.8b5464446d169f9f3be990d3a0045da66d50d175047f28fe4c2fb5d6e7ce8d48",
+    "aws:asset:is-bundled": false,
+    "aws:asset:property": "Code"
+   }
+  },
+  "ZapnetGuardrailMyGuardrailC26D86FA": {
+   "Type": "AWS::Bedrock::Guardrail",
+   "Properties": {
+    "BlockedInputMessaging": "I can't help with that.",
+    "BlockedOutputsMessaging": "I can't share that.",
+    "ContentPolicyConfig": {
+     "FiltersConfig": [
+      {
+       "InputStrength": "HIGH",
+       "OutputStrength": "HIGH",
+       "Type": "HATE"
+      },
+      {
+       "InputStrength": "HIGH",
+       "OutputStrength": "HIGH",
+       "Type": "INSULTS"
+      },
+      {
+       "InputStrength": "HIGH",
+       "OutputStrength": "HIGH",
+       "Type": "SEXUAL"
+      },
+      {
+       "InputStrength": "HIGH",
+       "OutputStrength": "HIGH",
+       "Type": "VIOLENCE"
+      },
+      {
+       "InputStrength": "HIGH",
+       "OutputStrength": "HIGH",
+       "Type": "MISCONDUCT"
+      },
+      {
+       "InputStrength": "HIGH",
+       "OutputStrength": "NONE",
+       "Type": "PROMPT_ATTACK"
+      }
+     ]
+    },
+    "Description": "ZapNet demo: content safety + PII anonymization. UC-05 off-scope refusal is system-prompt-gated, not here.",
+    "Name": "zapnet-guardrail",
+    "SensitiveInformationPolicyConfig": {
+     "PiiEntitiesConfig": [
+      {
+       "Action": "ANONYMIZE",
+       "Type": "NAME"
+      },
+      {
+       "Action": "ANONYMIZE",
+       "Type": "ADDRESS"
+      },
+      {
+       "Action": "ANONYMIZE",
+       "Type": "PHONE"
+      },
+      {
+       "Action": "ANONYMIZE",
+       "Type": "EMAIL"
+      },
+      {
+       "Action": "ANONYMIZE",
+       "Type": "US_SOCIAL_SECURITY_NUMBER"
+      },
+      {
+       "Action": "ANONYMIZE",
+       "Type": "CREDIT_DEBIT_CARD_NUMBER"
+      },
+      {
+       "Action": "ANONYMIZE",
+       "Type": "CREDIT_DEBIT_CARD_CVV"
+      }
+     ]
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetComputeStack/ZapnetGuardrail/MyGuardrail"
+   }
+  },
+  "ZapnetGuardrailGuardrailVersiond8d58dc561c6ba5234435AEC": {
+   "Type": "AWS::Bedrock::GuardrailVersion",
+   "Properties": {
+    "Description": "m3-initial",
+    "GuardrailIdentifier": {
+     "Fn::GetAtt": [
+      "ZapnetGuardrailMyGuardrailC26D86FA",
+      "GuardrailId"
+     ]
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetComputeStack/ZapnetGuardrail/GuardrailVersion-d8d58dc561c6ba52"
+   }
+  },
+  "ParamlambdarouterarnC26C77B3": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/lambda/router_arn",
+    "Type": "String",
+    "Value": {
+     "Fn::GetAtt": [
+      "RouterLambda6C00902F",
+      "Arn"
+     ]
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetComputeStack/Paramlambda_router_arn/Resource"
+   }
+  },
+  "Paramlambdaroutername19728516": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/lambda/router_name",
+    "Type": "String",
+    "Value": {
+     "Ref": "RouterLambda6C00902F"
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetComputeStack/Paramlambda_router_name/Resource"
+   }
+  },
+  "Paramguardrailid17C08ACD": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/guardrail/id",
+    "Type": "String",
+    "Value": {
+     "Fn::GetAtt": [
+      "ZapnetGuardrailMyGuardrailC26D86FA",
+      "GuardrailId"
+     ]
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetComputeStack/Paramguardrail_id/Resource"
+   }
+  },
+  "ParamguardrailversionEFBE8C8A": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Name": "/zapnet/guardrail/version",
+    "Type": "String",
+    "Value": {
+     "Fn::GetAtt": [
+      "ZapnetGuardrailGuardrailVersiond8d58dc561c6ba5234435AEC",
+      "Version"
+     ]
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetComputeStack/Paramguardrail_version/Resource"
+   }
+  },
+  "CDKMetadata": {
+   "Type": "AWS::CDK::Metadata",
+   "Properties": {
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/8VUy05bMRD9lniJHPMIRYIVSdVW3dAIEJsIoYk9Tdz4EflBlVr337F9rwMIiQ1SWfnOnOPxnHPHPmEnX07Z0Qj++jEXm7GSS5ZuAvANzamHpEAvBbD0PRoepDWLRNA8SmeNRhPIBTkglGjU1u1u5D8cEkFqtLHB3IoGrMEIhW6IXDSFWaOOJgJCfHtZfFFZB+T+A+A9/frbtO47KkGzdG0VZiHgfdQoZjtykcjWScPlFtSUcxv30npO2TCtFYZeiQYDKxRzqySX6POJ6VVuN3UDt/V3a+ftiJ5R9gxoyIavfxolDe6xvbR3wffrfgZaDS+G0T5df0WTcWsL8kbd27QQeQgDlr/pXx37X9NVSy+jo37ykKcBg2fTsuSYzSLfYJiBx9o5XaJwlm9Yytt+RHDCgVT0ZXCHztdB9F6Xi5YtXM3BgcaALs/Qtn1fgW6XxlfWHaj4fFU+hdfb0ZhdR6sR2bVV5hXsVwzbGDp6xI7Z5PhsdJmfFAVLf7hCgw6CfMQxyPrQcGty/ciznc21Z8fmu7C25nDCztnZ6I+Xcjw8Fey6X58A3ahlK7cEAAA="
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetComputeStack/CDKMetadata/Default"
+   }
+  }
+ },
+ "Outputs": {
+  "ParamlambdarouterarnOutput": {
+   "Description": "/zapnet/lambda/router_arn",
+   "Value": {
+    "Fn::GetAtt": [
+     "RouterLambda6C00902F",
+     "Arn"
+    ]
+   }
+  },
+  "ParamlambdarouternameOutput": {
+   "Description": "/zapnet/lambda/router_name",
+   "Value": {
+    "Ref": "RouterLambda6C00902F"
+   }
+  },
+  "ParamguardrailidOutput": {
+   "Description": "/zapnet/guardrail/id",
+   "Value": {
+    "Fn::GetAtt": [
+     "ZapnetGuardrailMyGuardrailC26D86FA",
+     "GuardrailId"
+    ]
+   }
+  },
+  "ParamguardrailversionOutput": {
+   "Description": "/zapnet/guardrail/version",
+   "Value": {
+    "Fn::GetAtt": [
+     "ZapnetGuardrailGuardrailVersiond8d58dc561c6ba5234435AEC",
+     "Version"
+    ]
+   }
+  }
+ },
+ "Parameters": {
+  "BootstrapVersion": {
+   "Type": "AWS::SSM::Parameter::Value<String>",
+   "Default": "/cdk-bootstrap/hnb659fds/version",
+   "Description": "Version of the CDK Bootstrap resources in this environment, automatically retrieved from SSM Parameter Store. [cdk:skip]"
+  }
+ },
+ "Rules": {
+  "CheckBootstrapVersion": {
+   "Assertions": [
+    {
+     "Assert": {
+      "Fn::Not": [
+       {
+        "Fn::Contains": [
+         [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+         ],
+         {
+          "Ref": "BootstrapVersion"
+         }
+        ]
+       }
+      ]
+     },
+     "AssertDescription": "CDK bootstrap stack version 6 required. Please run 'cdk bootstrap' with a recent version of the CDK CLI."
+    }
+   ]
+  }
+ }
+}

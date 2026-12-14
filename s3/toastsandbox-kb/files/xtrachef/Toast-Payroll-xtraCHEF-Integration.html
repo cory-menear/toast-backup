@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Integrate Toast Payroll and xtraCHEF - xtraCHEF - xtraCHEF</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Toast-Payroll-xtraCHEF-Integration" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn to integrate Toast Payroll with your xtraCHEF account, streamline your back office, and maximize your Operating Summaries capabilities."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Toast-Payroll-xtraCHEF-Integration English en_US United-States xtraCHEF All All-xtraCHEF All-xtraCHEF-Accounting---Invoicing All-xtraCHEF-Accounting---Invoicing-Quickbooks-Integration Configuration User-Guide payroll-data accounting syncing customers settings Vendor labor-groups journal-entries Operations-Summary QuickBooks-Desktop hourly-jobs Employer-taxes general-configuration liabilities
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    xtraCHEF
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Integrate Toast Payroll and xtraCHEF</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn to integrate Toast Payroll with your xtraCHEF account, streamline your back office, and maximize your Operating Summaries capabilities.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><strong><a id="top" name="top"></a> </strong><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#overview">Toast Payroll + xtraCHEF Integration Summary</a></li><li><a href="#integrate_payroll_and_xtrachef">Payroll Setup Step-by-Step Guide</a>
+<ul><li><a href="#General">General</a></li><li><a href="#Synctoaccounting">Sync to Accounting System</a></li><li><a href="#payroll_mapping">Payroll Mapping</a></li><li><a href="#ConfigurationBestPractices">Configuration Best Practices</a></li></ul>
+</li><li><a href="#Payrollsyncsforquickbooks">Payroll Sync for QuickBooks</a>
+<ul><li><a href="#QuickBooksOnline">QuickBooks Online</a></li><li><a href="#QuickBooksDesktop">QuickBooks Desktop</a></li></ul>
+</li><li><a href="#FAQ" target="_self">xtraCHEF &amp; Toast Payroll Integration FAQ</a>
+<ul><li><a href="#SettingsMenu" target="_self">Why am I not seeing Payroll in the settings menu?</a></li><li><a href="#OperatingSummary" target="_self">Why is the Operating Summary not displaying Prime Cost?</a></li><li><a href="#VendorORCustomer" target="_self">Why do I need to choose a Vendor or Customer after assigning a GL?</a></li><li><a href="#PayrollData" target="_self">Do I have to sync my Payroll Data to my accounting platform?</a><a href="#XCTenants" target="_self"></a></li></ul>
+</li></ul>
+<p> </p>
+<h2><a id="overview" name="overview"></a> <b><span style="color: #ff4c00;"><span style="font-size: 20px;">Toast Payroll + xtraCHEF Integration Summary</span></span></b></h2>
+<p><span style="color: #ff4c00;">Note:</span> We're in the <strong>beta</strong> stage of <a href="https://central.toasttab.com/s/article/Toast-Payroll-Get-Started-With-the-QuickBooks-Online-Integration" target="_blank">a new integration between Toast Payroll and QuickBooks Online</a>. If you're looking for how to integrate these two systems without xtraCHEF, select the link to discover the feature and check if you're eligible to join the beta. Keep in mind that this integration only includes payroll data syncing.</p>
+<p> </p>
+<p>Once configured, your Toast Payroll data can automatically import into xtraCHEF for advanced reporting and extract to your accounting software (currently, payroll extracts are available only for <strong>QuickBooks Online </strong>and<strong> QuickBooks Desktop</strong>). This eliminates the need for manual data entry or third-party integration tools while decreasing room for human error.</p>
+<p><br/>Syncing to both xtraCHEF and your accounting software will save you (and/or your accountant or bookkeeper) time by posting your payroll journal entry to your accounting software the day after your payroll is processed. This integration also adds greater value to your Operating Summary in xtraCHEF.</p>
+<p><br/>Let's explore how to add and configure this new integration.</p>
+<p><br/><br/> </p>
+<h2><a id="integrate_payroll_and_xtrachef" name="integrate_payroll_and_xtrachef"></a> <b><span style="color: #ff4c00;"><span style="font-size: 20px;">Payroll Setup Step-by-Step Guide:</span></span></b></h2>
+<p></p>
+<p style="text-align: center;"><span style="font-size: 14px;">This video covers how to integrate xtraCHEF and Toast Payroll by mapping GL codes and labor groups to Toast Payroll line item.</span></p>
+<p><br/>Begin in xtraCHEF. From the <b>gear</b> icon in the top-right corner, scroll down to the <b>Payroll</b> section and select <i><b>Payroll setup</b></i>.<br/> </p>
+<p style="margin-left: 40px;"><img alt="Payroll setup navigation: Gear icon &gt; Payroll &gt; Payroll setup" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078SOq" style="width: 840px;height: 410px;"/><div class="image-description">📷 Image: Payroll setup navigation: Gear icon &gt; Payroll &gt; Payroll setup</div></p>
+<p><br/><span style="color: #ff4c00;">Note: </span> This Integration will be initiated automatically If you utilize both Toast Payroll and xtraCHEF.<span style="color: #ff4c00;"> </span>If you do not see the <strong>Payroll Setup</strong> option (pictured above) in your <strong>Settings</strong> menu, please contact <a href="mailto:support@xtrachef.com" target="_blank">support@xtrachef.com</a> to get connected.<br/><br/>If you have already connected your xtraCHEF and Toast Payroll accounts, then you will see the following <em><strong>Payroll setup</strong></em> screen:<br/> </p>
+<p style="margin-left: 40px;"><img alt="Payroll setup screen" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078SU5" style="width: 834px;height: 364px;"/><div class="image-description">📷 Image: Payroll setup screen</div></p>
+<p><br/>From here, you can begin <em><strong>General</strong></em> setup, Configuring your <em><strong>Sync to accounting system, </strong></em>and Mapping GL Codes and Pay Groups to corresponding payroll categories. Completing these actions will finalize the setup in your account.<br/><br/><br/> </p>
+<h3><strong><span style="font-size: 18px;"><a id="General" name="General"></a> </span></strong><span style="color: #ff4c00;"><span style="font-size: 18px;">General</span></span></h3>
+<p>The selections made in the General configuration section of <em><strong>Payroll setup</strong></em> dictate how payroll should be broken out on your Operations Summary reports.<br/> </p>
+<h3><span style="font-size: 18px;"><span style="color: #ff4c00;">Step #1: Reporting Allocation</span></span></h3>
+<p>To complete this step, verify your <em><strong>Reporting allocation. </strong></em><br/> </p>
+<p style="margin-left: 40px;"><img alt="Reporting allocation toggle" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078SUj" style="width: 636.997px;height: 209.983px;"/><div class="image-description">📷 Image: Reporting allocation toggle</div></p>
+<p><br/>If you process your payroll every two weeks or every month, choose <em><strong>Spread over pay period</strong></em>. This will<i style="font-size: 16px;"><b> </b></i>distribute the expenses over a period of time to better gauge your business health. The amount distributed will be an average per week for the duration of the pay period.<br/><br/>If you would rather have your payroll expenses appear on your Operating Summary on the week they were paid, choose the <i><b>Last day of pay period</b></i> instead.</p>
+<p><br/><span style="color: #ff4c00;">Note:</span> If your check frequency is biweekly, and you select <em><strong>Last day of pay period</strong></em>, one week will look "heavier" than the other on account of the payroll total being allocated entirely to the last day of your period.</p>
+<h3><span style="font-size: 18px;"><span style="color: #ff4c00;">Step #2: Location Processing</span></span></h3>
+<p>Next, complete <em><strong>Location processing</strong></em> by matching your <a href="https://central.toasttab.com/s/article/Toast-Payroll-What-are-Pay-Groups" target="_blank">pay group</a> with its corresponding location. Toast Payroll uses pay groups to group and sort employees to be paid at different pay frequencies and out of different company accounts.</p>
+<p> </p>
+<div style="margin-left: 40px;"><img alt="Location processing picker" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078SUo" style="width: 557px;height: 253.984px;"/><div class="image-description">📷 Image: Location processing picker</div></div>
+<p><br/><strong><b>Location processing</b></strong> refers to how you process your payroll within the Toast Payroll system, regardless of how many locations you have. Pay groups from Toast Payroll should be assigned to their corresponding Locations in xtraCHEF. More than one pay group may be assigned the same xtraCHEF location, if applicable. However, a single pay group cannot be split into more than one xtraCHEF location. Journal entries will be created for each pay group.</p>
+<p><br/><br/> </p>
+<h3><span style="color: #ff4c00;"><span style="font-size: 18px;"><a id="Synctoaccounting" name="Synctoaccounting"></a> Sync To Accounting System</span></span></h3>
+<p>Once your general configuration is completed, proceed to the next section. This can be done by scrolling down or selecting <em><strong>Sync to accounting system</strong></em> on the <em><strong>Payroll setup</strong></em> navigation menu. There, you will see the following steps and fields.<br/> </p>
+<h3><span style="font-size: 18px;"><span style="color: #ff4c00;">Step #3 Payroll sync</span></span><br/> </h3>
+<p style="margin-left: 40px;"><img alt="Payroll sync toggle" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078S5R" style="width: 625px;height: 92.9861px;"/><div class="image-description">📷 Image: Payroll sync toggle</div></p>
+<p><br/>If you use QuickBooks, enabling the <b>Payroll sync</b> toggle allows us to post payroll journal entries to it. If you want to pull your payroll data into xtraCHEF strictly for reporting purposes (i.e. <a href="#operating_summary_prime_cost">prime cost</a> calculations) and you do <i>not</i> want or need us to post that data into your accounting software, you may leave this setting disabled. By default, the following options appear when you turn on Payroll sync:<br/> </p>
+<h3><span style="font-size: 18px;"><span style="color: #ff4c00;">Step #4: Start date</span></span></h3>
+<p> </p>
+<div style="margin-left: 40px;"><img alt="Start date selector" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078SWz" style="width: 625.99px;height: 135px;"/><div class="image-description">📷 Image: Start date selector</div></div>
+<p><br/>Upon connecting your Toast Payroll account to xtraCHEF, we will automatically pull in all payroll data from the current year. In many cases, you've already posted previous cycles to your accounting system and only need us to begin posting journal entries to your accounting system on a specific date. Select that date here.<br/> </p>
+<h3><span style="font-size: 18px;"><span style="color: #ff4c00;">Step #5: Post by class</span></span></h3>
+<div style="margin-left: 40px;"> </div>
+<div style="margin-left: 40px;"><img alt="Post by class toggle" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078SXs" style="width: 625px;height: 110px;"/><div class="image-description">📷 Image: Post by class toggle</div></div>
+<p><br/>If you have class tracking enabled in your accounting software and would like us to assign a class to your payroll journal entries, turn on this feature.​​​​​​</p>
+<p><br/><strong>Class</strong> is a dimension that can be defined by the company and set on transactions to expand report functionality and insight. Learn more from QuickBooks <a href="https://quickbooks.intuit.com/blog/whats-new/how-to-use-class-tracking-in-quickbooks/" target="_blank">here</a> and how it works with xtraCHEF <a href="https://central.toasttab.com/s/article/xtraCHEF-Setting-up-QuickBooks-Class-or-Location-Tracking" target="_blank">here</a>.<br/> </p>
+<h3><span style="font-size: 18px;"><span style="color: #ff4c00;">Step #6: Journal entry posting date</span></span></h3>
+<div> </div>
+<div style="margin-left: 40px;"><img alt="Journal entry posting date selector" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078SY2" style="width: 636.997px;height: 209.983px;"/><div class="image-description">📷 Image: Journal entry posting date selector</div></div>
+<div> </div>
+<p>Many customers prefer to date their <em><strong>Payroll Journal Entry</strong></em> to match the last date of the pay period it represents to keep in line with their fiscal calendar. If you'd rather match the check date, choose that option.<br/> </p>
+<h3><span style="font-size: 18px;"><span style="color: #ff4c00;">Step #7: Summaries</span></span></h3>
+<div style="margin-left: 40px;"> </div>
+<div style="margin-left: 40px;"><img alt="Summaries - multiple choice" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078SYM" style="width: 636.997px;height: 209.983px;"/><div class="image-description">📷 Image: Summaries - multiple choice</div></div>
+<p><br/>To make the bank reconciliation process easier, xtraCHEF defaults to summarizing your <em><strong>Taxes Paid</strong></em>, <em><strong>Employer Tax Expenses</strong></em>, and <em><strong>Other Expenses</strong></em>.<br/><br/>Before you opt to summarize <em><strong>Payments,</strong></em> too, it’s important to consider how your Toast Payroll is funded and reconciled.<br/><br/>If you fund your own checks, your account will be drawn on for each check separately, per posting. In this case, only having a summary of your payments could complicate payroll reconciliation.<br/><br/>On the other hand, If Toast funds your checks, your account will only be drawn on once per period. Here, a summary would simplify payroll reconciliation.<br/><br/>Don't forget to select the <em><strong>Save</strong></em> button at the top of the page to finalize your choices here.</p>
+<p><br/><br/> </p>
+<h3><a id="payroll_mapping" name="payroll_mapping"></a><span style="font-size: 18px;"> </span><span style="color: #ff4c00;"><span style="font-size: 18px;">Payroll Mapping</span></span></h3>
+<p><strong><b>Payroll mapping</b></strong> is where you'll go next to assign GL codes, and Labor Groups to all the line items xtraCHEF has pulled from your Toast Payroll account. To begin, select<em><strong> Payroll mapping</strong></em>.<br/> </p>
+<p style="margin-left: 40px;"><img alt="Payroll Mapping button" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078SYW" style="width: 637.986px;height: 186.997px;"/><div class="image-description">📷 Image: Payroll Mapping button</div></p>
+<p><br/>There are multiple sections on this page and you can quickly navigate to each of them by using the tabs on the far left. Each of these sections, and every line item, requires a <i><b>GL Description</b></i>, <i><b>Class </b></i>(if enabled), and <i><b>Labor Group</b></i> (if applicable). You will only see the Class column if the <i>Post by class</i> toggle was enabled on the previous page. These items will be used to compile the payroll journal entry posted to your accounting software and will also appear on your Operating Summary within xtraCHEF.</p>
+<p> </p>
+<h3><span style="font-size: 18px;"><span style="color: #ff4c00;">Note on GL Descriptions</span></span></h3>
+<p><a href="https://central.toasttab.com/s/article/xtraCHEF-General-Ledger-Codes" target="_blank">General Ledger (GL) Codes</a> comprise your <a href="https://central.toasttab.com/s/article/xtraCHEF-Chart-of-Accounts" target="_blank">Chart of Accounts (COA)</a> and are used to easily track where your money is going to and coming from. Typically, GL codes are also broken out by account types such as assets, liabilities, revenue, equity, cost of goods sold (COGS), and expenses.<span style="font-size: 18px;"> </span>For Payroll Setup will typically be working with your liability accounts, expense accounts, banking accounts, and other withholding accounts.<br/> </p>
+<h3><span style="font-size: 18px;"><span style="color: #ff4c00;">Note on Labor Groups</span></span></h3>
+<p>These are a way to categorize different jobs or expense types within your payroll. For example, all your front of house hourly jobs (i.e. server, cashier, bartender) might fall into the FOH Hourly labor group. Whereas your back of house hourly jobs (line cook, prep cook, dishwasher) might be assigned to the BOH Hourly labor group.<br/><br/>Employer taxes and any benefits that are an expense to your business as part of your labor would also be assigned to a labor group within xtraCHEF. For your convenience, we've provided a default set of labor groups for this purpose.<br/> </p>
+<h3><span style="font-size: 18px;"><span style="color: #ff4c00;">Step #8 Mapping</span></span></h3>
+<p>In this section, considering which GL descriptions and Labor groups to match with your line items is vital. The line item's amount will post to the GL Description you assign when Journal Entries are pushed to QuickBooks. When selecting a GL Description, you'll notice that many lines have suggestions. xtraCHEF takes into account what section you're in and what line item you're looking at and tries to offer the best match available. Select the GL you think is accurate, or if you're positive your GL, select <em><strong>View all GL descriptions</strong></em> to see your full chart of accounts. </p>
+<p> </p>
+<p style="margin-left: 40px;"><img alt="Mapping GL Earnings - selecting GL Descriptions" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078Sa3" style="width: 734.969px;height: 478px;"/><div class="image-description">📷 Image: Mapping GL Earnings - selecting GL Descriptions</div></p>
+<p><br/>After selecting the GL Code, assign a <em><strong>Labor Group. </strong></em>Similarly, select the drop down<em><strong>. </strong></em>Then, select the corresponding <em><strong>Labor Group</strong></em>. You only need to assign labor groups to line items that are an expense to your business.<br/> </p>
+<p style="margin-left: 40px;"><img alt="Mapping GL Earnings - selecting Labor Groups" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078Sa8" style="width: 734.969px;height: 478px;"/><div class="image-description">📷 Image: Mapping GL Earnings - selecting Labor Groups</div></p>
+<p><br/>The only way for labor to appear on the Operating Summary within xtraCHEF and to be considered in your Prime Costs calculations is to assign it to a labor group.<br/><br/><span style="color: #ff4c00;">Note:</span><em><strong> </strong></em>You will only see the <em><strong>Class</strong></em> column if the <i><b>Post by class</b></i> toggle was enabled on the previous page. If enabled, follow the same steps for your classes. <br/><br/><br/> </p>
+<h3><span style="font-size: 18px;"><a id="ConfigurationBestPractices" name="ConfigurationBestPractices"></a> <span style="color: #ff4c00;">Configuration Best Practices</span></span></h3>
+<p><strong>Familiarize yourself with your GL codes: </strong>Consider reading <a href="https://central.toasttab.com/s/article/xtraCHEF-Chart-of-Accounts" target="_blank">xtraCHEF: Chart of Accounts</a> and <a href="https://central.toasttab.com/s/article/xtraCHEF-General-Ledger-Codes" target="_blank">xtraCHEF: General Ledger (GL) Codes</a> to brush up on GL codes and their purpose. Additionally, reviewing your GL codes and considering which of those options your payroll should post too will help streamline your payroll sync experience.<br/><br/><strong>Select + Create to add labor groups: </strong>By default, xtraCHEF creates Labor Groups for you to utilize during Payroll Mapping. If needed, you can create additional labor groups from your labor group drop-down menu by selecting <i><b>+Create.</b></i><br/> </p>
+<p style="margin-left: 40px;"><img alt="Mapping GL Earnings - creating a Labor Group" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078Sac" style="width: 726.969px;height: 473px;"/><div class="image-description">📷 Image: Mapping GL Earnings - creating a Labor Group</div></p>
+<p><br/><strong>Use bulk update: </strong>By selecting the top-most checkbox in a category (next to either Job or Description) will automatically select all items in this category. You may now use the <i><b>Bulk update</b></i> drop-down menu to assign <em><strong>GL Descriptions</strong></em>, <em><strong>Classes</strong></em>, and/or <em><strong>Labor Groups</strong></em> to each of the selected line items.<br/> </p>
+<p style="margin-left: 40px;"><img alt="Using Bulk update" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078Saw" style="width: 634.983px;height: 367.986px;"/><div class="image-description">📷 Image: Using Bulk update</div></p>
+<p><br/><strong>Copy to other locations: </strong>If you have multiple locations under one tenant (account) and you have finished and saved <em><strong>Payroll setup</strong></em> for one location, you can copy your work to another location. To do this, revisit <em><strong>Payroll setup</strong></em> from your unfinished location and select <em><strong>Copy from.</strong></em> This allows you to import all your mapping from a selected location into the current location.<br/> </p>
+<p style="margin-left: 40px;"><img alt="Copy from location pop-up" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078SbL" style="width: 325px;height: 284.983px;"/><div class="image-description">📷 Image: Copy from location pop-up</div></p>
+<p><br/><br/> </p>
+<h2><a id="Payrollsyncsforquickbooks" name="Payrollsyncsforquickbooks"><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Payroll Sync for QuickBooks</span></span></strong></a></h2>
+<p>Once <strong style="font-style: italic;">Payroll Setup</strong> and <em><strong>Payroll Mapping</strong></em> are complete, xtraCHEF will have the ability to automatically create Payroll journal entries according to the framework you established.<br/> </p>
+<h3><a id="QuickBooksOnline" name="QuickBooksOnline"><span style="color: #ff4c00;"><span style="font-size: 18px;">QuickBooks Online</span></span></a></h3>
+<p>If you utilize the Online version of QuickBooks, your <em><strong>Payroll Syncs</strong></em> will extract on an automatic basis. You can monitor these Journal Entries and their syncs with your QuickBooks Online account via the <a href="https://central.toasttab.com/s/article/xtraCHEF-Sync-Monitor" target="_blank">Sync Monitor</a>. <br/> </p>
+<h3><a id="QuickBooksDesktop" name="QuickBooksDesktop"><span style="color: #ff4c00;"><span style="font-size: 18px;">QuickBooks Desktop</span></span></a></h3>
+<p>If you utilize the Desktop version of QuickBooks, your Payroll syncs will be available to download via the <a href="https://central.toasttab.com/s/article/xtraCHEF-Sync-Monitor" target="_blank">Sync Monitor</a>. To download these files, visit your <em><strong>Sync Monitor</strong></em>. Then, select a date with <em><strong>Payroll</strong></em>.<br/> </p>
+<p style="margin-left: 40px;"><img alt="Sync Monitor with a Payroll entry higlighted" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gaP2" style="width: 874px;height: 532px;"/><div class="image-description">📷 Image: Sync Monitor with a Payroll entry higlighted</div></p>
+<p><br/>Next, select the <em><strong>Payroll</strong></em> amount to view your <em><strong>Payroll Journal Entry</strong></em> in xtraCHEF.<br/> </p>
+<p style="margin-left: 40px;"><img alt="Open Payroll journal entry" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009gaPH" style="width: 584px;height: 367px;"/><div class="image-description">📷 Image: Open Payroll journal entry</div></p>
+<p><br/>Finally, select <em><strong>Action</strong></em>. There you will find your <em><strong>Download QuickBooks Desktop IIF File</strong></em> button. <br/> </p>
+<p style="margin-left: 40px;"><img alt="Download QuickBooks Desktop IIF File action highlighted in a Payroll Journal Entry" height="425" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Ao9N&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000AOMkn" width="991"/><div class="image-description">📷 Image: Download QuickBooks Desktop IIF File action highlighted in a Payroll Journal Entry</div></p>
+<p><br/><span style="color: #ff4c00;">Note:</span> If you do not see the <em><strong>Download QuickBooks Desktop IIF File</strong></em> button, IIF downloads for payroll journal entries may not be enabled. To update this, please connect with your Customer Care team.<br/><br/>Once downloaded, you will be able to upload the QuickBooks Desktop IIF File directly into your QuickBooks Desktop account and sync payroll data with your accounting.</p>
+<p> </p>
+<p><br/><br/><em><span style="font-size: 14px;"></span></em></p>
+<h2><span style="color: #ff4c00;"><strong><a id="FAQ" target="_blank"></a>xtraCHEF &amp; Toast Payroll Integration FAQ</strong></span></h2>
+<h3><span style="color: #ff4c00;"><a id="SettingsMenu" target="_blank"></a>Why am I not seeing Payroll in the settings menu?</span></h3>
+<p style="padding-left: 40px;">You must be a Toast Payroll customer for this to appear. If you still do not see the Payroll setting, contact the Customer Care team and ask us to make the connection between Toast Payroll and xtraCHEF.</p>
+<p> </p>
+<h3><span style="color: #ff4c00;"><a id="OperatingSummary" target="_blank"></a>Why is the Operating Summary not displaying Prime Cost?</span></h3>
+<p style="padding-left: 40px;">Labor will only appear in the <strong>Operating Summary</strong> when labor groups have been assigned. <br/><br/></p>
+<h3><span style="color: #ff4c00;"><a id="VendorORCustomer" target="_blank"></a>Why do I need to choose a Vendor or Customer after assigning a GL?</span></h3>
+<p style="padding-left: 40px;">Generally, when integrating Toast Payroll with your accounting system, you'll link your payroll data to either an Expense or Liability GL code. If you prefer to map to an Accounts Payable or Accounts Receivable GL code, you'll also need to select a corresponding Vendor or Customer within QuickBooks.<br/><br/></p>
+<h3><span style="color: #ff4c00;"><a id="PayrollData" target="_blank"></a>Do I have to sync my Payroll Data to my accounting platform?</span></h3>
+<p style="padding-left: 40px;">Nope! You can choose to have payroll only come into xtraCHEF. You would simply toggle off the <em><strong>Payroll Sync</strong></em> option under setup. </p>
+<p> </p>
+<p><span style="font-size: 13px;"></span></p>
+<p> </p>
+<p><em><span style="font-size: 14px;">This content is for informational purposes and is not intended as legal, tax, HR, or any other professional advice. Please contact an attorney or other professional for advice.</span></em><br/><br/></p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

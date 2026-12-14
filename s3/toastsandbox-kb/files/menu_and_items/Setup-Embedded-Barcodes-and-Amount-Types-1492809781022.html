@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Use Barcodes With Toast - Menu &amp; Items - Menu &amp; Items</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Setup-Embedded-Barcodes-and-Amount-Types-1492809781022" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to enable barcodes and add them to your items."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Setup-Embedded-Barcodes-and-Amount-Types-1492809781022 English en_US United-States Canada Ireland United-Kingdom Menu---Items All All-Menu---Items All-Menu---Items-Setup---Management All-Menu---Items-Setup---Management-Items User-Guide embedded-barcodes Toast-Retail POS SKUs Advanced-properties Central-article printers management deli-scales visibility-settings digit-codes
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Menu & Items
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Use Barcodes With Toast</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to enable barcodes and add them to your items.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p style="font-size: 14px;"><a name="top"><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article: </span></span></a></p>
+<ul><li><a href="#barcodesoverview">Barcodes Overview</a></li><li><a href="#enablebarcodes">Enable Barcodes on Your Device</a></li><li><a href="#addabarcode">Add a Barcode to an Item</a>
+<ul><li><a href="#usingretail">Using Toast Retail</a></li><li><a href="#usingadvancedproperties">Using Advanced Properties</a></li><li><a href="#usingmenubuilder">Using the Menu Manager</a></li><li><a href="#usingquickedit">Using Quick Edit Mode on Your POS</a></li></ul>
+</li><li><a href="#hiddenmenus">Barcodes and Hidden Menus (Category Groups)</a></li><li><a href="#retailgenerate" target="_self">Toast Retail: Generate and Brint Barcodes</a></li><li><a href="#additionalresources">Additional Resources</a></li></ul>
+<p> </p>
+<h2><a id="barcodesoverview" name="barcodesoverview"><span style="font-size: 20px;"><span style="color: #ff4c00;"><strong>Barcodes Overview</strong></span></span></a></h2>
+<p>If you use a barcode scanner, SKUs and other embedded barcodes (UPC, EAN, etc.) can be entered in Toast Web on the menu (category group) or item level, or on your POS device in Quick Edit mode. Barcodes can be scanned in both Quick Order and Kiosk modes.</p>
+<p> </p>
+<p>Toast allows all barcode formats, but we most commonly see the following:</p>
+<ul><li>UPCE (8-digit) barcodes</li><li>UPCA (12-digit) barcodes</li><li>EAN13 (13-digit) barcodes</li><li>Embedded barcodes (6-digit codes input into Toast beginning with <em>2</em>, or 7-digit codes beginning with <em>02</em>)</li></ul>
+<p><br/>Embedded barcodes are a specific type of barcode used for items with custom data, like a price or weight encoded within the barcode. These are commonly used for items like sliced deli meat, pre-weighed prepared foods like potato salad or cheese, or bulk goods like nuts or candy. For more information on menu best practices for delis and markets, see this Toast Central article: <a href="https://central.toasttab.com/s/article/Menu-Best-Practices-for-Delis-Markets" target="_blank">Menu Best Practices for Delis &amp; Markets</a>. Learn more about supported embedded barcode types and how to set them up in Toast Web in this Toast Central article: <a href="https://central.toasttab.com/s/article/Configure-Embedded-Barcodes" target="_blank">Configure Embedded Barcodes</a>.</p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note: </span>While the Toast Retail module is not required in order to use a scanner and sell retail items with Toast, Retail will help make the management and overall use of Toast easier if you have a large number of barcodes. To learn more, see <a href="https://central.toasttab.com/s/article/Expand-Your-Reach-With-Retail" target="_blank">Expand Your Reach With Retail</a>. </p>
+<p><br/><br/> </p>
+<h2><a id="enablebarcodes" name="enablebarcodes"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Enable Barcodes on Your Device</strong></span></span></a></h2>
+<p>Before you can scan barcodes, you must enable them on each Toast device that will have a barcode scanner by following these steps:</p>
+<ol><li>On your device’s main menu, navigate to <em><strong>Setup</strong></em> &gt; <em><strong>Device Setup</strong></em>.</li><li>Scroll down to the <strong>Order Screen</strong> section, and select the<em><strong> Enable SKUs </strong></em>setting.</li><li>Select <em><strong>Yes</strong></em> to enable SKUs.</li><li>Select <em><strong>Continue</strong></em> to save your selection.</li></ol>
+<p><br/><br/> </p>
+<h2><a id="addabarcode" name="addabarcode"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Add a Barcode to an Item</strong></span></span></a></h2>
+<p>When scanning a barcode, Toast will search for an item that has a matching SKU and add that item to the current order. If it can’t find an item with a matching SKU, Toast will check if the barcode is an embedded barcode and add the corresponding item to the order.</p>
+<p> </p>
+<p>There are many ways to add a barcode to an item: </p>
+<ul><li>Toast Retail</li><li>Advanced properties (menu bulk management)</li><li>The menu manager (menu editor)</li><li>Quick Edit mode on the POS</li></ul>
+<p> </p>
+<p>You can add multiple SKUs to a single item if needed.</p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> You can't add a SKU to a modifier. If you want to be able to scan something that exists as a modifier in your menu (for example, a bottled beverage), you will need to set it up as an item instead so that you can add a SKU. <br/><br/><br/><br/></p>
+<h3><a id="usingretail" name="usingretail"></a><span style="font-size: 18px;"><span style="color: #ff4c00;">Using Toast Retail to Add Barcodes</span></span></h3>
+<p>With Toast Retail, barcodes can be managed within your item library.</p>
+<p> </p>
+<ol><li>In Toast Web, navigate to <em><strong>Retail </strong></em>&gt; <strong><em>Item management</em></strong> &gt; <strong><em>Item Library</em></strong>.</li><li>Ensure that the <strong>Barcodes</strong> column is showing on your item library. If not, you can select <em><strong>Columns</strong></em> and then select the <em><strong>Barcodes</strong></em> option. </li><li>Search for your desired item.</li><li>Enter the barcode for the item, and then select the <em><strong>check mark</strong></em> to save your changes.<br/><br/><img alt="example of a barcode added in the Retail Library" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BPEP&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008fTSd" style="width: 237.986px;height: 124.965px;"/><div class="image-description">📷 Image: example of a barcode added in the Retail Library</div><br/><br/></li><li>Select <em><strong>Publish</strong></em> at the top of the item library page when you’re finished making changes. </li></ol>
+<p> </p>
+<p>You can also add a barcode to a single item by going to an item editor and editing the <strong>Barcode</strong> field under the <strong>POS item configuration</strong> section.</p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> The item library will only show the first barcode associated with an item. If you'd like to add multiple barcodes/SKUs to the same item, select the item name to open the item editor and make your changes in the <strong>POS item configuration</strong> section.</p>
+<p><br/></p>
+<p> </p>
+<h3><a id="usingadvancedproperties" name="usingadvancedproperties"><span style="color: #ff4c00;"><span style="font-size: 18px;">Using Advanced Properties to Add Barcodes</span></span></a></h3>
+<p>You can add a barcode to an item on the <strong>Advanced properties </strong>page in Toast Web by following the instructions below. Note that only the first SKU entered on an item will be displayed in the Advanced properties view. If you have multiple SKUs for a single item, you can view them all using the <a href="#usingmenubuilder" target="_self">menu manager</a> or <a href="#usingretail" target="_self">Toast Retail</a>.</p>
+<p> </p>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <em><strong>Menus</strong></em> &gt; <em><strong>Bulk management </strong></em>&gt;<em><strong> Advanced properties</strong></em>.</li><li>Select the <em><strong>Show/Hide</strong></em> drop-down menu and enable the <em><strong>SKU</strong></em> column located in the <strong>Properties</strong> section.</li><li>You should now see the SKU column on your <strong>Advanced properties</strong> page. Use the <em><strong>arrow</strong></em> (&gt;) <em><strong>icons</strong></em> on the left side of the page to expand menus and menu groups to find the specific item you’d like to add a barcode to.</li><li>Enter the item’s SKU in the corresponding field.<br/><br/><img alt="gif showing SKU being added to a menu item on Advanced Properties page" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BPEP&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008fTRL" style="width: 695px;height: 340.99px;"/><div class="image-description">📷 Image: gif showing SKU being added to a menu item on Advanced Properties page</div><br/><br/></li><li><strong><em>Save</em></strong> and <strong><em>publish</em></strong> your changes.</li></ol>
+<p><br/><br/> </p>
+<h3><a id="usingmenubuilder" name="usingmenubuilder"><span style="color: #ff4c00;"><span style="font-size: 18px;">Using the Menu Manager to Add Barcodes</span></span></a></h3>
+<p>To add a SKU to an item using the <strong>Menu manager, </strong>follow these steps:<br/><br/></p>
+<ol><li>Navigate to <em><strong>Menus </strong></em>&gt; <em><strong>Menu management </strong></em>&gt; <em><strong>Menu manager</strong></em>.</li><li>Select <em><strong>Items</strong></em> at the top of the page to show your full item list. Search for and select the name of the item you wish to edit.</li><li>Scroll down to the <strong>Properties </strong>section and find the <strong>SKU </strong>setting. Select the <em><strong>plus (+) </strong></em><em><strong>icon</strong></em> to add a SKU. You can select the <strong>plus icon</strong> again if you'd like to add more than one SKU to the same item, or select the <strong>trash can icon</strong> to remove a SKU associated with the item.</li><li><em><strong>Save </strong></em>and <em><strong>publish</strong></em> all changes.</li></ol>
+<p> </p>
+<p><br/><a id="usingretail" name="usingretail"><span style="font-size: 18px;"><span style="color: #ff4c00;"></span></span></a></p>
+<p> </p>
+<h3><a id="usingquickedit" name="usingquickedit"><span style="color: #ff4c00;"><span style="font-size: 18px;">Using Quick Edit Mode to Edit a Barcode on Your POS</span></span></a></h3>
+<p><span style="color: #ff4c00;">Note:</span> You must have the<strong> 5.7 SKU</strong> permission to edit a barcode on your POS. To learn more, check out the <a href="https://central.toasttab.com/s/article/Access-Permissions-Reference" target="_blank">Permissions Reference Guide</a>.<br/><br/>On your device, you can assign SKUs to items by entering Quick Edit mode and entering the number into the <strong>SKU</strong> field. To access Quick Edit mode, tap and hold your finger on an item on your POS screen.<br/><br/>You can learn more in this Toast Central article: <a href="https://central.toasttab.com/s/article/Quick-Edit-Mode-1492794309057" target="_blank">Quick Edit Mode</a>.</p>
+<p><br/><br/> </p>
+<h2><a id="hiddenmenus" name="hiddenmenus"><span style="font-size: 20px;"><span style="color: #ff4c00;"><strong>Barcodes and Hidden Menus (Category Groups)</strong></span></span></a></h2>
+<p>In Quick Order mode on your device, Toast allows you to scan items on menus (category groups in Toast Retail) that are not marked as visible to the POS. Hiding menus from the POS allows you to have scannable items (for example, on retail menus) without requiring them to be visible to employees on the Quick Order screen.</p>
+<p> </p>
+<p>To learn more, visit this Toast Central article: <a href="https://central.toasttab.com/s/article/How-to-Manage-your-Menu-Visibility-Settings" target="_blank">Manage Your Menu Visibility Settings</a>.</p>
+<p> </p>
+<p>If you’re using Toast Retail, you can adjust the visibility settings by selecting the item from the item library and selecting the desired setting in the <strong>Visibility</strong> section.</p>
+<p><br/></p>
+<p> </p>
+<h2><a id="retailgenerate" target="_blank"><span style="color: #ff4c00;font-size: 20px;"><strong>Toast Retail: Generate and Print Barcodes</strong></span></a></h2>
+<p>When an item doesn’t have a barcode already created, you can use Toast Retail to generate and print a barcode. </p>
+<p> </p>
+<p>On the item details page, in the <strong>General info</strong> section under <strong>POS item configuration</strong>, select <em><strong>Generate</strong></em> next to the <strong>Barcode</strong> field. </p>
+<p> </p>
+<p><img alt='pos item configuration section of the item details page, showing the "Generate" button next to the barcode field' height="152" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BPEP&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000SJt5V" width="448"/><div class="image-description">📷 Image: pos item configuration section of the item details page, showing the "Generate" button next to the barcode field</div></p>
+<p> </p>
+<p>Select the <em><strong>printer icon</strong></em> at the top of the page. <span style="color: #ff4c00;">Note: </span>If you're creating a brand new item, you must select <em><strong>Save</strong></em> before looking for the printer icon.</p>
+<p> </p>
+<p><img alt="printer icon at the top of the item details page" height="73" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BPEP&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000SJtTh" width="288"/><div class="image-description">📷 Image: printer icon at the top of the item details page</div></p>
+<p> </p>
+<p>On the <strong>Print barcode labels </strong>pop-up window, you can select a<em><strong> label size</strong></em>, the <em><strong>quantity</strong></em> you’d like to print, and the<em><strong> label details </strong></em>(item name, price, barcode) you’d like to include. A preview of your label will be displayed.</p>
+<p> </p>
+<p>Once you’re satisfied with your settings, select <em><strong>Print</strong></em> to send to your printer or <em><strong>Download PDF</strong></em> if you prefer to save the labels and apply them differently. <span style="color: #ff4c00;">Note:</span> Barcode label printers are not sold or supported by Toast. If you’re interested in using label printers for your barcodes, you must purchase and set up a printer to use for this purpose. This printer will be connected to a PC (Windows or Mac), not a Toast terminal.<br/> <br/>You can also generate and print barcodes for multiple items at once. Select all of the desired items in the item library, open the <em><strong>Barcode actions</strong></em> drop-down at the bottom of the screen, then choose <em><strong>Generate barcodes</strong></em> or <em><strong>Print barcode labels</strong></em>.<br/> <br/>To generate embedded barcodes, keep these things in mind:</p>
+<ul><li>The item's selling strategy must be set to<strong> Embedded barcode</strong> on the item details page. This can also be updated for multiple items at once using bulk actions in the item library.</li><li>Toast can then generate a five-digit identifier (barcode) that will be associated with the item and entered into the scale before it is weighed.</li><li>Toast does not sell deli scales; however, most deli scales are compatible. </li></ul>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><a id="additionalresources" name="additionalresources"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Additional Resources for Barcodes</strong></span></span></a></h2>
+<ul><li><a href="https://central.toasttab.com/s/article/Configure-Embedded-Barcodes" target="_blank">Configure Embedded Barcodes</a></li><li><a href="https://central.toasttab.com/s/article/Manage-Duplicate-Barcodes" target="_blank">Manage Duplicate Barcodes</a></li><li><a href="https://central.toasttab.com/s/article/Use-Barcodes-in-Kiosk-Mode" target="_blank">Use Barcodes in Kiosk Mode</a></li><li><a href="https://central.toasttab.com/s/article/Get-Help-With-Barcodes-and-Scanning" target="_blank">Get Help With Barcodes and Scanning</a></li></ul>
+<p><br/><br/> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

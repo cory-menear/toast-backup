@@ -1,0 +1,3 @@
+# Secrets, customer data and PII from the export - keep these off GitHub
+_local-only/
+*.zip

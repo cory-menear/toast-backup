@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Outages and Disruptions: Payment and Kitchen Configuration - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Offline-Mode-Setup-and-Configuration" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Follow these steps to configure and set up your system to function efficiently in Offline Mode in the event of a service disruption."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Offline-Mode-Setup-and-Configuration English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Service-Management All-POS---Location-Operations-Service-Management-Offline-Mode Troubleshooting User-Guide Offline-Mode Background-Credit service-disruption configuration staff directions dining-options prep-stations permission print-tickets authorization restaurant key-resource management troubleshooting
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Outages and Disruptions: Payment and Kitchen Configuration</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Follow these steps to configure and set up your system to function efficiently in Offline Mode in the event of a service disruption.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="top" name="top"></a>These directions will help you get the most functionality out of your Toast POS devices if you ever experience a service disruption and enter into Offline Mode. Complete all steps listed here for a full configuration and check out the <a href="https://central.toasttab.com/s/article/Offline-Mode-Training-Guide" target="_blank">Training Guide</a> to assist in enabling your staff on the dos and don'ts of Offline Mode.</p>
+<p><br/><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#background_processing">Review Background Credit Card Processing Configuration</a></li><li><a href="#set_permissions">Set Offline Credit Card Processing Permissions</a></li><li><a href="#kitchen_printers">Set Up Backup Kitchen Printers</a></li><li><a href="#diningoptions">Configure Custom Dining Options</a></li><li><a href="#checklist">Print This Checklist</a></li><li><a href="#additional_resources">Additional Resources</a></li></ul>
+<p> </p>
+<h2><a id="background_processing" name="background_processing"></a><strong><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 20px;">Review Background Credit Card Processing Configuration</span></span></strong></h2>
+<p>When setting up your restaurant with Toast, or anytime before going offline, we recommend that businesses review the available background processing configuration options. This configuration is called <strong>card authorization during payment disruptions</strong> and is set to <strong>Continue accepting card payments without waiting for authorization (recommended)</strong> by default. Follow the steps below to review your configuration.</p>
+<p> </p>
+<ol><li>In <a href="http://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to the <em><strong>Payments</strong></em> &gt; <em><strong>Payment methods</strong></em> &gt; <em><strong>Payment options</strong></em>.</li><li>Review <a href="" target="_self">Set Up Payment Processing for Disruptions and Outages</a> for the full details on these configuration options</li><li><em><strong>Save</strong></em> and <em><strong>Publish</strong></em> your changes.</li></ol>
+<p><br/></p>
+<p> </p>
+<h2><a id="set_permissions" name="set_permissions"></a><strong><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 20px;">Set Offline Credit Card Processing Permissions</span></span></strong></h2>
+<ol><li>In Toast Web, navigate to <em><strong>Employees</strong></em> &gt; <em><strong>Employee management</strong></em> &gt; <strong><em>Jobs</em></strong></li><li>Select a job that should carry this permission. With this setup, all users clocked into this job will be able to take offline credit and debit card payments. Any job that involves taking payments or managing those who take payments is typically a role that should have this permission enabled.</li><li>Scroll down to the <strong>Default User Permissions</strong> section and find <strong>1.15 Offline/Background Credit Card Processing</strong>. Check the box if it's not already checked.</li><li><em><strong>Save</strong></em> and <em><strong>publish</strong></em> any changes you've made. Repeat these steps for any other jobs that should be enabled with this permission.</li><li>If necessary, you can add or remove this permission for a specific individual. From the <strong>Employees</strong> section in the left sidebar, select <em><strong>Employees</strong></em> instead of <em><strong>Jobs</strong></em>.</li><li>Find the intended person and select the pencil icon on the right of their name.<br/><br/><br/><img alt="Pencil icon next to employee name" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BhZV&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fFSh" style="width: 380.969px;height: 141px;"/><div class="image-description">📷 Image: Pencil icon next to employee name</div></li><li>Scroll down to the<em> </em><strong>Permissions</strong><em> </em>section, locate the 1.15 permission and choose <em><strong>Override</strong></em>.
+<ul><li>If the checkbox was already selected, it will automatically uncheck itself, indicating that the permission has been removed. The screenshot below is an example of this.</li><li>If the checkbox was blank, selecting <em><strong>Override</strong></em> will now allow you to check the box for an individual who should have this permission.<br/><br/><img alt="override permission" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BhZV&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fFSr" style="width: 287.988px;height: 75px;"/><div class="image-description">📷 Image: override permission</div></li></ul>
+</li><li><em><strong>Save</strong></em> and <em><strong>Publish</strong></em> your changes.</li></ol>
+<p><br/></p>
+<p> </p>
+<h2><a id="kitchen_printers" name="kitchen_printers"></a><span style="color: #ff4c00;"><strong><span style="font-size: 20px;">Set Up Backup Kitchen Printers After Being Offline</span></strong></span></h2>
+<p><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;">Note: </span>If you already have printers set up for your prep stations, you do not need to complete this section. If an outage were to happen, orders would automatically print from your printers instead of displaying on your KDS screen.</p>
+<p> </p>
+<ol><li>Kitchen printers should be installed and initially configured for normal operation already. If they are not, take a look at this Toast Central article, <a href="https://central.toasttab.com/s/article/TP200-Toast-Printer-Troubleshooting-and-FAQs" target="_blank">Get Help With the Toast Receipt Printer TP200</a>.</li><li>Next, in Toast Web, navigate to the <em><strong>Kitchen</strong></em> &gt; <em><strong>Kitchen stations</strong></em> &gt; <em><strong>Prep stations</strong></em>.</li><li>For each prep station, choose the printer under the <strong>Ticket Printer</strong> column. These will be your backup printers during Offline Mode.<br/><br/><img alt="Ticket Printer column on prep station configuration page" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BhZV&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fFTL" style="width: 403.969px;height: 239px;"/><div class="image-description">📷 Image: Ticket Printer column on prep station configuration page</div><br/><br/></li><li>You may also wish to address the <strong>Always Print Tickets</strong> column. When the box is checked, this prep station will always print tickets, even if you have a KDS. If the box is not checked, the printer will only print tickets in Offline Mode.</li><li><em><strong>Save</strong></em> and <em><strong>publish</strong></em> your changes.</li></ol>
+<p><br/><br/> </p>
+<h2><a id="diningoptions" name="diningoptions"></a><strong><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 20px;">Configure Custom Dining Options</span></span></strong></h2>
+<p>Toast provides you with the flexibility to configure custom dining options and adjust how they behave and what customer information they collect on your Toast device. This option can come in handy in Offline Mode, as you have the ability to collect customer contact information you may need in the event of a service disruption. For example, you can configure a new dining option called, <strong><em>Dine In - Offline Mode,</em></strong> and choose the <strong>Delivery</strong> behavior (to collect name and phone number) or the <strong>Takeout</strong> behavior (to collect name, phone number, and address). Then, you can choose this dining option when your restaurant is in Offline Mode to obtain customer information and contact them in the event that their credit card denies the payment when the system comes back online. To learn more, see <a href="https://central.toasttab.com/s/article/Dining-Options-1492794310377" target="_blank">Set Up Custom Dining Options</a>.</p>
+<p><br/></p>
+<p> </p>
+<h2><a id="checklist" name="checklist"></a><strong><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 20px;">Print This Checklist</span></span></strong></h2>
+<p>Print out this checklist: <a href="https://central.toasttab.com/s/article/Offline-Mode-Procedures-and-Checklist" target="_blank">Outages and Disruptions: Procedures and Checklist</a>, for quick access to directions and troubleshooting in Offline Mode. This will be a key resource you can use during an instance of Offline Mode, so be sure to keep it handy for management and staff alike.</p>
+<p><br/></p>
+<p> </p>
+<h2><a id="additional_resources" name="additional_resources"></a><strong><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 20px;">Additional Resources</span></span></strong></h2>
+<ul><li><a href="https://central.toasttab.com/s/article/Offline-Mode-Training-Guide" target="_blank">Outages and Disruptions: Training Guide</a></li><li><a href="https://central.toasttab.com/s/article/Offline-Mode-Overview-1492794307880" target="_blank">Outages and Disruptions: Use Toast During a Service Disruption</a></li><li><a href="https://central.toasttab.com/s/article/Offline-Mode-Procedures-and-Checklist" target="_blank">Outages and Disruptions: Procedures &amp; Checklist</a></li><li><a href="https://central.toasttab.com/s/article/Offline-Mode-Recovery-and-Coming-Back-Online" target="_blank">Outages and Disruptions: Recover and Get Back Online</a></li><li><a href="https://central.toasttab.com/s/article/Online-Ordering-During-Offline-Mode" target="_blank">Outages and Disruptions: Online Ordering During &amp; After a Service Disruption</a></li><li><a href="https://central.toasttab.com/s/article/Toast-Delivery-Services-During-Offline-Mode" target="_blank">Outages and Disruptions: Toast Delivery Services During and After an Outage</a></li><li><a href="https://central.toasttab.com/s/article/DoorDash-Integration-During-Offline-Mode" target="_blank">Outages and Disruptions: DoorDash Integration During and After a Service Disruption</a></li><li><a href="https://central.toasttab.com/s/article/Uber-Eats-Integration-During-Offline-Mode" target="_blank">Outages and Disruptions: Uber Eats Integration During and After a Service Disruption</a></li><li><a href="https://central.toasttab.com/s/article/Order-Pay-During-Offline-Mode" target="_blank">Outages and Disruptions: Mobile Dining Solutions During and After a Service Disruption</a></li></ul>
+<p><br/></p>
+<div id="" style="left: 60px;top: 822.109px;"> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

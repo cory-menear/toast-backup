@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Set Up Your Meraki Router - Hardware - Hardware</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Set-Up-Your-Meraki-Router" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Follow the steps in this article to set up your Meraki router."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Set-Up-Your-Meraki-Router English en_US United-States Canada Ireland United-Kingdom Hardware All All-Hardware All-Hardware-Networking-Equipment All-Hardware-Networking-Equipment-Routers Configuration LED-display router Cisco-Meraki restaurant opening existing solid-white internet-connectivity service-provider cable-modem changes-colors Wireless-Access needs-troubleshooting automatically-turn networking-equipment
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Hardware
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Set Up Your Meraki Router</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Follow the steps in this article to set up your Meraki router.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="width: 100%;background-color: #fce8e5;">The steps below are intended for Meraki router users.  If you are a Toast Router user, please see <a href="https://central.toasttab.com/s/article/Set-Up-Your-Toast-Router" target="_blank">Set Up Your Toast Router</a>.</td></tr></tbody></table>
+<p> </p>
+<p><a id="Top" target="_blank"></a><span style="font-size: 18px;"><span style="color: #ff4c00;">In this Article:</span></span></p>
+<ul><li><a href="#before_you_get_started" target="_self">Site Readiness</a></li><li><a href="#meraki_router_details" target="_self">Meraki Router Details</a></li><li><a href="#install_meraki_router" target="_self">Installation Steps</a></li><li><a href="#additional_resources" target="_self">Additional Details</a></li></ul>
+<p> </p>
+<h2><span style="color: #ff4c00;"><strong><a id="before_you_get_started" target="_blank"></a>Site Readiness – Before You Get Started with Your Meraki Router</strong></span></h2>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="width: 99%;background-color: #fce8e5;">Before you get started with setting up your Toast router, review the <a href="https://central.toasttab.com/s/article/Site-Readiness-Guide" target="_blank">Networking &amp; Devices Site Readiness Guide</a>.</td></tr></tbody></table>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> Restaurants are required to purchase new networking equipment when establishing a new Toast account. This could be a new restaurant opening, an existing restaurant that is new to Toast, or an existing Toast restaurant that is adding a new location.</p>
+<p> </p>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="width: 99%;background-color: #fce8e5;">Toast does not support repurposing, reusing, or transferring network equipment between previous Toast locations.</td></tr></tbody></table>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><span style="color: #ff4c00;"><strong><a id="meraki_router_details" target="_blank"></a>Meraki Router Details</strong></span></h2>
+<p>The front side of your Meraki has an LED display that indicates the router's operational status, and the back has five Ethernet ports.</p>
+<p>Below are examples of what your Meraki router devices might look like.</p>
+<p> </p>
+<table border="1" style="width: 100%;"><tbody><tr><td colspan="2" rowspan="1" style="width: 100.068%;text-align: center;background-color: #fce8e5;"><strong>Toast-Provided Cisco Meraki Routers</strong></td></tr><tr><td colspan="1" rowspan="1" style="width: 50.0338%;">Meraki Z3 Router</td><td colspan="1" rowspan="1" style="width: 50.0338%;"><img alt=" Meraki Z3 Router" height="148" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anha&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000HfwPf" style="display: block;margin-left: auto;margin-right: auto;" width="477"/><div class="image-description">📷 Image: Meraki Z3 Router</div></td></tr><tr><td colspan="1" rowspan="1" style="width: 50.0338%;background-color: #f7f7f7;">Meraki MX64* and MX67 Router</td><td colspan="1" rowspan="1" style="width: 50.0338%;background-color: #f7f7f7;"><img alt="Meraki MX64* and MX67 Router" height="150" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anha&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hg4oc" style="display: block;margin-left: auto;margin-right: auto;" width="520"/><div class="image-description">📷 Image: Meraki MX64* and MX67 Router</div></td></tr><tr><td colspan="1" rowspan="1" style="width: 50.0338%;">Meraki MX84* and MX85 Router</td><td colspan="1" rowspan="1" style="width: 50.0338%;text-align: center;"><img alt="Meraki MX84* and MX85 Router" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anha&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hg5zB"/><div class="image-description">📷 Image: Meraki MX84* and MX85 Router</div></td></tr><tr><td colspan="1" rowspan="1" style="width: 50.0338%;background-color: #f7f7f7;">Meraki MX95 Router </td><td colspan="1" rowspan="1" style="width: 50.0338%;text-align: center;background-color: #f7f7f7;"><img alt="Meraki MX95 Router " height="121" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anha&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hg6Gv" width="568"/><div class="image-description">📷 Image: Meraki MX95 Router</div></td></tr></tbody></table>
+<ul></ul>
+<p> </p>
+<p><span style="color: #ff4c00;"><span style="color: #000000;">*</span>Note:</span> Meraki MX64 and MX84 have since been replaced with their direct replacement.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><span style="color: #ff4c00;"><strong><a id="install_meraki_router" target="_blank"></a>Meraki Router Installation Steps</strong></span></h2>
+<ol><li>Using the Ethernet cable provided, you can connect one end into an open port on your cable modem (the box provided by your internet service provider) and the other end into the <strong>Internet</strong> port of the Meraki router.</li><li>Plug in the Cisco Meraki router's power adapter, included in the box, into an outlet. The devices will automatically turn on when power is connected. The LED display will be solid orange as there is no internet connectivity currently. After about 30 seconds, the LED display should change colors as it tries to establish internet connectivity through the cable modem.</li><li>Once the LED display turns into a solid white, the Meraki router will have established internet connectivity through the cable modem. The Meraki router usually takes a few minutes to connect to the internet, but sometimes, it can take up to an hour. The light on your Meraki might also change colors during this time.</li><li>Once the router is connected to the internet, a solid white light will appear on the LED display. If the router changes colors or blinks white, it's still trying to connect. If the router displays a solid orange light, there are connectivity issues, and the connection needs troubleshooting. Toast recommends calling your internet service provider and verifying that you have the correct information for adding a new device. If the Meraki doesn't connect immediately, something may need to be configured on the internet service provider's side.<br/><br/><table border="1" style="width: 100%;"><tbody><tr><td colspan="2" rowspan="1" style="width: 100.068%;text-align: center;background-color: #fce8e5;"><strong>Toast-Provided Cisco Meraki Routers</strong></td></tr><tr><td colspan="1" rowspan="1" style="width: 50.0338%;">Meraki Z3 Router</td><td colspan="1" rowspan="1" style="width: 50.0338%;"><img alt=" Meraki Z3 Router" height="148" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anha&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000HfwPf" style="display: block;margin-left: auto;margin-right: auto;" width="477"/><div class="image-description">📷 Image: Meraki Z3 Router</div></td></tr><tr><td colspan="1" rowspan="1" style="width: 50.0338%;background-color: #f7f7f7;">Meraki MX64* and MX67 Router</td><td colspan="1" rowspan="1" style="width: 50.0338%;background-color: #f7f7f7;"><img alt="Meraki MX64* and MX67 Router" height="150" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anha&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hg4oc" style="display: block;margin-left: auto;margin-right: auto;" width="520"/><div class="image-description">📷 Image: Meraki MX64* and MX67 Router</div></td></tr><tr><td colspan="1" rowspan="1" style="width: 50.0338%;">Meraki MX84* and MX85 Router</td><td colspan="1" rowspan="1" style="width: 50.0338%;text-align: center;"><img alt="Meraki MX84* and MX85 Router" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anha&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hg5zB"/><div class="image-description">📷 Image: Meraki MX84* and MX85 Router</div></td></tr><tr><td colspan="1" rowspan="1" style="width: 50.0338%;background-color: #f7f7f7;">Meraki MX95 Router </td><td colspan="1" rowspan="1" style="width: 50.0338%;text-align: center;background-color: #f7f7f7;"><img alt="Meraki MX95 Router " height="121" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anha&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hg6Gv" width="568"/><div class="image-description">📷 Image: Meraki MX95 Router</div></td></tr></tbody></table>
+<br/><br/></li><li>Once the router is displaying the solid white light, connect all Ethernet lines (Cat5e or Cat6 cables) that run to the Toast devices into the <strong>LAN</strong> ports of the Meraki router. If you only have one Wireless Access Point (WAP), then you won't need to use the PoE (power over Ethernet) injector and you'll be able to connect it directly to the 5th port on the Meraki directly.</li></ol>
+<p> </p>
+<p>Lastly, if you have more than four lines that need to connect to the router, utilize one of the switches provided in your Toast hardware order. You can connect the switch to one of the <strong>LAN</strong> ports and connect the remaining Ethernet cables to the switch. If you have more than one WAP, then you will need to use the <strong>PoE</strong> and connect it to the switch instead.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><span style="color: #ff4c00;"><strong><a id="additional_resources" target="_blank"></a>Additional Resources</strong></span></h2>
+<ul><li><a href="https://central.toasttab.com/s/article/Site-Readiness-Guide" target="_blank">Networking &amp; Device Site Readiness Guide</a></li><li><a href="https://central.toasttab.com/s/article/Setting-Up-Your-Network-Meraki-Router" target="_blank">Set Up Your Toast Network</a></li><li><a href="https://central.toasttab.com/s/article/Toast-Networking-Glossary" target="_blank">Toast Networking Glossary</a></li></ul>
+<p> </p>
+<p></p>
+<p> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

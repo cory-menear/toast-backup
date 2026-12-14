@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Use Toast Tables - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Using-Toast-Tables-Waitlist" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="In this article, restaurant hosts can learn how to get the most from using Toast Tables with both Waitlist and Reservations, as well as the guest experience."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Using-Toast-Tables-Waitlist English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Service-Management All-POS---Location-Operations-Service-Management-Toast-Tables Configuration User-Guide service-areas reservations restaurants assignments parties selecting app guests views floor-plan Send-Notification cover-counts employee-permissions availability Guestbook-Tags pre-assign
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Use Toast Tables</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> In this article, restaurant hosts can learn how to get the most from using Toast Tables with both Waitlist and Reservations, as well as the guest experience.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p>Before using Toast Tables, you'll need to download the Toast Tables app on your iOS or Android tablet (<a href="https://toast.lightning.force.com/articles/Knowledge/Toast-Tables-Device-Compatibility" target="_blank">Device Compatibility</a>). <a href="https://central.toasttab.com/s/article/Getting-Started-Toast-Waitlist" target="_blank">Use this article</a> to make sure you are set up in Toast Web. Then, watch the video below or read the following steps to begin using Toast Tables. <br/><br/><br/><a id="ToC" name="ToC"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li>
+<div><a href="#login">Log In to the Toast Tables App</a></div>
+</li><li>
+<div><a href="#using_waitlist">Use Toast Tables - Waitlist</a></div>
+<ul><li>
+<div><a href="#seating_walkin">Seat a Walk-in</a></div>
+</li><li>
+<div><a href="#adding_party">Add a Party to the Waitlist</a></div>
+</li><li>
+<div><a href="#notifying">Notify a Guest</a></div>
+</li><li>
+<div><a href="#pre-assigning">Pre-assign Tables to the Waitlist</a></div>
+</li></ul>
+</li><li>
+<div><a href="#reservations">Use Toast Tables - Reservations</a></div>
+<ul><li>
+<div><a href="#addingres2">Add a Reservation</a></div>
+</li><li>
+<div><a href="#viewingreservation">View Upcoming Reservations</a></div>
+</li><li>
+<div><a href="#notifyguestreservations">Notify a Guest</a></div>
+</li><li>
+<div><a href="#editingreservation">Edit a Reservation</a></div>
+</li><li>
+<div><a href="#managingreservation">Manage Conflicting Reservations</a></div>
+</li><li>
+<div><a href="#flowcontrol">Flow Control For Hosts</a></div>
+</li><li>
+<div><a href="#flowview" target="_self">Flow View</a></div>
+</li></ul>
+</li><li>
+<div><a href="#changing_party_size">Change a Party Status</a></div>
+</li><li>
+<div><a href="#server_activity">Server Management </a></div>
+<ul><li>
+<div><a href="#managing_roster">Manage Your Server Roster</a></div>
+</li><li>
+<div><a href="#assigning_tables">Assign Tables to Servers</a></div>
+</li><li>
+<div><a href="#viewing_server">View Server Rotation and Cover Counts</a></div>
+</li><li>
+<div><a href="#bestpractices">Best Practices for Managing Server Activity</a></div>
+</li></ul>
+</li><li>
+<div><a href="#seatingtablemanagement">Booking and Table Management</a></div>
+<ul><li>
+<div><a href="#bookinghistory">Booking History</a></div>
+</li><li>
+<div><a href="#seating">Seat a Party</a></div>
+</li><li>
+<div><a href="#table_colors_statuses">Table Colors and Statuses</a></div>
+<ul><li>
+<div><a href="#changing_table_statuses">Change Tables Statuses</a></div>
+</li></ul>
+</li><li>
+<div><a href="#selecting_unavailable">Select Unavailable Times</a></div>
+</li><li>
+<div><a href="#orderingcoursing">Order Status and Coursing</a></div>
+</li><li>
+<div><a href="#party_info">Party Information and Icons</a></div>
+</li><li>
+<div><a href="#unseating_party">Move, Edit, or Add Tables</a></div>
+</li></ul>
+</li><li>
+<div><a href="#guestNEW">Additional Resources</a><a href="#ToC"></a><br/><br/></div>
+</li></ul>
+<h2><a id="login" name="login"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Log In to the Toast Tables App</span></span></strong><br/><br/></h2>
+<p>Follow these instructions to log in to Toast Tables:<br/> </p>
+<ol><li>
+<div>Open the Toast Tables app and select <em><strong>Login.</strong></em></div>
+</li><li>
+<div>Enter your Toast Web credentials.</div>
+</li><li>
+<div>Choose the location. You may see multiple locations if you are an employee at multiple Toast restaurants. You may switch locations at any time by navigating to the bottom right-hand corner of the app to <em><strong>More </strong></em>&gt;<em><strong> Switch restaurant.</strong></em></div>
+</li><li>
+<div>If you encounter any issues with logging in, it's likely due to you not having the correct employee permissions. Please have your manager check and update your permissions if necessary. To learn how to ensure you/your employee has the correct permissions enabled to use Toast Tables, check out the <strong>Employee Permissions</strong> section of this Toast Central article, <a href="https://central.toasttab.com/s/article/Getting-Started-Toast-Waitlist#Employee_permissions" target="_blank">Get Started with Toast Tables</a>.</div>
+</li></ol>
+<p>You will be prompted to log in to the app again at least every 30 days.</p>
+<p><br/>Once you're logged in to the Toast Tables app, you'll see five different tabs: <strong>Home</strong>, <strong>Schedule, Servers, Guests</strong>, and <strong>More</strong>. You will also see a feed to keep you informed in real-time about new features and improvements to Toast Tables directly within your host app. <br/><br/>For the waitlist, most hosts will spend their shift in the Home tab and the Servers tab (where you can configure which servers are assigned to each table). The Schedule tab and Guests tab are used to manage reservations. The More tab helps you do things like sign out, send feedback, and switch restaurants. <br/> </p>
+<div><br/> </div>
+<p>To assign a server to a table, highlight the desired server and select the table(s) that you would like to assign to them. Their color and initials will now appear on the table(s) and the tables will be highlighted. Select the table again to unassign the server.  <br/><br/>Check the box to <em><strong>Select all tables in service area</strong></em> to easily assign all tables in the given service area to this server. You may also choose to <em><strong>Clear [Server]’s tables</strong></em> to easily clear all tables in every service area for that server.<br/><br/><a href="#ToC">Back to top</a><br/> </p>
+<h2><a id="using_waitlist" name="using_waitlist"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Use Toast Tables - Waitlist</span></span></strong></h2>
+<h3><a id="seating_walkin" name="seating_walkin"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Seat a Walk-in</span></span></h3>
+<p>If you have open tables available for a party, you don’t necessarily have to add them to the waitlist. However, you likely will want to seat a walk-in party without having to add them to the waitlist first in order to (1) keep your table statuses up to date with our POS integration, and (2) keep total server cover counts accurate. <br/> </p>
+<div><br/> </div>
+<p>Follow these instructions to seat a walk-in:<br/> </p>
+<ol><li>From the <strong>Home </strong>tab, select the table where you are going to seat them and select <strong><em>Seat Walk in</em></strong>.<br/><br/><img alt="Under Table Seat Walk in button is highlighted" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fSTj" style="width: 279px;height: 184px;"/><div class="image-description">📷 Image: Under Table Seat Walk in button is highlighted</div><br/><br/></li><li>You can add the guest’s name, phone, etc., but this is not required. Simply enter the party size and seat the party. If no name is entered, the party will be named "Walk in".</li><li>The table will be marked as <strong>in-use,</strong> and a turn-time countdown will begin. The table will change color based on its status (more on table status <a href="#table_colors_statuses">later</a>). <span style="color: #ff4c00;">Note: </span>If you need to seat a walk-in party at multiple tables, choose <strong><em>Select</em></strong> at the bottom right-hand corner and then select the tables you want to seat).</li><li>Select <em><strong>Seat Walk in</strong></em> on the bottom right bar.</li></ol>
+<p> </p>
+<p>Congrats! You've seated a walk-in.</p>
+<p> </p>
+<p><a href="#ToC">Back to top</a><br/> </p>
+<h3><a id="adding_party" name="adding_party"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Add a Party to the Waitlist</span></span></h3>
+<p>If you begin to fill up and have a wait, you may want to start adding a new party to the waitlist. Follow these instructions to do so:<br/> </p>
+<ol><li>
+<div>Select the party size and select<em><strong> Add to Waitlist. </strong></em></div>
+</li><li>
+<div>Confirm the party size.</div>
+</li><li>
+<div>If the party requests a particular service area (e.g. patio) select it or leave it blank, which will show as <strong>First Available.</strong></div>
+</li><li>
+<div>Select the quote time (<span style="color: #ff4c00;">Note:</span> We provide hosts with an estimate based on booking settings in Toast Web. To learn more, see <a href="https://central.toasttab.com/s/article/Getting-Started-Toast-Waitlist#booking_settings" target="_blank">Get Started with Toast Tables</a>).</div>
+</li><li>
+<div><em>(Optional)</em> Choose <strong>VIP status</strong> if applicable. Choosing <strong>VIP</strong> will show a blue check next to their name.  </div>
+</li><li>
+<div><em>(Optional)</em> Enter the <strong>First</strong> and <strong>Last</strong> name. If nothing is entered, the table will be named <strong>Walk-in</strong>.</div>
+</li><li>
+<div><em>(Optional)</em> Enter the guest’s mobile phone number for SMS notifications and to identify repeat guests.</div>
+</li><li>
+<div><em>(Optional)</em> Add any <strong>Internal Notes by Guest </strong>such as guest preferences, allergies, service area preferences, favorite wine order, etc. These will be connected to the guest for future visits and are visible internally to your restaurant only. </div>
+</li><li><em>(Optional) </em>Add any <strong>Internal Notes by Visit</strong> for notes visible to your restaurant only that are specific to this visit, but not necessary to keep on the guest's profile. </li><li>
+<div><em>(Optional)</em> Add any <strong>Special Requests </strong>for this particular visit. This could be a note for a special celebration or a request for a high chair or booster seat. This will be visible to the guest. </div>
+</li><li>
+<div>Select <strong><em>Add</em></strong>. </div>
+</li></ol>
+<p> </p>
+<p>Congrats! You've officially added a party to the waitlist.<br/><br/>Once added to the waitlist, a countdown timer will start based on the quoted time for that party. If more time has passed than the quoted time, the timer will turn <strong><span style="color: #cc0033;">red</span></strong>.  When there are less than five minutes remaining until the quoted wait time is complete, the timer will turn <strong>yellow</strong>. If a phone number was provided, the guest will receive a confirmation SMS.<br/><br/><br/><br/><span style="color: #ff4c00;">New!</span> <strong>Live Wait Duration:</strong> You’ll now see a live preview of guests’ online wait time when adding them to the waitlist or looking at a waitlist booking’s details. This reflects the time range the guest sees via the link texted to them when they join the waitlist.<br/> </p>
+<p style="margin-left: 40px;"><img alt="Toast Tables live wait duration feature." src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Nysr" style="width: 471px;height: 125px;"/><div class="image-description">📷 Image: Toast Tables live wait duration feature.</div></p>
+<p><br/>Now, let's learn how to notify a guest that their table is ready.</p>
+<p><br/><a href="#ToC">Back to top</a><br/> </p>
+<h3><a id="notifying" name="notifying"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Notify a Guest for Toast Tables</span></span></h3>
+<p>To notify a guest that their table is ready:</p>
+<ol><li>Select the <em><strong>Waiting</strong></em> button next to the guest’s name on the left side of the screen and then select <strong><em>Send Notification</em></strong>. Some restaurants choose to send the notification a few minutes before the table is ready to give the guest time to return to the host stand. <br/><br/><img alt="Under Waiting button Send Notification is highlighted" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NZ8t" style="width: 380px;height: 323px;"/><div class="image-description">📷 Image: Under Waiting button Send Notification is highlighted</div><br/><br/><ol><li><span style="color: #ff4c00;">Note:</span> If the guest didn't provide a phone number, the host will be unable to select <em><strong>Send Notification</strong>,</em> and this option will be grayed out.</li></ol>
+</li><li>The status of the waitlist party will now be displayed as <strong>Notified</strong>, and a timer will count down based on how long ago they were notified.</li><li>An SMS message will be sent to the phone number added when the guest was added to the waitlist, based on your configured <strong>Waitlist Notify SMS</strong> language. This will only happen if the guest has provided their phone number to the host. </li></ol>
+<p> </p>
+<p><a href="#ToC">Back to top</a><br/> </p>
+<h3><a id="pre-assigning" name="pre-assigning"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Pre-assign Tables to the Waitlist</span></span></h3>
+<p>In order to better manage your flow of tables, you may choose to pre-assign a table to a waitlist party before they arrive, while that table is still in use. <br/> </p>
+<ol><li>
+<div>Find the party you wish to pre-assign to a table that will be ready soon and click on the party name.</div>
+</li><li>
+<div>Select <strong><em>Assign Table</em></strong>. </div>
+</li><li>
+<div>You may now choose a table for the Waitlist party and select <strong><em>Assign</em></strong>. You may also select multiple tables to create a combination table if needed. </div>
+</li></ol>
+<p> </p>
+<p>The Service Area and table number(s) are now shown below the guest name. You are now ready to mark a party as arrived (if needed), and seat the party once they arrive.<br/> </p>
+<p><br/> </p>
+<p><a href="#ToC">Back to top</a><br/> </p>
+<h2><a id="reservations" name="reservations"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Use Toast Tables - Reservations</span></span></strong></h2>
+<h3><img alt="image" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000088zAj"/><div class="image-description">📷 Image: image</div><a id="addingres2" name="addingres2"></a><span style="font-size: 12.499999999999998pt;font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ff4c00;"><span style="background-color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;"><span style="font-size: 18px;">Add a Reservation</span></span></span></span></span></span></span></span></h3>
+<p>It's important to note that, generally speaking, there are four ways to make a reservation with Toast Tables:<br/><br/><span style="color: #ff4c00;">Note: </span>When a reservation is created for a guest or by a guest, a Guestbook profile is created with any included notes. Any notes or tags will be added to the guest's profile for staff to identify guest attributes and create targeted marketing campaigns. For more information, see the <strong>Guestbook Tags</strong> section of <a href="https://central.toasttab.com/s/article/Access-Your-Guest-Data-with-the-Guest-Report" target="_blank">Access Your Guest Data with Guestbook</a>.</p>
+<p> </p>
+<ul><li>
+<div>Add a reservation as a host in the Toast Tables app (<a href="#addingreservation">see below</a> for more).</div>
+</li><li>
+<div>Create a reservation as a guest through your restaurant's website (see <a href="https://central.toasttab.com/s/article/Toast-Tables-The-Guest-Experience" target="_blank">Toast Tables: the Guest Experience</a>).</div>
+</li><li>
+<div>Create a reservation as a guest through Google/Reserve with Google (see <a href="https://central.toasttab.com/s/article/Getting-Started-Toast-Waitlist#settingupreservewithgoogle" target="_blank">Get Started: Toast Tables - Set Up Reserve with Google</a>).</div>
+</li><li>
+<div>Create a reservation as a manager in Toast Web in the Overview tab (see <a href="https://central.toasttab.com/s/article/Getting-Started-Toast-Waitlist#overview_tab" target="_blank">Get Started: Toast Tables - Overview Tab</a>).</div>
+</li></ul>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> In any case, when a guest is booking a reservation, they can <strong>not</strong> choose their table. Only the host or manager can choose a table.<br/><br/><a href="#ToC">Back to top</a><br/> </p>
+<h3><a id="addingreservation" name="addingreservation"></a><span style="font-size: 12.499999999999998pt;font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ff4c00;"><span style="background-color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;"><span style="font-size: 18px;">Add a Reservation as a Host</span></span></span></span></span></span></span></span></h3>
+<ol><li>On the Home page, under the <strong>Reservation</strong> tab, select the <em><strong>+ Add new reservation </strong></em>button.<span style="font-size: 16px;"><br/><br/><img alt="Under Reservation tab Add new reservation button is highlighted" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000079mb1" style="width: 265px;height: 62px;"/><div class="image-description">📷 Image: Under Reservation tab Add new reservation button is highlighted</div><br/><br/></span></li><li>Select a day from the calendar and party size. Based on your configurations in Toast Web, the app will show available times and tables that would accommodate that party size. To learn more about the configurations that affect availability, see <a href="https://central.toasttab.com/s/article/Getting-Started-Toast-Waitlist" target="_blank">Get Started with Toast Tables</a>.</li><li>Select a <strong>Service area </strong>to filter your tables in a particular service area.</li><li>You can then select a table to add the reservation or leave it as the recommended table. If you'd like to visually see your floor plan as you choose a table, select <em><strong>Advanced Table Selection.</strong></em></li><li>Then, you'll add the guest details as well any optional special requests they have or the occasion they are celebrating (e.g., Birthday) under <strong>Additional Notes</strong>, as shown below.<br/><br/><span style="font-size: 16px;"><img alt="In  Guest Information screen Edit Guest is highlighted" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000079mbk" style="width: 372px;height: 302px;"/><div class="image-description">📷 Image: In  Guest Information screen Edit Guest is highlighted</div></span></li></ol>
+<p><br/><span style="color: #ff4c00;">Note: </span>If this is an existing guest with a Toast account, hosts/managers may need to choose from a list of results, as multiple guests may be associated with the same phone number. Hosts and managers will not be able to edit guest information.<br/> </p>
+<p style="margin-left: 40px;"><img alt="Multiple guests associated with the same phone number Created Reservation is greyed out" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NCZD" style="width: 476px;height: 343px;"/><div class="image-description">📷 Image: Multiple guests associated with the same phone number Created Reservation is greyed out</div></p>
+<p> </p>
+<p><a href="#ToC">Back to top</a><br/> </p>
+<h3><a id="viewingreservation" name="viewingreservation"></a><span style="font-size: 12.499999999999998pt;font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ff4c00;"><span style="background-color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;"><span style="font-size: 18px;">View Upcoming Reservations for Toast Tables</span></span></span></span></span></span></span></span></h3>
+<p>You can view upcoming Toast Tables reservations directly in the Toast Tables app. Upcoming reservations are not visible on the Toast app on a POS terminal or handheld device, and you cannot download the Toast Tables app on your POS device. <br/><br/>Your reservations are initially sorted by <strong>Next Up</strong> for the current day. You can change the sorting by when reservations were added, by ascending/descending party size, or even by the status of the reservation. You can also search for guests by name, email, or phone number. <br/><br/>You can view future reservations by selecting <em><strong>Today</strong></em> which brings up a calendar to view reservations in the future.<br/> </p>
+<p><br/> </p>
+<p>Upcoming reservations will show the source of the reservation (e.g. Booked via Google, Online Reservations, Online Waitlist), and any special requests, as well as an icon indicating if the guest is a VIP, repeat guest, or if they are celebrating an occasion. <br/> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><img alt='Example of reservation that says "Booked via Google" at the top' src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000079mfh" style="width: 350px;height: 81px;"/><div class="image-description">📷 Image: Example of reservation that says "Booked via Google" at the top</div></span><br/> </p>
+<p>When viewing your floor plan for the day's service, you will see the next reservation time listed on each table that has an upcoming reservation. To view all upcoming reservations assigned to that table through <strong>Table View </strong>(the default view), select the table and then tap on the time for more guest details. You can also toggle between your normal table layout view, which shows the table number and server initials, and reservation view to quickly view the next three reservations due on a table.<br/><br/>As reservation parties arrive, you can manage their status. <a href="#changing_party_size">Check out this section to learn how.</a><br/><br/><a href="#ToC">Back to top</a><br/> </p>
+<h3><a id="notifyguestreservations" name="notifyguestreservations"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Notify a Guest</span></span></h3>
+<p>You can now send table-ready SMS notifications to guests with reservations, the same as they can with guests on the Waitlist. Simply make sure this is enabled under <strong>SMS settings</strong> within Toast Tables settings. You can learn how to enable this setting in <a href="https://central.toasttab.com/s/article/Toast-Tables-The-Guest-Experience#twoway" target="_blank">Toast Tables: The Guest Experience.</a></p>
+<p> </p>
+<p><a href="#ToC">Back to top</a></p>
+<p><br/><br/><a id="editingreservation" name="editingreservation"></a><span style="font-size: 12.499999999999998pt;font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ff4c00;"><span style="background-color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;"><span style="font-size: 18px;">Edit a Reservation </span></span></span></span></span></span></span></span></p>
+<p>If you need to make a change to an existing reservation, select the name of the reservation you would like to change and select <em><strong>Edit Reservation Details</strong></em>. Here you can change the party size, time, date, or table assignment. <br/><br/>Changing the party size or time may alter availability depending on the number of reservations you have for that day. You can override availability recommendations by selecting <em><strong>View Unavailable</strong></em> (though this may create reservation conflicts).<br/><br/>Currently, guests who book online or through Reserve With Google are unable to edit a reservation on their own. They need to cancel and rebook to check availability for their change. <br/><br/>To move a reservation from one table to another in a different service area, long press on the reservation you are trying to move, select <em><strong>Move Service Area</strong></em>, and it will provide options and times available for other service areas. The reservation will automatically move to the recommended table in that service area. If you choose, you can drag and drop it to another table inside that service area.<br/><br/><span style="color: #ff4c00;">Note:</span> To reduce user error when moving bookings between tables, the time slot is visible, but dimmed.</p>
+<p> </p>
+<p><img alt="moving bookings between tables with Time slot visible" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008gXgm" style="width: 568px;height: 381px;"/><div class="image-description">📷 Image: moving bookings between tables with Time slot visible</div><br/> </p>
+<p>The <strong>Change Table</strong> button lets you easily update a table assignment using the table view without selecting <strong>Edit Reservation Details</strong>.</p>
+<p> </p>
+<p><img alt="Under Edit Reservation Details Change table button is highlighted" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008gXFX" style="width: 249px;height: 247px;"/><div class="image-description">📷 Image: Under Edit Reservation Details Change table button is highlighted</div><br/> </p>
+<p>This will pull up <strong>Table Assignment</strong> view, which also shows upcoming reservations.</p>
+<p> </p>
+<p><img alt="example of Table Assignment View with upcoming reservations" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008gXHN" style="width: 474px;height: 304px;"/><div class="image-description">📷 Image: example of Table Assignment View with upcoming reservations</div><br/> </p>
+<p><a href="#ToC">Back to top</a><br/> </p>
+<p><a id="managingreservation" name="managingreservation"></a><span style="font-size: 12.499999999999998pt;font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ff4c00;"><span style="background-color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;"><span style="font-size: 18px;">Manage Conflicting Reservations</span></span></span></span></span></span></span></span></p>
+<p>When one reservation is projected to overlap with another reservation, both reservations will turn <span style="color: #c0392b;"><strong>red</strong></span>. Toast recommends viewing the reservation in <strong>Timeline view</strong> to see the conflicts. Then, you can either:<br/> </p>
+<ul><li>Move the party to a different table or reset expectations with your guests that they need to either wait longer for the current reservation to finish, or</li><li>Let a party know they will have less time than the standard turn time for that party size.</li></ul>
+<p> </p>
+<p><a href="#ToC">Back to top</a><br/><br/></p>
+<p><a id="flowcontrol" name="flowcontrol"></a><span style="font-size: 12.499999999999998pt;font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ff4c00;"><span style="background-color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;"><span style="font-size: 18px;">Flow Control for Hosts</span></span></span></span></span></span></span></span> </p>
+<p>If a host has a maximum cover count set per 15 minutes in their Flow Control settings (see <a href="https://central.toasttab.com/s/article/Getting-Started-Toast-Waitlist#flow_control" target="_blank">Get Started with Toast Tables</a> to learn more) you'll see how many covers are currently booked for a given time slot. You'll receive a warning if selecting the time slot for the reservation you are booking will overbook and put you over the threshold that your max covers allowed, as shown below.<br/> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><img alt="example of flow control on Toast Tables app" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000079mmT" style="width: 568px;height: 381px;"/><div class="image-description">📷 Image: example of flow control on Toast Tables app</div></span><br/> </p>
+<p><a href="#ToC">Back to top</a><br/> </p>
+<p><span style="font-size: 16px;"><a target="_blank"></a> <a id="flowview" target="_blank"></a></span><span style="font-size: 18px;"><span style="font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="color: #ff4c00;"><span style="background-color: #ffffff;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;">Flow View</span></span></span></span></span></span></span></span></p>
+<p>The views most often used in the Toast Tables app are <strong>Table View</strong> (default app view) and <strong>Flow View</strong>. While Table View displays reservations in your floor plan, Flow View plots all reservations in a timeline so it's helpful to see where you can fit new reservations in. Within Flow View, you can view the reservation timeline by table, or by number of covers per reservable increment. <br/><br/><strong>Adding a Reservation from Timeline View</strong><br/> </p>
+<p><br/> </p>
+<p>To create a reservation from the Flow view, select the <em><strong>Timeline</strong></em> button at the bottom of your screen and select the timeline of the table you would like to make a reservation for. Once you tap, a box appears that you can drag to the appropriate turn time for the reservation. Once you have the proper length of time, tap inside the box to fill in the guest information for that reservation.<br/><br/><strong>Adjusting a Reservation from Flow View</strong><br/> </p>
+<p><br/> </p>
+<p>To edit the length of a reservation in Timeline view, long-press the reservation and drag either the start time or end time to the appropriate length.<br/><br/><span style="color: #000000;">You can also add tables, move service areas, and put bookings in the new <strong>Unassigned bench</strong> to find a new spot for them right in the timeline tab, as shown below:</span><br/> </p>
+<p><br/> </p>
+<p>You can drag individual tables within a combo to new tables, making combo table editing easier.</p>
+<p> </p>
+<p>If a table is a combo table, a <strong>blue clip icon </strong>will be displayed next to the guest's name.</p>
+<p> </p>
+<p><img alt="blue clip or thumbtack icon next to guest's name" height="108" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Ha2RJ" width="261"/><div class="image-description">📷 Image: blue clip or thumbtack icon next to guest's name</div></p>
+<p> </p>
+<p>The flow tab also includes a daily summary of your reservation stats for the day that you can expand and view at any time by selecting the carrot next to your total cover count. </p>
+<p><br/><a href="#ToC">Back to top</a></p>
+<p> </p>
+<p><a id="changing_party_size" name="changing_party_size"></a><strong><span style="font-size: 20px;"><span style="color: #ff4c00;">Change a Party's Status</span></span></strong></p>
+<p>Changing a party status is an optional step that works the same for both waitlist and reservations. If you've checked <em><strong>Enable auto-reply</strong></em> in Toast Web, guests will be presented with the option to confirm they are heading back to the restaurant (<em><strong>reply 1</strong></em>) or can remove themselves from the waitlist via SMS (<em><strong>reply 9</strong></em>). For reservations, the same options apply to confirm or cancel.</p>
+<ul style="margin-left: 40px;"><li>If guests reply <em><strong>1</strong></em> to confirm, they will be shown as confirmed.</li><li>If guests reply <em><strong>9</strong></em> to leave the waitlist or cancel their reservation, they will be marked as <strong>canceled</strong> and you can move them to the <strong>History</strong> tab as shown below, or <strong>they will be automatically moved after 15 minutes on the list.<br/><br/></strong><span style="font-size: 16px;"><img alt="Example of reservation that has been cancelled online" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000079mqL" style="width: 374px;height: 107px;"/><div class="image-description">📷 Image: Example of reservation that has been cancelled online</div><br/><br/></span></li><li>If a party has checked in but you're not ready to seat them, you can mark them as <strong>Checked-In. </strong></li><li>If a party arrives after they've been notified and their table is not yet ready, you may choose to mark the table as <strong>Arrived</strong> to denote that they are almost ready to be sat.</li><li>If a guest has let you know they're running late you can mark them as <strong>Late Arrival.</strong></li><li>If a guest wanted to cancel you can mark them as <strong>Cancel</strong> or if they simply never showed you can mark them as a <strong>No show.</strong>  They will be removed from the waitlist and moved to the History tab, where they will be marked with the chosen status.</li><li>If a guest arrives after you marked them as a <strong>No show </strong>or <strong>Cancelled</strong>, and you want to put them back on the waitlist, find their waitlist entry in <strong>History</strong> and move them back to <strong>Waiting</strong> (for <strong>No Show</strong>) or <strong>Created</strong> (for <strong>Cancelled</strong>). <br/> </li></ul>
+<p><br/> </p>
+<p><span style="color: #ff4c00;">Note:</span> Any waitlist parties that are currently seated are marked as <strong>Seated</strong>,<strong> </strong>and completed waitlist entries are marked as <strong>Done</strong> in the <strong>History</strong> tab. <br/><br/><a href="#ToC">Back to top</a><br/> </p>
+<p><strong><a id="server_activity" name="server_activity"><span style="color: #ff4c00;"><span style="font-size: 20px;">Server Management</span></span></a></strong></p>
+<p><a id="managing_roster" name="managing_roster"><span style="color: #ff4c00;"><span style="font-size: 18px;">Manage Your Server Roster</span></span></a></p>
+<p>At the beginning of a shift, the manager or the host may choose to add servers to the roster in order to assign tables to servers within the Toast Tables app. These sections will persist until the next day, and also assign tables to servers in the Toast POS.</p>
+<p><span style="color: #ff4c00;">Note: </span>You can also start new shifts for servers. Starting a new shift will reset their cover and table counts to zero, ensuring equitable distribution for server rotations if a server is working back-to-back shifts.</p>
+<p>To manage your server roster: <br/> </p>
+<ol><li>Navigate to the <strong>Servers </strong>tab.</li><li>Select <em><strong>Add Servers to Roster. </strong></em>The roster is pre-populated with all active employees. If you recently added an employee, the employee roster will sync overnight and may not appear until the next day.</li><li>Select the servers you want to add to the roster by selecting the “<strong>+</strong>” button to the right of their name.</li><li>Select <em><strong>Save</strong></em>. The servers are now added to the roster! You can edit the roster at any time by choosing <em><strong>Edit Server Roster</strong></em> on this screen. <br/> </li></ol>
+<p><br/> </p>
+<p>A server doesn't need to be clocked in to show as an option, but they do need to be added to the roster. </p>
+<p> </p>
+<p>To start a new shift for a server already working (double shift):</p>
+<ol><li>Navigate to the <strong>Servers </strong>tab.</li><li>Select <em><strong>Server Rotation.</strong></em></li><li>Select the desired server.</li><li>Select <em><strong>+ Shift</strong></em> and it will clear their cover and table counts to begin a new shift. Their previous cover and table counts from their earlier shift will be saved.</li></ol>
+<p><br/><a href="#ToC">Back to top</a><br/> </p>
+<p><a id="assigning_tables" name="assigning_tables"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Assign Tables to Servers</span></span></p>
+<p>Once you've assigned servers to the roster in the <strong>Servers </strong>tab<strong>,</strong> you can now assign tables to each server. Table assignments will persist until the next day, and will also assign these tables to servers within the Toast POS. A couple of things to note:<br/> </p>
+<ul><li>Every server has a designated color that is automatically assigned to them so that you can distinguish between each server. You may choose a new color if desired. </li><li>Colors that are already assigned to other servers are denoted by server initials shown within the in-use colors. <br/> </li></ul>
+<p><br/> </p>
+<p>To assign a server to a table, highlight the desired server and tap the table(s) that you would like to assign to them. Their color and initials will now appear on the table(s) and the tables will be highlighted. Tap the table again to unassign the server.  <br/><br/>You may check the box <em><strong>Select all tables in service area</strong></em> to easily assign all tables in the given service area to this server. You can also select <em><strong>Clear [Server]’s tables</strong></em> to easily clear all tables in all service areas for that server.<br/><br/>You can also change a server assigned to a given table right in the app, as shown below:<br/><br/><img alt="change server assignment" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NJEb" style="width: 231px;height: 202px;"/><div class="image-description">📷 Image: change server assignment</div></p>
+<p> </p>
+<p><a href="#ToC">Back to top</a><br/><br/><a id="viewing_server" name="viewing_server"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">View Server Rotation and Cover Counts</span></span><br/>The server rotation lives at the top of the home screen of the Toast Tables app and can be arranged by the following:</p>
+<ul><li><strong>Last sat time</strong></li><li><strong>Current covers</strong></li><li><strong>Total covers</strong></li><li><strong>Current tables </strong>(parties) served</li><li><strong>Total tables</strong> (parties) served</li></ul>
+<p> </p>
+<p>You can feel free to toggle back and forth between different views - these will reflect in the Home tab and in the new Server Rotation area. You can also view your floor plan and table availability by table status color or  server color.<br/><br/><span style="color: #fc4000;">Note: </span>These settings <em><strong>only apply to a single device</strong></em>. If you have multiple devices, you will need to set these settings for each device<br/><br/>We also display a live cover count, which is the number of guests a server is currently seating, and a total cover count which is the total number of guests for the whole day, and the number of total tables assigned to this server.<br/><br/><a href="#ToC">Back to top</a><br/> </p>
+<p><a id="bestpractices" name="bestpractices"></a><span style="color: #ff4c00;"><span style="font-size: 18px;"><span style="font-variant: normal;white-space: pre-wrap;"><span style="font-family: Arial;"><span style="font-weight: 400;"><span style="font-style: normal;"><span style="text-decoration: none;">Best Practices for Managing Server Activity</span></span></span></span></span></span></span></p>
+<p>We know that different restaurants can have different models of service, so here are a few recommendations on how to manage your roster and table assignments:<br/><br/><strong>For Assigned Sections</strong><br/>If your restaurant pre-assigns sections to servers we recommend assigning tables at the beginning of each shift. If a server goes on a break, the host can still swap servers.<br/><br/>During a shift change, you can still assign tables to incoming servers without disrupting the current assignment. All existing tables with open checks will stay with the current server (unless transferred on the POS), but as those tables pay their check and get marked available they will automatically be assigned to the new server.<br/><br/><strong>For Unassigned Sections</strong><br/>If you don't have dedicated servers for each table, either because it is a team model or you rotate based on the next guest, we recommend that you add all of the employees to your roster and have your host assign the table at the moment of seating. In the same way that one server has to be the owner of a check on Toast POS, only one server at a time can own that table.<br/><br/>If you have set up your permissions on Toast to allow servers to edit each other checks they will still be able to edit the checks created by Toast Tables on the POS even if it was for a different server.<br/><br/><a href="#ToC">Back to top</a><br/> </p>
+<p><a id="seatingtablemanagement" name="seatingtablemanagement"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Booking and Table Management </span></span></strong></p>
+<p><a id="bookinghistory" name="bookinghistory"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Booking History</span></span></p>
+<p>Hosts can see what changes were made to any giving booking (for both waitlist and reservations) by clicking the <strong>History </strong>button<strong> </strong>(blue button with arrow). This will show the history details for that booking, like when the reservation was made or modified, or which server was assigned to the table.<br/><br/><span style="color: #ff4c00;">Note:</span> The <strong>History </strong>button differs from the <strong>History </strong>tab<strong>,</strong> which shows all bookings and reservations for the day. Both are shown in the example below.<br/> </p>
+<p><br/> </p>
+<p>This information is also available in Toast Web in the Overview tab (see <a href="https://central.toasttab.com/s/article/Getting-Started-Toast-Waitlist#overview_tab" target="_blank">Get Started with Toast Tables</a>), so managers can easily view history details. <br/><br/><a href="#ToC">Back to top</a><br/> </p>
+<p><span style="font-size: 16px;"><a id="seating" name="seating"></a></span><span style="font-size: 18px;"><span style="color: #ff4c00;">Seat a Party</span></span></p>
+<p>Toast allows you to merge parties at the time of seating onto an ordered table without a party already attached. This was based on customer feedback where hosts would forget to seat a guest and servers would start an order.<br/><br/>Once a guest has arrived, and you are ready to seat them, follow these steps:<br/><br/>You can long-press on any booking in the reservation list or waitlist to drag it to an available table. If a table is already assigned to the booking, a message will appear leading you to the assigned table; however, you can choose any available or paid table.<br/><span style="font-size: 16px;"></span></p>
+<p> </p>
+<p><span style="font-size: 16px;"><img alt="dragging a booking to an available table" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000079lY1" style="width: 590px;height: 253px;"/><div class="image-description">📷 Image: dragging a booking to an available table</div></span></p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> You cannot drag (1) when the target table is unavailable (in <strong>Seated</strong> or <strong>Ordered</strong> status for an existing party), (2) onto a combo unless it is pre-assigned, and (3) If you want to switch servers at the time of seating.<br/><br/>For complex cases like the above, we suggest using the manual seating flow:<br/> </p>
+<ol><li>Tap on the party's status and select <em><strong>Seat</strong></em> to bring up the seating flow. </li><li>You'll be taken to the requested or pre-assigned service areas if selected; otherwise, you'll be taken to the default service area. Navigate to the service area you would like to seat the guest in and then select a table. 
+<ol><li><span style="color: #ff4c00;">Note:</span> Any pre-assigned tables will be pre-selected and marked in <strong><span style="color: #2980b9;">blue</span></strong>.</li></ol>
+</li><li>From the seating flow, you can view the server rotation at the top of the screen. The server assigned to your selected table(s) will be highlighted at the top.<br/><br/><span style="font-size: 16px;"><img alt="Example of seating flow showing server at the top" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fWFb" style="width: 565px;height: 395px;"/><div class="image-description">📷 Image: Example of seating flow showing server at the top</div></span><br/> </li><li>If you’d like, select other servers at the top of the screen to see their tables highlighted to help you make your choice on where to seat a party.  
+<ol><li><span style="color: #ff4c00;">Note:</span> If you want to seat the party at a given table; however, the server assigned to that table is unavailable, you may select <strong><em>Swap Server and Seat</em></strong>. </li></ol>
+</li><li>Choose the server you’d like to use for this particular party and select <strong><em>Swap</em></strong>. The new server’s color and initials will now be shown on the newly-sat table.  This swap will only take effect for this particular party, and the table will be reassigned back to the originally assigned server after the table gets up.<br/><span style="font-size: 16px;"><br/><img alt="Swap servers pop-up swap is highlighted" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fWG5" style="width: 534px;height: 373px;"/><div class="image-description">📷 Image: Swap servers pop-up swap is highlighted</div></span><br/> </li><li>Select <strong><em>Seat Party</em></strong>.</li><li>You'll be navigated back to the <strong>Home</strong> tab and notified that your party has been seated successfully. You have now seated a party!</li></ol>
+<p> </p>
+<p>If you ever need to un-seat a party, you can do so by selecting the table that you want to un-seat and selecting <em><strong>Unseat Party</strong></em>. Unseating the party will add the table back to the waitlist. You can also long press on a seated table, then drag and drop the booking back into the list after seating them to unseat them. This is useful if, for example, you sat the incorrect booking.<br/><br/><img alt="Selecting Table to Un-seat and Select Unseat Party" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NJEl" style="width: 263px;height: 230px;"/><div class="image-description">📷 Image: Selecting Table to Un-seat and Select Unseat Party</div></p>
+<p><br/>If an order was created and associated with the booking when it was sat, the order will not be automatically transferred when re-seating. Toast will start a new order on the POS if <strong>Start Order on the POS</strong> is turned on when the guests are re-sat.<br/><br/><a href="#ToC">Back to top</a></p>
+<p> </p>
+<p><a id="table_colors_statuses" name="table_colors_statuses"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Table Colors and Statuses</span></span> </p>
+<p>Colors help hosts understand what tables are available and where tables are in the dining process. They can then easily understand and send an SMS to the upcoming party if they know a party is about to leave. </p>
+<table border="1" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="width: 150px;background-color: #fce8e5;">
+<p><strong>Status</strong></p>
+</td><td colspan="1" rowspan="1" style="background-color: #fce8e5;">
+<p><strong>Trigger Action</strong></p>
+</td></tr><tr><td colspan="1" rowspan="1" style="background-color: #efefef;">
+<p><strong>Available</strong></p>
+</td><td colspan="1" rowspan="1">
+<p>Default state; can also be <strong><em>Make Available</em></strong> (see <a href="#changing_table_statuses">Changing Table Statuses</a> below)</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="background-color: #374155;">
+<p><strong><span style="color: #ffffff;">Seated</span></strong></p>
+</td><td colspan="1" rowspan="1">
+<p>Seating a party triggers this status</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="background-color: #191919;">
+<p><strong><span style="color: #ffffff;">Ordered</span></strong></p>
+</td><td colspan="1" rowspan="1">
+<p>Automatically pulled from order data in POS</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="background-color: #1f5047;">
+<p><span style="color: #ffffff;"><strong>Paid</strong></span></p>
+</td><td colspan="1" rowspan="1">
+<p>Automatically pulled from order data in POS</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="background-color: #f1c231;">
+<p><strong>Dirty</strong></p>
+</td><td colspan="1" rowspan="1">
+<p>Selecting a table to <strong><em>Mark as Dirty </em></strong>(see <a href="#changing_table_statuses">Changing Table Statuses</a> below)</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="background-color: #888a90;">
+<p><span style="color: #ffffff;"><strong>Blocked</strong></span></p>
+</td><td colspan="1" rowspan="1">
+<p>Selecting a table to <strong><em>Block Table</em></strong> (see <a href="#changing_table_statuses">Changing Table Statuses</a> below)<br/><br/><span style="color: #ff4c00;">Note:</span><span style="color: #ff4c00;"> <span style="color: #000000;">Table blocks are set by time slots and can be managed under the <strong><em>More</em> </strong>tab, and selecting <em><strong>Blocks</strong></em>. You can block single tables or group multiple tables into a single block. This can include a name and description alongside a set time range. </span></span></p>
+</td></tr></tbody></table>
+<p> </p>
+<p>Progress bars: When a table is seated, the progress bar around the table will begin based on the turn time associated with that party size in your Toast Web settings (under <strong>Turn Times </strong>within <strong>Restaurant Settings</strong>). <br/><br/>The color of the progress bar corresponds to the initials of the server assigned to the table, as shown in the example below.  <br/> </p>
+<p><span style="font-size: 16px;"><img alt="color progress bar as the border of the table" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fS87" style="width: 180.984px;height: 105px;"/><div class="image-description">📷 Image: color progress bar as the border of the table</div></span></p>
+<p><br/><a href="#ToC">Back to top</a><br/> </p>
+<p><a id="changing_table_statuses" name="changing_table_statuses"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Change Table Statuses </span></span></p>
+<p>In addition to the status changes that happen due to other actions (<strong>Seating, Ordered, Paid</strong>), you may also manually change a table’s status. When a table is already in use, you may also quickly select <em><strong>Make available</strong></em> without having to move into the<strong> Change Table Status</strong> drop-down. <br/><br/>If a host accidentally marks a seated table as available or dirty, they’ll now have the option to undo this and restore the party on the table in its previous state. Undoing is available for 30 seconds and can be done via a small notification on the bottom of the screen, or by tapping directly on the table.</p>
+<p><br/><img alt="Toast Tables table availability update." src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NysS" style="width: 621px;height: 166px;"/><div class="image-description">📷 Image: Toast Tables table availability update.</div><br/> </p>
+<p><a href="#ToC">Back to top</a><br/> </p>
+<p><a id="selecting_unavailable" name="selecting_unavailable"></a> <font color="#ff4c00"><span style="font-size: 18px;">Select Unavailable Times</span></font></p>
+<p>If you haven't configured your table capacities, combinations, or reservation hours you may not see any available tables. Alternatively, if you're trying to create a special accommodation for a large party or another unique circumstance, you can override the system’s availability by selecting <em><strong>View All Unavailable</strong> </em>which will show your blocked tables.</p>
+<p><br/><span style="font-size: 16px;"><img alt="View all unavailable button is highlighted" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000065V00"/><div class="image-description">📷 Image: View all unavailable button is highlighted</div></span></p>
+<p> </p>
+<p><span style="font-size: 16px;"><img alt="reservation details" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000065V0A"/><div class="image-description">📷 Image: reservation details</div></span><br/><br/>This will let you book any party size at any table at any time if you choose but may cause a conflict. <br/><br/><a href="#ToC">Back to top</a><br/> </p>
+<p><a id="orderingcoursing" name="orderingcoursing"></a> <font color="#ff4c00"><span style="font-size: 18px;">Order Status and Coursing</span></font></p>
+<p>When a server rings in an order on the POS, the host can view the order details on the check total. This will bring up the items that the guest has ordered. If you are using a kitchen display screen, the icon next to the item will change from <strong>yellow</strong> (which means sent to the kitchen), to <span style="color: #2980b9;"><strong>blue</strong></span> (which means fulfilled by the kitchen).<br/> </p>
+<p></p>
+<p><br/><a href="#ToC">Back to top</a><br/> </p>
+<p><a id="party_info" name="party_info"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Party Information, Icons, Filters, and Sortation</span></span></p>
+<p><strong>Icons</strong> also allow hosts to see more information about each party quickly. Check out the image below for a breakdown of what each icon means.<br/> </p>
+<p><img alt="Diagram of all icons" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NZF6" style="width: 435px;height: 238px;"/><div class="image-description">📷 Image: Diagram of all icons</div></p>
+<p> </p>
+<ol><li>Repeat guest</li><li>Indicates an internal or guest note</li><li>Party size</li><li>Party status</li><li>Quoted time</li><li>Time passed</li><li>VIP</li><li>Indicates where guest joined</li></ol>
+<p> </p>
+<p><strong>Filters</strong> allow hosts to easily see parties based on the date (defaulted to <strong>Today</strong>), service area, party size, or time added. They can then easily see parties waiting for the patio, for example. These filters can be found in the upper left-hand corner of the <strong>Home </strong>tab.<br/> </p>
+<p style="margin-left: 40px;"><span style="font-size: 16px;"><img alt="Filters in top-left corner of the screen is highlighted" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fVui" style="width: 454px;height: 337px;"/><div class="image-description">📷 Image: Filters in top-left corner of the screen is highlighted</div></span></p>
+<p><br/>The <strong>History </strong>tab<strong> </strong>shows all parties marked as seated, canceled, or no-shows. To move them back to the waitlist, select <em><strong>Waiting</strong></em>.</p>
+<p><br/>Hosts may also see a <strong>pushpin ico</strong>n as indicated below. This pin signifies that the party was manually assigned to a table, as opposed to automatically assigned. <br/><br/></p>
+<p><img alt="pushpin icon" height="480" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000IzuB1" width="280"/><div class="image-description">📷 Image: pushpin icon</div></p>
+<p><br/><a href="#ToC">Back to top</a><br/> </p>
+<p><a id="unseating_party" name="unseating_party"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Move, Edit, or Add Tables</span></span></p>
+<p>Toast will auto-reassign conflicted tables without host intervention. This will prevent red (conflicted) bookings when possible. Your hosts can seat parties at any table and we will reassign any upcoming bookings at the target table to a new table when one is available to avoid causing conflicts.<br/><br/><span style="color: #fc4000;">Note:</span> Toast will never auto-reassign tables that were explicitly chosen by a host or manager. <br/><br/>If you want to move a seated table to a new table, simply long-press on the table and move it to another available table. (<span style="color: #ff4c00;">Note:</span> You cannot move combo tables). If applicable, Toast will prompt the host to keep the current server or the new one assigned to the new table. <br/><br/>Selecting a table will now let you change the size of the party seated at that table (just tap on the table and select<strong><em> More Actions</em></strong> to edit the party size).  Table detail cards--displayed when selecting a table--have been redesigned for faster table status changes, as shown below:<br/><br/><img alt="In Table Table detail cards will displayed  selecting More Actions to Edit Party Size" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CE1N&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NJ6S"/><div class="image-description">📷 Image: In Table Table detail cards will displayed  selecting More Actions to Edit Party Size</div><br/><br/>Select which table(s) you’d like to add, remove, or move the party to and then select <em><strong>Save Changes</strong></em>. Any previous table(s) will be automatically marked as <strong>Dirty</strong>.<br/> </p>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;width: 100%;">
+<p>Moving the table does not move Orders in the POS unless you have the <em><strong>Start Order in POS</strong></em> feature turned <em><strong>ON</strong></em>.</p>
+</td></tr></tbody></table>
+<p><br/><br/><br/><span style="color: #ff4c00;">Note:</span> Toast Tables is piloting a tool that can take feature requests called Canny. You can add or upvote existing feature requests here: <a href="https://toasttables.canny.io/feature-requests" target="_blank">Feature Requests | Toast Tables</a> . Doing so will allow you to get email updates on if and when those features are prioritized. It also helps the product team communicate directly with customers who desire certain specific feature requests so that we can allow you to Beta test or provide us with feedback as we build.<br/> </p>
+<p><a id="guestNEW" name="guestNEW"></a> <strong><span style="font-size: 20px;"><span style="color: #ff4c00;">Additional Resources</span></span></strong></p>
+<ul><li>
+<div><a href="https://central.toasttab.com/s/article/Getting-Started-Toast-Waitlist#Employee_permissions" target="_blank">Get Started with Toast Tables</a></div>
+</li><li>
+<div><a href="https://central.toasttab.com/s/article/Toast-Tables-The-Guest-Experience" target="_blank">Toast Tables: The Guest Experience</a></div>
+</li><li>
+<div><a href="https://toast.help/TroubleshootingToastTables" target="_blank">Toast Tables FAQ</a></div>
+</li></ul>
+<p id="" style="left: 20px;top: 17142.5px;"><br/></p>
+<p style="left: 20px;top: 17142.5px;"> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

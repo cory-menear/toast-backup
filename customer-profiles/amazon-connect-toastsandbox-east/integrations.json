@@ -1,0 +1,14 @@
+{
+    "Items": [
+        {
+            "DomainName": "amazon-connect-toastsandbox-east",
+            "Uri": "arn:aws:connect:us-east-1:509852961276:instance/de4b96d9-6e2e-4689-86b4-af4a8465d49d",
+            "ObjectTypeName": "CTR",
+            "CreatedAt": "2025-10-20T11:23:58.220000-05:00",
+            "LastUpdatedAt": "2025-10-20T11:23:58.220000-05:00",
+            "Tags": {},
+            "RoleArn": "arn:aws:iam::509852961276:role/aws-service-role/connect.amazonaws.com/AWSServiceRoleForAmazonConnect_ve3Dj5FJ6LIfmOcqCNeR",
+            "Scope": "PROFILE"
+        }
+    ]
+}

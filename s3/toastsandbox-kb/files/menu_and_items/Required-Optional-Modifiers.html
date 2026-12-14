@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Configure Modifier Behavior - Menu &amp; Items - Menu &amp; Items</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Required-Optional-Modifiers" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn the difference between required, optional - force show, and optional modifier groups and start using them when building your menus."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Required-Optional-Modifiers English en_US United-States Canada Ireland United-Kingdom Menu---Items All All-Menu---Items All-Menu---Items-Setup---Management All-Menu---Items-Setup---Management-Modifiers User-Guide modifier-groups selections force-show Toast-Central channels visibility staff settings platform-guide act-differently Video-overview
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Menu & Items
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Configure Modifier Behavior</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn the difference between required, optional - force show, and optional modifier groups and start using them when building your menus.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="ToC" name="ToC"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#Howto">Configure Modifier Behavior</a></li><li><a href="#Interacting">Modifier Behavior on Your Menus</a>
+<ul><li><a href="#POS">POS</a></li><li><a href="#OOOTP">Online Ordering</a></li><li><a href="#OaP">Toast Mobile Order &amp; Pay®</a></li></ul>
+</li><li><a href="#notes">Modifier Group Visibility</a></li></ul>
+<p> </p>
+<h2><a id="Howto" name="Howto"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Configure Modifier Behavior</span></span></strong></h2>
+<p><br/></p>
+<p style="text-align: center;">Video overview of how to adjust modifier behavior in Toast Web.</p>
+<p style="text-align: left;">As you start creating modifier groups for either individual items or menu groups, you'll notice that you have the ability to make a modifier group either <strong>required</strong>, <strong>optional, force show</strong>, or <strong>optional</strong>.</p>
+<p style="text-align: left;"> </p>
+<p style="text-align: left;"><img alt="modifier behavior options" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BKoD&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NjB4" style="width: 652px;height: 215px;"/><div class="image-description">📷 Image: modifier behavior options</div></p>
+<p><br/>Let's outline what each one of these options means:</p>
+<p> </p>
+<div style="overflow-x: auto;">
+<table border="1" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;">
+<p><strong>Option</strong></p>
+</td><td colspan="1" rowspan="1" style="background-color: #fce8e5;">
+<p><strong>Definition</strong></p>
+</td><td colspan="1" rowspan="1" style="background-color: #fce8e5;">
+<p><strong>When would I use this?</strong></p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>Required</p>
+</td><td colspan="1" rowspan="1">
+<p>Staff and/or guests must make a selection and they won't be able to send this item to the kitchen without a modifier selection.</p>
+</td><td colspan="1" rowspan="1">
+<ul><li>
+<p>Guests must pick a side option for their entree</p>
+</li><li>
+<p>Guests must select at least two sauces for their fries</p>
+</li><li>
+<p>Staff must ask the guest for their meat temperature preference</p>
+</li></ul>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>Optional - force show</p>
+</td><td colspan="1" rowspan="1">
+<p>This modifier group is optional and will automatically show when the item is added to a check. A selection is not needed or required though, and staff and/or guests will be able to skip over if they'd like to.</p>
+</td><td colspan="1" rowspan="2">
+<ul><li>
+<p>Guests can add additional toppings to their salad for an up-charge</p>
+</li><li>
+<p>Guests can choose a higher-priced liquor for their cocktail for an up-charge but aren't required to</p>
+</li><li>
+<p>If your restaurant uses Toast Go®s, staff members can try to upsell a modifier for an additional side, for example, but the guest doesn't have to make a selection</p>
+</li></ul>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>Optional</p>
+</td><td colspan="1" rowspan="1">
+<p>This modifier group is optional and will not automatically show when the item is added to a check. Instead, the staff member or guest will need to select the modifier group for it to show and to enter any modifiers.</p>
+</td></tr></tbody></table>
+</div>
+<p> </p>
+<p>The option selected will impact whether you'll need to set a minimum number of selections for the modifier group. If you've selected <strong>optional</strong> or <strong>optional - force show</strong>, the option to set a minimum will not appear since staff members and guests don't <em>have</em> to choose any modifiers from this group. You'll only be able to set a minimum number of selections for modifier groups that are set to <strong>required.</strong><br/><br/>To see some examples of the maximum and minimum number of modifiers and when they could be used, check out this Toast Central article: <a href="https://central.toasttab.com/s/article/Duplicate-Modifiers-in-Online-Ordering" target="_blank">Set Up and Use Multiple Modifier Selection</a>. <br/><br/>Once you've selected whether your modifier group will be set as required or optional, it will show up and act differently on your POS, and in your Toast Online Ordering or Toast Mobile Order &amp; Pay® pages. Check out the examples in the next sections of this article.</p>
+<p><br/><a href="#ToC">Back to top</a><br/> </p>
+<h2><a id="Interacting" name="Interacting"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Modifier Behavior on Your Menus</span></span></strong></h2>
+<p>The following screenshots show how different modifier group behaviors will appear on your different menu channels. If a modifier group is not visible on a specific channel, guests and staff will not be able to see it and it will be missing from orders placed on that channel, even if it is marked as required. Learn more in our platform guide: <a href="https://doc.toasttab.com/doc/platformguide/adminRequiredModifierGroupsAndVisibilitySettingsLegacy.html" target="_blank">Required modifiers and visibility settings</a>.</p>
+<p><br/><a href="#ToC">Back to top</a><br/> </p>
+<h3><a id="POS" name="POS"></a><span style="font-size: 18px;"><span style="color: #ff4c00;">Modifier Behavior on Your POS</span></span></h3>
+<p>In this example, you'll notice that staff <em>must</em> select a dressing (set to <strong>required</strong>) before they can add the item to the order, but the Salad Add Ons modifier group is set to <strong>optional,</strong> and staff need to select the button in order to view the modifier options. <br/> </p>
+<p><img alt="example of required and optional modifiers" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BKoD&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NjDF" style="width: 737px;height: 427px;"/><div class="image-description">📷 Image: example of required and optional modifiers</div></p>
+<p><br/><a href="#ToC">Back to top</a><br/> </p>
+<h3><a id="OOOTP" name="OOOTP"></a><span style="font-size: 18px;"> <font color="#ff4c00">Modifier Behavior on Toast Online Ordering</font> </span></h3>
+<p><img alt="Example of required modifier online ordering" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BKoD&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NjDe"/><div class="image-description">📷 Image: Example of required modifier online ordering</div></p>
+<p><br/><a href="#ToC">Back to top</a><br/> </p>
+<h3><a id="OaP" name="OaP"></a><span style="font-size: 18px;"> <font color="#ff4c00">Modifier Behavior on Toast Mobile Order &amp; Pay™</font> </span></h3>
+<p><br/><img alt="example of required modifier on order and pay" class="" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BKoD&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NjDt" style="width: 299px;height: 484px;"/><div class="image-description">📷 Image: example of required modifier on order and pay</div></p>
+<p><br/><a href="#ToC">Back to top</a><br/> </p>
+<h2><a id="notes" name="notes"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Modifier Group Visibility</span></span></strong></h2>
+<p><strong>If a modifier group is not visible on a channel:</strong></p>
+<ul><li>A modifier selection will not be required when ordered through that channel.</li><li>The order will succeed without a modifier selection from the required modifier group.</li></ul>
+<p> </p>
+<p><strong>If a required modifier group <em>is</em> visible on a channel:</strong></p>
+<ul><li>A modifier selection will be required when ordering through that channel.</li><li>The order will succeed only when a modifier from the required group has been selected.</li><li>The order will fail if a modifier from the group has not been selected.</li></ul>
+<p> </p>
+<p>Your modifiers and modifier groups will show up in each channel based on the settings configured in UI options. To learn more, check out this Toast Central article: <a href="https://central.toasttab.com/s/article/Advanced-Modifier-Configuration" target="_blank">Configure Modifier Display Options</a>. </p>
+<p> </p>
+<p><a href="#ToC">Back to top</a><br/> </p>
+<div id="" style="left: 60px;top: 3477.26px;"> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

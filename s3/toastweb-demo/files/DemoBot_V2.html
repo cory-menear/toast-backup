@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ACME Customer Care</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --toast-orange: #FF6A00;
+      --toast-dark: #1A1A1A;
+      --toast-gray: #F7F7F7;
+    }
+
+      body {
+          margin: 0;
+          padding: 0;
+          font-family: 'Inter', sans-serif;
+          background-image: url('http://toastweb-demo.s3-website-us-west-2.amazonaws.com/WB_Watertower.jfif');
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          background-color: var(--toast-gray);
+          color: var(--toast-dark);
+          position: relative;
+      }
+
+    body::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.3);
+      z-index: 0;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      background: transparent;
+      padding: 3rem 1rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .toast-logo {
+      width: 180px;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-top: 2rem;
+      color: #ffffff;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #ffffff;
+      margin-bottom: 2.5rem;
+      max-width: 600px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #ffffff;
+      position: relative;
+      z-index: 1;
+    }
+
+    .user-nav {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      z-index: 10;
+    }
+
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .user-icon {
+      background: transparent;
+      border: none;
+      cursor: pointer;
+    }
+
+    svg {
+      fill: white;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      right: 0;
+      background-color: white;
+      min-width: 220px;
+      border-radius: 6px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 12px;
+      z-index: 3;
+      text-align: left;
+    }
+
+    .dropdown-content p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .dropdown-content p:last-child {
+      font-weight: 600;
+      color: var(--toast-dark);
+    }
+
+    .quick-links a {
+      display: inline-block;
+      margin: 0.5rem;
+      padding: 12px 20px;
+      background-color: var(--toast-orange);
+      color: white;
+      font-weight: 600;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .quick-links a:hover {
+      background-color: #e25900;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .quick-links a {
+        width: 100%;
+        box-sizing: border-box;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="user-nav">
+    <div class="dropdown">
+      <button class="user-icon" aria-label="User menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24">
+          <path d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z"/>
+        </svg>
+      </button>
+      <div class="dropdown-content" role="menu" aria-hidden="true">
+        <p>Signed in as:</p>
+        <p>avery.johnson@example2.com</p>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero">
+    
+    <h1>Welcome, Avery Johnson, to ACME Customer Care</h1>
+
+    <p>We’re here to help — whether it’s orders, hardware, setup, or anything in between. Let’s get started.</p>
+
+    <p>Thank you for reaching out to ACME Support. You can browse help topics, raise a support request, or chat with our support team using the options below.</p>
+    
+    <div class="quick-links" role="region" aria-label="Quick links">
+      <a href="#" tabindex="0">View Knowledge Base</a>
+      <a href="#" tabindex="0">Open a Support Ticket</a>
+    </div>
+  </div>
+
+
+  <script>
+    const dropdown = document.querySelector(".dropdown");
+    const content = dropdown.querySelector(".dropdown-content");
+
+    dropdown.addEventListener("click", () => {
+      const isVisible = content.style.display === "block";
+      content.style.display = isVisible ? "none" : "block";
+      content.setAttribute("aria-hidden", isVisible);
+    });
+
+    window.addEventListener("click", function(e) {
+      if (!dropdown.contains(e.target)) {
+        content.style.display = "none";
+        content.setAttribute("aria-hidden", "true");
+      }
+    });
+  </script>
+
+  <script type="text/javascript">
+      (function (w, d, x, id) {
+          s = d.createElement('script');
+          s.src = 'https://toastsandbox-west.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+          s.async = 1;
+          s.id = id;
+          d.getElementsByTagName('head')[0].appendChild(s);
+          w[x] = w[x] || function () { (w[x].ac = w[x].ac || []).push(arguments) };
+      })(window, document, 'amazon_connect', '7e4967ad-562c-49cb-bbae-88092f546b84');
+      amazon_connect('styles', { iconType: 'CHAT', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456' }, headerConfig: { headerMessage: 'How can we help?', headerColorHex: '#123456' }, logoConfig: { sourceUrl: '' } });
+      amazon_connect('snippetId', 'QVFJREFIaGd3azZ2UUJrWFFOZGpBWHBPNndFSlRqYk4yLzRtc1ZFclBVSmZpU0hvNHdHUlpzSXdLelJReEdBUnZqRURhcHBuQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNTEUyM3dmb0VhMkg4N3VXOEFnRVFnQ3VaYU5mZWE1dis2dkVxbUNhVVNOYURIcVNhbjhCb2NmcTE3NzhEY3RzMUs2MTdpa0FORVBUTlp3RTY6OndXRGdSZ1o2dkFRa3NhYTdJdTJpTzJPUVdEKy9ZVlFKd1lWamJRelJoVjdsRGp0TGVCcCt2QStxbUJzWHlXNHI0TUhmZU1xNGZWa09PYytOK1dNdTdyQldJWWhHc0E2OTlWNkZYRFlzTmljbFFxVVFhV2lpTlFDeUtJVW9VRFdRbk56UmlvSTVFdHAyajVIcEt1Y1ptYjRFK2dpQmcvTT0=');
+      amazon_connect('supportedMessagingContentTypes', ['text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response']);
+      amazon_connect('viewConfig', '{\"arn\":\"arn:aws:connect:us-west-2:509852961276:instance/b675e777-61a3-4da4-961d-16fcfa226489/view/4b5868fb-f29d-4d50-ba99-982d90240e33:$LATEST\",\"id\":\"4b5868fb-f29d-4d50-ba99-982d90240e33\",\"content\":{\"actions\":[\"ActionSelected\"],\"inputSchema\":{\"type\":\"object\",\"properties\":{},\"required\":[],\"$defs\":{\"ViewCondition\":{\"$id\":\"/view/condition\",\"type\":\"object\",\"patternProperties\":{\"^(MoreThan|LessThan|NotEquals|Equals|Includes)$\":{\"type\":\"object\",\"properties\":{\"ElementByKey\":{\"type\":\"string\"},\"ElementByValue\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"string\"},{\"type\":\"boolean\"},{\"type\":\"array\"},{\"type\":\"object\"}]}},\"additionalProperties\":false},\"^(AndConditions|OrConditions)$\":{\"type\":\"array\",\"items\":{\"$ref\":\"/view/condition\"}}},\"additionalProperties\":false}}},\"template\":{\"Head\":{\"Configuration\":{\"Layout\":{\"Columns\":[12]}},\"Integrations\":[],\"Title\":\"Cory View\"},\"Body\":[{\"_id\":\"NameInput\",\"Type\":\"FormInput\",\"Props\":{\"Label\":\"Name\",\"Name\":\"cardid_name\",\"DefaultValue\":\"\",\"InputType\":\"text\",\"Required\":false,\"HelperText\":\"\",\"ValidationPattern\":\"\",\"Disabled\":false},\"Content\":[]},{\"_id\":\"EmailInput\",\"Type\":\"FormInput\",\"Props\":{\"Label\":\"Email\",\"Name\":\"email_address\",\"DefaultValue\":\"\",\"InputType\":\"text\",\"Required\":false,\"HelperText\":\"\",\"ValidationPattern\":\"\",\"Disabled\":false},\"Content\":[]},{\"_id\":\"DeptSelect\",\"Type\":\"Dropdown\",\"Props\":{\"Label\":\"Select Department\",\"Name\":\"Department\",\"DefaultValue\":[\"Option 1\"],\"Options\":[{\"Label\":\"Department 1\",\"Value\":\"Department 1\"},{\"Label\":\"Department 2\",\"Value\":\"Department 2\"},{\"Label\":\"Department 3\",\"Value\":\"Department 3\"}],\"MultiSelect\":false,\"Clearable\":true,\"Required\":false,\"Disabled\":false},\"Content\":[]},{\"_id\":\"OrdernumInput\",\"Type\":\"FormInput\",\"Props\":{\"Label\":\"Order Number\",\"Name\":\"OrderNumber\",\"DefaultValue\":\"\",\"InputType\":\"text\",\"Required\":false,\"HelperText\":\"\",\"ValidationPattern\":\"\",\"Disabled\":true},\"Content\":[]},{\"_id\":\"ConnectAction_1771616888219\",\"Type\":\"ConnectAction\",\"Props\":{\"ConnectActionType\":\"StartChatContact\",\"Label\":\"Start Chat\",\"StartTaskContactProps\":{\"ContactFlowId\":\"\",\"TaskFields\":{\"Name\":\"\",\"References\":{}},\"Attributes\":[{\"Key\":\"\",\"Value\":\"\"}]},\"StartEmailContactProps\":{\"DestinationEmailAddress\":\"\",\"ContactFlowId\":\"\",\"EmailFields\":{\"CustomerDisplayName\":\"\",\"CustomerEmailAddress\":\"\",\"Subject\":\"\",\"Body\":\"\"},\"Attributes\":[{\"Key\":\"\",\"Value\":\"\"}]},\"StartChatContactProps\":{\"ContactFlowId\":\"arn:aws:connect:us-west-2:509852961276:instance/b675e777-61a3-4da4-961d-16fcfa226489/contact-flow/1808cc8e-3163-4ae1-b284-ecb0ac71b48e\",\"ChatFields\":{\"CustomerDisplayName\":\"\",\"InitialMessage\":\"\"},\"Attributes\":[{\"Key\":\"\",\"Value\":\"\"}]}},\"Content\":[\"Connect Action Button\"]}]}},\"name\":\"Cory View\",\"status\":\"PUBLISHED\",\"type\":\"CUSTOMER_MANAGED\",\"viewContentSha256\":\"f2d0e6ba73bff1ab03495445e06a65b04cc9381c54e9ed24e87721dc8245a028\"}');
+  </script>
+</body>
+</html>

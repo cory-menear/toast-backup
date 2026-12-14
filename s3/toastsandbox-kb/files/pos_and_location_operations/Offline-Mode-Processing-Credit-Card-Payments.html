@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Set Up Payment Processing for Disruptions and Outages - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Offline-Mode-Processing-Credit-Card-Payments" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Determine how payments will be processed in your restaurant in the event of an internet or other service disruption."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Offline-Mode-Processing-Credit-Card-Payments English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Payments All-POS---Location-Operations-Payments-Cash-Management All-POS---Location-Operations-Payments-Close-Out All-POS---Location-Operations-Payments-Credit-Card-Processing All-POS---Location-Operations-Payments-Discounts---Voids All-POS---Location-Operations-Payments-Gratuity All-POS---Location-Operations-Payments-Payment-Integrations All-POS---Location-Operations-Payments-Payment-Methods All-POS---Location-Operations-Payments-PCI-Compliance All-POS---Location-Operations-Payments-Refunds All-POS---Location-Operations-Payments-Tips---Service-Charges All-POS---Location-Operations-Payments-Toast-Mobile-Order---Pay All-POS---Location-Operations-Payments-Transactions---Checks Troubleshooting User-Guide payment-disruptions authorizations Toast-Online-Ordering backgrounding networks Pay-Cashier offline-message kiosk connectivity configuration restaurants expiration cardholder
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Set Up Payment Processing for Disruptions and Outages</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Determine how payments will be processed in your restaurant in the event of an internet or other service disruption.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <div>
+<p>During payment disruptions, when card network authorization is not available in real time, Toast allows you to continue to place orders, print tickets, print receipts, and take card payments until the disruption is resolved. Payments will be processed in the background and submitted once the disruption is resolved. This process is generally referred to as <em><strong>background processing</strong></em>.<br/><br/>To make sure you're set up to continue to take payments in the event of a payment disruption, it's important to configure your card background processing settings to meet your needs and know the risks associated with taking payments without waiting for an authorization response. During payment disruptions, Toast does not recommend manual batch and capture of payments. Learn more below.<br/><br/><strong><em>If you experience any reduced functionality in Toast's services, select the button below to view Toast's operational status and subscribe to system updates through phone or email.</em></strong><br/> </p>
+<table align="center" border="0" cellpadding="3rem" cellspacing="0" style="margin: auto;height: 4rem;width: 30%;border-radius: 0.5rem;"><tbody><tr><td colspan="1" rowspan="1"><a href="https://status.toasttab.com/" style="display: inline-block;padding: 11px 24px 13px;font-size: 16px;margin: 0 0.3em 0.3em 0;border-radius: 8px;text-decoration: none;font-weight: 600;color: #ffffff;background-color: #ff4c00;text-align: center;transition: all 0.2s;" target="_blank">Check Outage Status Here </a></td></tr></tbody></table>
+<p><a id="TOC" name="TOC"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article: </span></span></p>
+<ul><li><a href="#Settingupcardacceptance">Set Up Card Acceptance During Payment Disruptions</a></li><li><a href="#Alerts">Alerts for Payment Disruptions</a></li><li><a href="#Howdocardpaymentswork">How Do Card Payments Work During a Payment Disruption?</a></li><li><a href="#Backgroundpayments-Onlineordering-Takeout">Background Payments for Digital Orders (Online Ordering and Local by Toast)</a></li><li><a href="#kiosks">Background Payments for Kiosks</a></li><li><a href="#Risks">Risk in Taking Card Payments During a Payment Disruption</a></li><li><a href="#Service-Disruptions-and-Auto-Capturing-Payments">Service Disruptions and Auto-Capturing Payments</a></li><li><a href="#KioskOffline" target="_self">Kiosk Is Offline</a><br/> </li></ul>
+</div>
+<h2><a id="Settingupcardacceptance" name="Settingupcardacceptance"></a><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Set Up Card Acceptance During Payment Disruptions</strong></span></span></h2>
+<p>When setting up your restaurant with Toast, or anytime before going offline, we recommend that businesses review the available background processing configuration options. This configuration is called <strong>card authorization during payment disruptions</strong> and is set to <strong>Continue accepting card payments without waiting for authorization (recommended)</strong> by default. Follow the steps below to review your configuration.<br/> </p>
+<ol><li>In <a href="http://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <strong><em>Payments </em></strong>&gt; <strong><em>Payment methods </em></strong>&gt; <strong><em>Payment options</em></strong>.</li><li>Scroll down to the <strong>Credit</strong> section.</li><li>Customize your <strong>Card authorization during payment disruptions</strong> preference. There are two options to choose from.
+<ul><li><strong>Continue accepting card payments without waiting for authorization (recommended) </strong>- If selected, this option will ensure that card transactions will ALWAYS be accepted during a potential payment disruption (up to a <strong>Transaction Limit</strong>, as described below). Card payments accepted during the disruption will be submitted for authorization once the issue is resolved and the connection is restored. A potential risk is involved if authorization is denied once connectivity is restored and after the customer has left. You remain responsible for any related losses. Learn more about the risks in <a href="#Risks">this section</a>.</li><li><strong>Do not accept card payments (wait until authorization is available) </strong>- All card transactions will be accepted (and processed) only if real-time authorization is available. This means you would NOT be able to accept card payments during a payment disruption when network authorization is unavailable, which may hinder your operations during a payment disruption event.</li></ul>
+</li><li>If you selected <strong><em>Continue accepting card payments without waiting for authorization (recommended), </em></strong>consider configuring the following:
+<ul><li><strong>Transaction Limit</strong> (optional): By default, this setting is not configured. However, entering a dollar amount into this space will require a manager to override any transaction occurring during a payment disruption that, not including tips for transactions, meets the custom threshold.
+<ul><li><span style="color: #ff4c00;">Note: </span>This threshold does not apply to employees who have the<strong> 1.15 Offline/Background Card Processing</strong> permission. If an employee attempts to take payment over the transaction threshold and doesn't have this permission, they will be prompted to enter a manager passcode. Once a manager has completed the prompt, the payment will be accepted and submitted for authorization once the disruption is resolved and connectivity is restored. </li></ul>
+</li><li><strong>Skip authorization at all times on the POS, regardless of disruptions?</strong>: Toggling on this setting will ensure that card transactions are <em>always</em> processed in the background (without waiting for authorization, whether or not the authorization is available) for faster customer service. This may be helpful for high-volume, quick-service restaurants that are looking to move the line faster and are willing to accept potential losses for declined or other failed payments. In the event of a payment disruption, card transactions will be stored locally on the device and will be submitted for authorization once the disruption is resolved, as described above. <span style="color: #ff4c00;"><br/>Note: </span>This option <em>does not</em> require the system to wait for the card payment to process in order to move on in the payment workflow (regardless of if the device is experiencing a payment disruption or not). This can make the checkout process faster but opens a risk if the transaction fails to process after the guest has left.</li></ul>
+</li><li><em><strong>Save</strong></em> and <strong><em>publish</em></strong> any changes.</li></ol>
+<p><br/><a href="#TOC">Back to top</a><br/> </p>
+<h2><a id="Alerts" name="Alerts"></a><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Alerts for Payment Disruptions</strong></span></span></h2>
+<p>Should you experience a payment disruption, you'll be alerted with a message on your device. <br/><br/>If you have your background processing of transactions set to <strong><em>Continue accepting card payments without waiting for authorization (recommended)</em></strong> in Toast Web, you'll no longer be prompted for background payments and will automatically take those payments in the background without a confirmation prompt.<br/><br/>If your device is online and Toast has not detected a service disruption, but authorization requests aren’t responding within three seconds (delayed authorization), Toast will trigger a message to your POS to alert you of what's happening. This does not change how Toast handles payments during a service disruption; rather, it streamlines communication to you to let you know what's going on. </p>
+<p style="margin-left: 40px;"><br/><img alt="Pop-up message - this card is taking longer to process. would you like to process this payment in the background?" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDwy&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000079Fbn" style="width: 406px;height: 385px;"/><div class="image-description">📷 Image: Pop-up message - this card is taking longer to process. would you like to process this payment in the background?</div><br/> </p>
+<p><a href="#TOC">Back to top</a><br/> </p>
+<h2><a id="Howdocardpaymentswork" name="Howdocardpaymentswork"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">How Do Card Payments Work During a Payment Disruption?</span></span></strong></h2>
+<p style="margin-left: 40px;"></p>
+<p style="text-align: center;"><span style="font-size: 14px;">Set up payment processing for disruptions and outages.</span><br/> </p>
+<p>If your device is experiencing a payment disruption, you can still take card payments and close checks. When you process a card payment during payment disruptions, Toast takes the card information, encrypts it, and stores it on the device. Once the device is back online, the system sends the stored information to the card provider for authentication.<br/><br/><span style="color: #ff4c00;">Note: </span>Card pre-authorization does not function during payment disruptions. For more information on pre-authorizations, check out <a href="https://central.toasttab.com/s/article/Card-Pre-Authorization-FAQs" target="_blank">Card Pre-authorization FAQ</a>.<br/><br/><br/> </p>
+<h2><a id="Backgroundpayments-Onlineordering-Takeout" name="Backgroundpayments-Onlineordering-Takeout"></a><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Background Payments for Digital Orders (Online Ordering and Local by Toast)</strong></span></span></h2>
+<p>In the event of a payment processing service disruption, you can continue taking digital orders from your Toast Online Ordering site and the Local by Toast app. Payments will be cached and submitted when payment processing is back up and running. You'll be able to preserve digital customer orders during a processor outage by backgrounding payments.<br/><br/>In the event of a payment disruption, payments for digital orders will:<br/> </p>
+<ul><li>Help prevent sales losses by caching payments to be submitted later when processing is back up and running.</li><li>Allow guests to place digital orders without processing errors.</li><li>Utilize the same Toast fraud-monitoring tools as transactions are processed in real-time.</li></ul>
+<p><br/><span style="color: #ff4c00;">Note: </span>For payments cached during outages and submitted later for processing, some transactions may be declined or charged back by the cardholder. You are responsible for any risk of loss associated with transactions cached during a payment disruption and processed later. You will not see funds settle to your merchant account until payment processing connectivity has been restored. <br/><br/>Background payments for digital orders are based on the configuration you selected for <a href="#Settingupcardacceptance">card authorization during payment disruptions</a> (remember, you can always set a transaction limit for background payments). <br/><br/>Check out these helpful articles on how to deal with outages and disruptions on certain third-party ordering platforms:</p>
+<ul><li><a href="https://central.toasttab.com/s/article/GrubHub-Integration-During-Offline-Mode" target="_blank">Outages and Disruptions: Grubhub During and After a Service Disruption</a></li><li><a href="https://central.toasttab.com/s/article/DoorDash-Integration-During-Offline-Mode" target="_blank">Outages and Disruptions: DoorDash During and After a Service Disruption</a></li><li><a href="https://central.toasttab.com/s/article/Uber-Eats-Integration-During-Offline-Mode" target="_blank">Outages and Disruptions: Uber Eats During and After a Service Disruption</a></li></ul>
+<p><br/><a href="#TOC">Back to top</a><br/> </p>
+<h2><a id="kiosks" name="kiosks"></a><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Background Payments for Kiosks</strong></span></span></h2>
+<p>Previously, any type of service disruption (Toast, network/internet, or payment outage) would result in the kiosk displaying a <em><strong>Kiosk is offline</strong></em> message and would prevent guests from placing orders until the outage was resolved. <br/><br/>With background payments, you can configure your POS system -- including kiosk -- to continue taking orders during a payment outage by processing payments in the background. Remember, this feature can be configured at any time <a href="#Settingupcardacceptance">by following these steps</a>.<br/><br/>By processing payments in the background during a payment outage, orders are placed and sent to the kitchen, with the payment queued in the background to be processed when the outage has been resolved. While the experience is seamless for the guests, it's important to note that <a href="#Risks">t</a><a href="#Risks">here is a risk for restaurants</a> that cards may be declined once payments are processed. <br/> </p>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;width: 100%;">
+<p>This feature does not affect other outage scenarios such as a Toast, network or internet outage. In these cases, kiosk will continue to be offline until the outage is resolved. </p>
+</td></tr></tbody></table>
+<p><br/>With background payments configured, there is no change to the experience for the guest at the kiosk. Orders may be placed, paid for, and sent to the kitchen for fulfillment. <br/><br/>If a restaurant chooses to not process payments in the background during an outage, the guest may experience either scenario based on the kiosk configuration: <br/> </p>
+<ul><li>If the kiosk <strong>is</strong><span style="color: #ff4c00;"> </span>configured with a secondary form of payment (i.e. <strong>Pay Cashier</strong> or <strong>Gift card</strong>),
+<ul><li>In this scenario, the guest will see this message during payment until the outage is resolved: <em>Payment processing is not available right now. Please try again or see a server</em>. They will see options to pay a cashier or use a gift card instead.</li><li>If a transaction limit is set and the kiosk is configured with a secondary form of payment (i.e. <strong>Pay Cashier</strong> or <strong>Gift card</strong>) the guest will also see that message if they attempt to place an order greater than the transaction limit amount. </li></ul>
+</li><li>If the kiosk <strong>is not </strong>configured with a secondary form of payment (i.e. <strong>Pay Cashier</strong> or <strong>Gift card</strong>), the kiosk will be offline until the payment outage is resolved. An offline message will be displayed on the screen. </li></ul>
+<p><br/><span style="color: #ff4c00;">Note:</span> The <a href="#Settingupcardacceptance">Skip authorization at all times on the POS, regardless of disruptions?</a> setting does not apply to the kiosk. <br/><br/><a href="#TOC">Back to top</a><br/> </p>
+<h2><a id="Risks" name="Risks"></a><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Risk in Taking Card Payments During Payment Disruptions</strong></span></span></h2>
+<p>There is a risk associated with taking payments during a payment disruption because they cannot be authorized until the internet connection is restored. This means that it is possible for a payment taken during a disruption to be denied when your system goes back online. <br/> </p>
+<ul><li>You are responsible for any declined, expired, or disputed payments while operating during a payment disruption.</li><li>It is best practice to verify the cardholder's name and card expiration date, especially when you are experiencing a payment disruption.</li><li>Toast does not recommend manually recording card numbers and later entering them in as a CNP (Card Not Present) transaction. If it is necessary, remember you must have the CVV number to retroactively process payments. You are also required to protect the cardholder's data to remain PCI compliant (learn more: <a href="https://central.toasttab.com/s/article/What-is-PCI-Compliance" target="_blank">PCI Compliance Overview</a>).</li><li>Payment authorizations may no longer be valid if too much time has elapsed (as determined by the card networks) from the time the transaction occurred, as early as 24 hours after the transaction date in some cases. Toast recommends that restaurants resolve any network connectivity issues that may interfere with capturing payments as soon as possible to prevent this. After this period, the authorization may expire, causing the payment to be declined, resulting in a loss to the restaurant unless it is able to recoup the amount from the guest.</li></ul>
+<p><br/>If this is a concern for you, you can disable or set a threshold for card transactions during payment disruptions. Learn more about this option in the <a href="#Settingupcardacceptance">Set Up Card Acceptance During Payment Disruptions</a> section. <br/><br/><a href="#TOC">Back to top</a><br/> </p>
+<h2><a id="Service-Disruptions-and-Auto-Capturing-Payments" name="Service-Disruptions-and-Auto-Capturing-Payments"><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Service Disruptions and Auto-Capturing Payments</span></span></strong></a></h2>
+<p>Auto-capturing payments is a process that occurs automatically overnight through Toast. Unless you have contacted Toast directly to to change this time, it will be around 4:00 a.m. ET. The card payments and any associated credit card tips authorized throughout the day are captured into a batch to be processed. After the payments are captured, they cannot be adjusted.<br/><br/>Toast recommends that you do <em><strong>not</strong></em> select the <strong>Capture</strong> button in <strong>Close Out Day </strong>to manually capture your card payments once you are back online. When your device(s) regain connectivity to the network, card authorizations will automatically be captured. Triggering this function manually may cause some authorizations still in process to be missed, resulting in deposit discrepancies. <br/><br/><a href="#TOC">Back to top</a></p>
+<p> </p>
+<h2><span style="color: #ff4c00;"><strong><a id="KioskOffline" target="_blank"></a>Kiosk Is Offline</strong></span></h2>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="width: 99.2109%;background-color: #fce8e5;">Factory reset troubleshooting steps should only be done by an Expert.</td></tr></tbody></table>
+<p> </p>
+<p>If you're seeing a <strong>Kiosk is offline</strong> message, kindly follow the steps below:</p>
+<p> </p>
+<ol><li>Verify internet connectivity to the Toast network (either self-managed or Toast managed), in the device's internet settings. If not connected to the internet, establish a connection (wireless or wired).</li><li>Verify the device is up to date on firmware. This can be done by verifying the version in the system settings of the device.</li><li>If both the above are completed, the device is on the internet, and is on the latest Toast-supported firmware, then attempt an app deletion/reinstall.</li><li>If none of the above works, factory reset.</li><li>If still not working, kindly reach out to <a href="https://central.toasttab.com/s/article/How-can-I-contact-support-in-the-Toast-app-1492809778919" target="_blank">customer care</a> for additional support.</li></ol>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> Anyone using an emulator will see this instantly, as emulators are not supported.</p>
+<p> </p>
+<p><a href="#TOC">Back to top</a></p>
+<p> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Configure Embedded Barcodes - Hardware - Hardware</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Configure-Embedded-Barcodes" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn about the supported formats for embedded barcodes and how to set them up in Toast Web."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Configure-Embedded-Barcodes English en_US United-States Canada Ireland United-Kingdom Hardware All All-Hardware All-Hardware-Point-of-Sale---Kitchen-Equipment All-Hardware-Point-of-Sale---Kitchen-Equipment-Scales---Scanners Configuration embedded-barcodes check-digits amounts scales weights Toast-Retail settings scanner-configuration import-template
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Hardware
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Configure Embedded Barcodes</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn about the supported formats for embedded barcodes and how to set them up in Toast Web.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="top" name="top"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 18px;">In this Article:</span></span></a></p>
+<ul><li><a href="#overview" target="_self">Embedded Barcodes Overview</a></li><li><a href="#supportedformats" target="_self">Supported Formats</a>
+<ul><li><a href="#choosemask" target="_self">Choose a Mask</a></li><li><a href="#ignorecheckdigit" target="_self">Ignore the Check Digit</a></li></ul>
+</li><li><a href="#setup" target="_self">Set Up Embedded Barcodes</a>
+<ul><li><a href="#intoastweb" target="_self">Set Up in Toast Web</a></li><li><a href="#importtemplate" target="_self">Set Up on the Retail Import Template</a></li><li><a href="#configureamounttype" target="_self">Select the Embedded Amount Type</a></li><li><a href="#Example" target="_self">Example</a></li></ul>
+</li><li><a href="#scalecertification" target="_self">Scale Certification</a></li><li><a href="#additionalresources">Additional </a><a href="#additionalresources" target="_self">Resources</a></li></ul>
+<p> </p>
+<h2><a id="overview" name="overview"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 20px;"><strong>Embedded Barcodes Overview</strong></span></span></a></h2>
+<p>Embedded barcodes are barcodes that change depending on the weight of the item sold and are printed by scales. An embedded barcode consists of a <strong>prefix,</strong> a <strong>product number</strong>, an optional <strong>check digit</strong>, an <strong>amount</strong>, and a final<strong> check digit</strong>. Most digital scales support printing labels with a variety of formats and can embed either the weight or price of an item as the <strong>amount</strong> in the embedded barcode.<br/> <br/>This article will cover supported formats for embedded barcodes and the steps to configure your barcode setup to read your embedded amount type.<br/> <br/>For general information on how to enable barcodes and add them to an item, and for menu best practices for delis and markets, please see the following Toast Central articles:</p>
+<ul><li><a href="https://central.toasttab.com/s/article/Setup-Embedded-Barcodes-and-Amount-Types-1492809781022" target="_blank">Use Barcodes with Toast</a></li><li><a href="https://central.toasttab.com/s/article/Menu-Best-Practices-for-Delis-Markets" target="_blank">Configure Menus for Delis &amp; Markets</a></li></ul>
+<p><br/><br/> </p>
+<h2><a id="supportedformats" name="supportedformats"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 20px;"><strong>Supported Formats for Embedded Barcodes</strong></span></span></a></h2>
+<p>Embedded barcode formats are typically described using barcode masks. A barcode mask contains characters which specify which digits of the barcode represent a prefix, product number, check digit, or amount. The masks described here use these characters:  <br/> </p>
+<div>
+<table border="1" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="width: 150px;background-color: #fce8e5;--darkreader-inline-bgcolor: #3d0e07;">
+<p><strong>Character Symbol</strong></p>
+</td><td colspan="1" rowspan="1" style="background-color: #fce8e5;--darkreader-inline-bgcolor: #3d0e07;">
+<p><strong>Type of Data</strong></p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>X</p>
+</td><td colspan="1" rowspan="1">
+<p>Required prefix</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>P</p>
+</td><td colspan="1" rowspan="1">
+<p>Product number</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>C</p>
+</td><td colspan="1" rowspan="1">
+<p>Check digit</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>A</p>
+</td><td colspan="1" rowspan="1">
+<p>Amount</p>
+</td></tr></tbody></table>
+</div>
+<p> </p>
+<ul><li><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';"><strong>Prefixes</strong> are dictated by barcode format standards and are usually 02 or 2.<br/></span></li><li><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';"><strong>Product</strong> <strong>numbers</strong> correspond to the SKU number of a Toast menu or retail item and must be five digits.<br/></span></li><li><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';">A <strong>check</strong> <strong>digit</strong> is an extra number added to a barcode to help detect errors. Embedded barcodes can have two check digits: one for the whole barcode, and an optional check digit for the amount embedded in the barcode. Toast can be configured to ignore the amount check digit if your scale cannot be configured to include it correctly.<br/></span></li><li><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';">Toast <strong>interprets</strong> amounts to have two digits after a decimal. For example, the amount 1045 is interpreted as 10.45, and the amount 0145 is interpreted as 01.45. The amount can be configured to represent a weight or a price. Learn more in the </span><a href="#configureamounttype" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';">Configure Embedded Amount Type</a><span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';"> section of this article. </span></li></ul>
+<p> </p>
+<p>Toast supports several embedded barcode masks:<br/> </p>
+<div style="overflow-x: auto;">
+<table border="1" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="width: 80px;background-color: #fce8e5;text-align: center;--darkreader-inline-bgcolor: #3d0e07;">
+<p><a id="maskid" target="_blank"><strong>Mask ID</strong></a></p>
+</td><td colspan="1" rowspan="1" style="width: 250px;background-color: #fce8e5;--darkreader-inline-bgcolor: #3d0e07;">
+<p><strong>Format</strong></p>
+</td><td colspan="1" rowspan="1" style="background-color: #fce8e5;--darkreader-inline-bgcolor: #3d0e07;">
+<p><strong>Example</strong></p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>0</p>
+</td><td colspan="1" rowspan="1">
+<p>(X)X PPPPP C AAAA C<br/><br/><em>Must begin with a prefix digit 2 (12-digit) or 02 (13-digit). This is the default mask.</em></p>
+</td><td colspan="1" rowspan="1">
+<p>298765699991<br/><br/><strong>Prefix: </strong>2<br/><strong>Product number: </strong>98765<br/><strong>Amount check digit:</strong> 6<br/><strong>Amount: </strong>99.99<br/><strong>Barcode check digit: </strong>1</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>1</p>
+</td><td colspan="1" rowspan="1">
+<p>(X)X PPPPP  AAAAA C<br/><br/><em>Must begin with prefix 2 (12-digit) or 02 (13-digit). <strong>Only available in Toast app version 2.68 and later. </strong></em></p>
+</td><td colspan="1" rowspan="1">
+<p>298765999992<br/><br/><strong>Prefix: </strong>2<br/><strong>Product number:</strong> 98765<br/><strong>Amount: </strong>999.99<br/><strong>Barcode check digit:</strong> 2</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>2</p>
+</td><td colspan="1" rowspan="1">
+<p>X PPPPPP AAAAA C</p>
+<p> </p>
+<p><em>Must begin with prefix 2 (13-digit only). <strong>Only available in Toast app version 2.73 and later.</strong></em></p>
+</td><td colspan="1" rowspan="1">
+<p>2987654999998</p>
+<p> </p>
+<p><span></span><strong>Prefix:</strong> 2<br/><strong>Product number:</strong> 987654<br/><strong>Amount:</strong> 999.99<br/><strong>Barcode check digit:</strong> 8</p>
+</td></tr></tbody></table>
+</div>
+<p><br/>If you need to use embedded barcodes for prices or weights more than 99.99, use mask 1 or 2, which supports five-digit amounts.<br/><br/><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;">Note:</span> Toast also supports quantities and prices embedded in Code 128 barcodes. Only the price or the quantity may be specified. </p>
+<p><br/><br/> </p>
+<h3><a id="choosemask" name="choosemask"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 18px;">Choose a Barcode Mask</span></span></a></h3>
+<p>Mask 0 is the default mask. You can configure Toast to use mask 1 or 2.</p>
+<ol><li>Navigate to <em><strong>Menus</strong></em> &gt; <em><strong>Settings</strong></em> &gt; <em><strong>Barcode config</strong></em>.</li><li>Select the mask you would like to use.</li><li><em><strong>Save</strong></em> and <em><strong>publish</strong></em> your changes.</li></ol>
+<p><br/><br/> </p>
+<h3><a id="ignorecheckdigit" name="ignorecheckdigit"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 18px;">Ignore the Check Digit</span></span></a></h3>
+<p>If you use mask 0 and can’t configure your scale to generate the correct amount check digit, you can disable verification of the digit within Toast.</p>
+<ol><li>Navigate to <em><strong>Menus</strong></em> &gt; <em><strong>Settings</strong></em> &gt; <em><strong>Barcode config</strong></em>.</li><li>For the <strong>Validate that the check digit on the amount is correct?</strong> setting, select <em><strong>No, that digit will be ignored</strong></em>.</li><li><em><strong>Save</strong></em> and <em><strong>publish</strong></em> your changes.</li></ol>
+<p><br/><br/> </p>
+<h2><a id="setup" name="setup"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><strong><span style="font-size: 20px;">Set Up Embedded Barcodes</span></strong></span></a></h2>
+<p>You can set up embedded barcodes in Toast Web or when you're filling out the Toast Retail import template (see <a href="https://central.toasttab.com/s/article/Toast-for-Restaurant-Retail-Build-Your-Import-Template" target="_blank">Toast Retail: Build Your Import Template</a>). Both setup processes are outlined below.</p>
+<p> </p>
+<h3><a id="intoastweb" target="_blank"><span style="font-size: 18px;color: #ff4c00;">Set Up Embedded Barcodes in Toast Web</span></a></h3>
+<p>Settings for embedded/deli barcodes in Toast Web can be found on the item details page in Toast Retail, or in the menu editor if your business doesn't use Toast Retail. Note that <strong>barcode scanner configuration</strong> and <strong>unit of measure </strong>settings can be set at the category group/category/subcategory (menu/menu group) level and inherited by all items within. Here are the settings to pay attention to: </p>
+<ul><li>If the <strong>Prompt for Quantity</strong> setting is set to <em><strong>No</strong></em> for any item, all of the quantity information is held in the barcode.</li><li>The <strong>Barcode</strong> <strong>scanner configuration</strong> setting is where you will indicate the type of embedded barcode (either <strong>weight</strong>, <strong>price</strong>, or <strong>price composed</strong>). See more in the <a href="#configureamounttype" target="_self">section below</a>.</li><li>The <strong>Unit of measure</strong> setting indicates how an item is weighed. Again, this tends to be the same for all weighed items as it is set on the scale.</li><li><strong>Tare weight</strong> is not needed for embedded barcode items, as items are tared on the scale before the label is printed.</li><li><strong>Base price</strong> for an item is the price per unit (e.g. $5 per pound).</li></ul>
+<p> </p>
+<p></p>
+<p> </p>
+<h3><a id="importtemplate" target="_blank"><span style="color: #ff4c00;font-size: 18px;">Set Up Embedded Barcodes on the Retail Import Template</span></a></h3>
+<p>When adding items with embedded barcodes to your Toast Retail import template, pay attention to these columns:</p>
+<ul><li><strong>Barcode</strong>: Five-digit product number</li><li><strong>Price</strong>: Per-unit price</li><li><strong>Selling strategy</strong>: Embedded barcode</li><li><strong>Embedded amount type</strong>: The type of embedded barcode (either <strong>weight</strong>, <strong>price</strong>, or <strong>price composed</strong> - see more in the <a href="#configureamounttype" target="_self">section below</a>).</li><li><strong>Unit of measure</strong>: This is either LB, OZ, KG, or G</li></ul>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> Prompt for quantity should <em>not</em> be set to true since employees will not need to manually enter a quantity value on the POS.</p>
+<p> </p>
+<p> </p>
+<p> </p>
+<h3><a id="configureamounttype" name="configureamounttype"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 18px;">Select the Embedded Amount Type</span></span></a></h3>
+<p>A barcode’s embedded amount type can be configured on the category (menu group for restaurants) or item level. This setting is inherited like other category (or menu group) properties: if an embedded amount type is set on a category, it will apply to all items in that category unless the item specifically overrides it.</p>
+<p> </p>
+<p>There are three embedded amount types, and one must be chosen in order for embedded barcodes to scan correctly. If you’re using Toast Retail, you can find this setting in the<strong> POS item configuration</strong> section of the item details page. Otherwise, it appears on the item details page in your menu editor, under the <strong>Barcode Scanner Configuration</strong> section.</p>
+<div style="overflow-x: auto;"> 
+<table border="1" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="width: 125px;background-color: #fce8e5;--darkreader-inline-bgcolor: #3d0e07;">
+<p><strong>Amount Type</strong></p>
+</td><td colspan="1" rowspan="1" style="width: 250px;background-color: #fce8e5;--darkreader-inline-bgcolor: #3d0e07;">
+<p><strong>Description</strong></p>
+</td><td colspan="1" rowspan="1" style="background-color: #fce8e5;--darkreader-inline-bgcolor: #3d0e07;">
+<p><strong>Examples</strong></p>
+</td></tr><tr><td colspan="1" rowspan="1">
+<p>Price</p>
+</td><td colspan="1" rowspan="1">
+<p>The amount is interpreted as a price, and a quantity is calculated by dividing the price by the base price of the item.</p>
+</td><td colspan="1" rowspan="1">
+<p>An item with amount 1264 is scanned and has a base price of $6.32. The item is added to the order with a price of $12.64 and a quantity of 2.</p>
+<p> </p>
+<p>In the example below, the product number is highlighted in yellow within the barcode (00328) and the price is in the orange box (925, or $9.25)</p>
+<p> </p>
+<p><img alt="Example of a barcode with a price embedded" height="145" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOS1&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000BREuz" width="303"/><div class="image-description">📷 Image: Example of a barcode with a price embedded</div></p>
+</td></tr><tr><td colspan="1" rowspan="1">
+<p>Weight</p>
+</td><td colspan="1" rowspan="1">
+<p>The amount is interpreted as a weight, and the price is calculated by multiplying the weight by the base price of the item.</p>
+</td><td colspan="1" rowspan="1">
+<p>An item with amount 1050 is scanned and has a base price of $6.32. The item is added to the order with a price of $66.36 and a quantity of 10.5.</p>
+<p> </p>
+<p>In the example below, the product number is highlighted in yellow within the barcode (26000) and the weight is in the orange box (0.1958).</p>
+<p> </p>
+<p><img alt="Example of an embedded barcode with a weight amount type" height="120" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOS1&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000BRFe9" width="262"/><div class="image-description">📷 Image: Example of an embedded barcode with a weight amount type</div></p>
+</td></tr><tr><td colspan="1" rowspan="1">
+<p>Price Composed</p>
+</td><td colspan="1" rowspan="1">
+<p>The amount is interpreted as a price and the quantity is always one (1). The Price Composed type allows you to skip entering prices in Toast Web for items sold by weight, and instead only keep prices up to date on your scale. Toast will not resolve the quantity of the item sold in reports or on receipts beyond the count of items sold.</p>
+</td><td colspan="1" rowspan="1">
+<p>An item with amount 1264 is scanned. The item is added to the order with a price of $12.64 and a quantity of 1.</p>
+<p> </p>
+<p>In the example below, you can see that the barcode indicates the amount is one unit (1 pc), and the total price is represented as the 699 in the barcode ($6.99).</p>
+<p> </p>
+<p><img alt="Example of an embedded barcode with a price composed amount" height="153" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOS1&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000BR41C" width="310"/><div class="image-description">📷 Image: Example of an embedded barcode with a price composed amount</div></p>
+</td></tr></tbody></table>
+</div>
+<p><br/>For barcodes with weight embedded, you'll specify the unit of measure (pounds, ounces, kilograms, grams) in either the <strong>POS item configuration </strong>section of your retail item settings or the <strong>Weighing</strong> section of your menu item settings, depending on where you're setting up your item details.</p>
+<p> </p>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;--darkreader-inline-bgcolor: #3d0e07;width: 100%;">
+<p>If you’re setting up embedded barcodes with weighed items for the first time, contact Customer Care to get <strong>Weighed Items Configuration</strong> enabled for your account.</p>
+</td></tr></tbody></table>
+<p><br/></p>
+<h3><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 18px;"></span></span></h3>
+<h3><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 18px;"><a id="Example" target="_blank"></a>Example of Embedded Barcode Setup</span></span></h3>
+<p>Here's an example of an embedded barcode and the steps to determine the configuration needed within Toast to support scanning this barcode.</p>
+<p> </p>
+<p><img alt="Example of embedded barcode for beef steaks" height="183" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOS1&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000SHu2T" width="344"/><div class="image-description">📷 Image: Example of embedded barcode for beef steaks</div></p>
+<p> </p>
+<p>The barcode is in the top left corner of the label: 200101034120. To add this item to Toast and enable proper scanning of embedded barcodes like this, follow the steps below:</p>
+<ol><li><strong>Determine the barcode mask.</strong> This is a 12-digit barcode that begins with 2 (the "prefix"), so it must use mask 0 or 1 (see mask ID table <a href="#maskid" target="_self">here</a>). 
+<ul><li>Choosing between mask 0 or 1 depends on the use of the 7th digit in the barcode. If it is part of the price, you should use mask 1; if it is a calculated check digit, you should use mask 0.</li></ul>
+</li><li><strong>Determine what kind of embedded barcode this is. </strong>You can do this by looking at the amount digits. In this barcode example, that is 3412 or 03412, depending on the mask. Because this matches the price of the item, it is a price-embedded barcode. </li></ol>
+<p> </p>
+<p>Here is a breakdown of the parts of the barcode:</p>
+<ul><li>2 is the <strong>prefix</strong>. It is not used for item-level configuration.</li><li>00101 is the <strong>product number </strong>(sometimes called <strong>item identifier</strong> or <strong>PLU</strong> on scales). Enter this as the item’s <strong>SKU</strong> (in a menu item editor) or <strong>barcode</strong> (in the retail item editor).</li><li>03412 is the embedded<strong> amount</strong>, and this is a price-embedded item.</li><li>0 is the <strong>check digit </strong>calculated based on the rest of the barcode. It is not used for item-level configuration.</li></ul>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><span style="font-size: 20px;"><strong><a id="scalecertification" name="scalecertification"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;">Scale Certification</span></a></strong></span></h2>
+<p>Toast can be configured to verify that your scale weighs items using the same units for which your items are configured. Contact Toast Customer Care to set up this configuration. Learn more in these Toast Central articles:</p>
+<ul><li><a href="https://central.toasttab.com/s/article/How-do-I-use-a-scale-1493051941341#configuring" target="_blank">Use a Scale with Toast</a></li><li><a href="https://central.toasttab.com/s/article/Scale-Seals-and-Certifications" target="_blank">Scale Seals and Certifications FAQ</a></li></ul>
+<p> </p>
+<p><br/> </p>
+<h3><a id="additionalresources" name="additionalresources"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 20px;"><strong>Additional Resources for Embedded Barcodes</strong></span></span></a></h3>
+<ul><li><a href="https://central.toasttab.com/s/article/Setup-Embedded-Barcodes-and-Amount-Types-1492809781022" target="_blank">Use Barcodes With Toast</a></li><li><a href="https://central.toasttab.com/s/article/Manage-Duplicate-Barcodes" target="_blank">Manage Duplicate Barcodes</a></li><li><a href="https://central.toasttab.com/s/article/Use-Barcodes-in-Kiosk-Mode" target="_blank">Use Barcodes in Kiosk Mode</a></li><li><a href="https://central.toasttab.com/s/article/Get-Help-With-Barcodes-and-Scanning" target="_blank">Get Help With Barcodes and Scanning</a></li></ul>
+<p><br/></p>
+<p><br/> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

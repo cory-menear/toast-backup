@@ -1,0 +1,3 @@
+{
+    "Policy": "{\"Version\":\"2012-10-17\",\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":{\"AWS\":\"arn:aws:iam::509852961276:role/ZapnetDataStack-CustomS3AutoDeleteObjectsCustomReso-XArE3ZkLn8KZ\"},\"Action\":[\"s3:DeleteObject*\",\"s3:GetBucket*\",\"s3:List*\",\"s3:PutBucketPolicy\"],\"Resource\":[\"arn:aws:s3:::zapnetdatastack-kbsourcebucketf3d74ac4-qrxiellwzof0\",\"arn:aws:s3:::zapnetdatastack-kbsourcebucketf3d74ac4-qrxiellwzof0/*\"]}]}"
+}

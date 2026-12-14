@@ -1,0 +1,13 @@
+{
+    "DomainName": "amazon-connect-toastsandbox-east",
+    "DefaultExpirationDays": 366,
+    "Stats": {
+        "ProfileCount": 0,
+        "MeteringProfileCount": 0,
+        "ObjectCount": 0,
+        "TotalSize": 0
+    },
+    "CreatedAt": "2025-10-20T11:23:57.677000-05:00",
+    "LastUpdatedAt": "2025-10-20T11:23:57.677000-05:00",
+    "Tags": {}
+}

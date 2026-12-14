@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Get Started With Sling by Toast - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Integrating-Sling-with-Toast" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Sling by Toast is an integration Toast offers to help you schedule your employee&#x27;s shifts. Find the details you need to begin here."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Integrating-Sling-with-Toast English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Employee-Management All-POS---Location-Operations-Employee-Management-Sling-by-Toast Configuration Toast-POS Select-Launch-Sling employees Test-Mode scheduling team-communications platform MyToast-app left-hand-navigation login-credentials helpful-articles in-product-chat instructional-videos
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Get Started With Sling by Toast</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Sling by Toast is an integration Toast offers to help you schedule your employee&#x27;s shifts. Find the details you need to begin here.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p>Welcome to Sling! Through your Toast relationship, you may have access to Sling, Toast's employee scheduling and team communications platform. Before getting started on Sling, <strong>you will need to first be live on Toast POS or in POS Test Mode</strong>. Once you're ready, follow the <a href="#steps_to_setup">Steps to Set Up Sling</a> section outlined below.<br/> </p>
+<p><a id="top" name="top"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#what_is_sling">What is Sling by Toast?</a></li><li><a href="#steps_to_set_up_sling">Steps to Set Up Sling</a></li><li><a href="#accessing_sling">Access Sling by Toast</a></li><li><a href="#invite" target="_self">Invite Employees to Sling and Toast Web</a><a href="#invite_plus_payroll" target="_self"></a></li><li><a href="#disconnect_from_sling">Disconnect from Sling</a></li><li><a href="#troubleshooting">Troubleshoot Sling</a></li><li><a href="#faqs">Sling FAQ</a>
+<ul><li><a href="#q1">Is there an extra charge to use Sling by Toast?</a></li><li><a href="#q2">How will I be billed for Sling?</a></li><li><a href="#q3">What's the difference between Sling Scheduling Lite and Scheduling Pro?</a></li><li><a href="#q4">Can I use Sling if I am not live on Toast POS?</a></li><li><a href="#q5">Can I enable schedule enforcement for Sling through Toast?</a></li><li><a href="#q6">How do I log in to Sling by Toast?</a></li><li><a href="#q7">Is Sling by Toast available in any other languages?</a></li><li><a href="#q8">Can employees clock in using both Sling and Toast?</a></li><li><a href="#q9">Where do I go for all resources for Sling?</a></li><li><a href="#q10">What version of Sling does Toast offer?</a></li></ul>
+</li></ul>
+<p> </p>
+<h2><a id="what_is_sling" name="what_is_sling"></a> <b><span style="color: #ff4c00;"><span style="font-size: 20px;">What is Sling by Toast?</span></span></b></h2>
+<p>Sling is Toast's leading employee management platform that simplifies scheduling, centralizes team communication, and provides insightful labor cost analytics to provide you with greater control over your labor cost. Employers can create schedules in minutes and manage employee time off, availability, and shift trade requests. Best of all, once you connect your Sling account to your Toast account, data from your Toast account will sync into Sling (employee, wage, and position data syncs from Toast to Sling, and schedules sync from Sling to Toast).</p>
+<ul><li><strong>You must be live on Toast POS or in POS Test Mode</strong> before beginning to use the Toast and Sling integration.</li><li style="background-color: #ffffff;">Don't have access to Sling? Visit <strong>Toast Shop</strong> if you're an existing Toast POS customer interested in adding Sling to your account if you have fully onboarded with Toast POS.</li></ul>
+<p style="background-color: #ffffff;"> </p>
+<p><strong>Did you know?</strong> Staff can clock in from the Sling mobile app, and timesheets can easily be uploaded into Toast Payroll, saving hours on calculating payroll each pay period.</p>
+<p> </p>
+<div style="text-align: center;"><a href="https://toast.chilipiper.com/router/customer-consultation?utm_medium=toast-central&amp;utm_source=toast-central&amp;utm_campaign=customer-tpr-marketing-2024-05-tcmql_sling_xsell&amp;utm_term=na&amp;utm_content=na" style="display: inline-block;padding: 11px 24px 13px;font-size: 16px;margin: 0 0.3em 0.3em 0;border-radius: 8px;text-decoration: none;font-weight: 600;color: #ffffff;background-color: #ff4c00;text-align: center;transition: all 0.2s;" target="_blank">Talk to a Rep</a>  </div>
+<p>  </p>
+<p></p>
+<p> </p>
+<h2><a id="steps_to_set_up_sling" name="steps_to_set_up_sling"></a><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Steps to Set Up Sling</span></span></b></h2>
+<p>Getting started on Sling by Toast is quick and easy -- it only takes a minute or two to create a Sling account. Once set up, you will be able to sync employee data, timesheets, and more directly from Toast POS to your new Sling account.<br/> </p>
+<p><span style="color: #ff4c00;">Note:</span><b><span style="color: #ff4c00;"> </span></b>You <strong>must be live on Toast POS or in POS <em>Test Mode</em></strong> prior to getting started on Sling.</p>
+<p style="text-align: center;"><br/> <br/> </p>
+<ol><li>From Toast Web, select <em><strong>Scheduling</strong></em> from the left-hand navigation menu.</li><li>If you have not begun the Sling setup yet, you will see an introduction page. Select <em><strong>Try now</strong></em>.<br/><br/><img alt="In Toast Web, select Scheduling &gt; Try now" height="460" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEDx&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000DpgKH" width="621"/><div class="image-description">📷 Image: In Toast Web, select Scheduling &gt; Try now</div><br/><br/></li><li>Select each location that you would like to connect to your Sling account or use the <em><strong>Select all</strong></em> button if you want to invite all locations. Once you're ready, select <em><strong>Continue</strong></em>.
+<ol><li>If you have <strong>multiple locations in Toast</strong>, we highly recommend <a href="https://support.getsling.com/en/articles/7156931-multi-location-account-vs-separate-sling-accounts" target="_blank">reviewing the benefits</a> to configuring all your locations under one Sling account versus having an individual Sling account for each location or group of locations. For consideration, the settings in a Sling account affect all Toast locations that are connected to it. So if you'd like individual locations to have different settings or some locations to use Sling Pro while others use Sling Lite, you should only connect the relevant locations here.</li></ol>
+</li><li>On this step, select <em><strong>Create a new Sling account</strong></em> if you do not already have one OR if you're creating a second Sling account, as described in step 3. Otherwise, select <em><strong>Connect to an existing Sling account </strong></em>(if you're onboarding a new location to your existing Sling account).</li><li>If you selected <em><strong>Create a new Sling account</strong></em>, Toast will have pulled your email address automatically, so you only need to set a password to finish activating Sling. Select <em><strong>Create account</strong></em> to continue.</li><li>After a quick sync confirmation (select <em><strong>Connect</strong></em>), Toast and Sling will now work behind the scenes to sync up your employee, wage, location, position, timesheet, and net sales data. This process can take a few minutes to complete, but all setup steps are now complete.<br/><br/><img alt="Syncing data" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEDx&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000079EN1" style="width: 801px;height: 448px;"/><div class="image-description">📷 Image: Syncing data</div></li></ol>
+<p><br/><br/> </p>
+<h2><a id="accessing_sling" name="accessing_sling"></a> <strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Access Sling by Toast</span></span></strong></h2>
+<ol><li>Sling can be easily accessed from the Toast Web (Toast's back-end). Log into Toast and select the <em><strong>Scheduling</strong></em> tile from the left-hand navigation rail.
+<ol><li>If you see a screen that mentions email verification, check out <a href="https://central.toasttab.com/s/article/Scheduling-by-Sling-in-Toast-Web" target="_blank">Scheduling by Sling in Toast Web</a>.</li></ol>
+</li><li>Select <em><strong>Launch Sling</strong></em>.
+<ol><li>If you instead reach a screen asking you to connect to Sling, setup steps can be found just above in this article.<br/><br/><img alt="Scheduling by Sling page with launch Sling button" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEDx&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NY8S" style="width: 770px;height: 278px;"/><div class="image-description">📷 Image: Scheduling by Sling page with launch Sling button</div><br/> </li></ol>
+</li></ol>
+<p><br/> </p>
+<h2><span style="color: #ff4c00;"><strong><a id="invite" target="_blank"></a>Invite Employees to Sling and Toast Web</strong></span></h2>
+<p>Toast has introduced a way for users of Sling (Scheduling) by Toast to quickly onboard new employees into both systems. In short, when a profile created in Toast Web and the employee is invited to create an account, this will trigger the system to send an invitation that gives them access to Toast Web, the <a href="https://central.toasttab.com/s/article/The-MyToast-App-Account" target="_blank">MyToast app</a>, Sling, and the Sling app, all at once.</p>
+<p> </p>
+<ol><li>To begin, employers should have already <a href="#steps_to_set_up_sling" target="_self">set up the Sling and Toast integration</a>.</li><li>Depending on how far you are in your go-live journey and what Toast products you have in addition to Sling and Toast Web, there are different paths to invite your employees into Sling. You'll follow path a, b, or c below:
+<ol><li>If you're <strong>brand new to Sling</strong> and your restaurant <strong>does not use Toast Payroll</strong>, you'll add and invite employees in Toast Web. <strong>Skip to step 3</strong>.
+<ol><li>You do not need to invite employees directly in Sling despite the video in this article or the onboarding checklist in Sling suggesting you do. There is no harm if you already did, but its a step you no longer need to take.</li></ol>
+</li><li>If your restaurant <strong>uses Toast Payroll</strong>, most of your employee's should already have linked accounts in Toast Web and Toast Payroll. If you believe all employees are linked, <strong>skip to step 6</strong> below. If you're unsure if your employees are linked or not, please refer to <a href="https://central.toasttab.com/s/article/Toast-Payroll-New-Hire-Guide#create_toast_web_account" target="_blank">Toast Payroll: New Hire Employees (Employer Guide)</a> to make sure they have an account. 
+<ol><li>Unlinked employees, however, still need to become linked in order for this process to be most efficient.
+<ol style="list-style-type: upper-alpha;"><li>In Toast Payroll, navigate to the <em><strong>Team</strong></em> page and select the <em><strong>envelope icon</strong></em> for any employees who do not show a <strong>Linked</strong> status on their profile.</li><li>You can select the <em><strong>&gt; caret icon</strong></em> to verify the linked status on each profile.</li><li>Once these employees have accepted the invite, gone through the unified login wizard, and created a linked account, <strong>skip to step 3</strong>.</li></ol>
+</li></ol>
+</li><li>If you've <strong>previously onboarded with Sling</strong>, whether you have Toast Payroll or not, your employees will already have Sling accounts. <strong>Skip to step 6</strong>.</li></ol>
+</li><li>Now it's time to <a href="https://central.toasttab.com/s/article/Adding-and-Editing-Employees-and-Wages" target="_blank">add all employees into Toast Web</a> by navigating to <em><strong>Employees &gt; Employee management &gt; Employees</strong></em>.</li><li>Selecting <em><strong>+ Add New Employee</strong></em> and leaving the toggle at the top of the sidebar on <strong>Yes</strong> will allow you to add an email address and invite this individual to create an account.
+<ol><li>Once this is complete, <strong>do not</strong> navigate to Sling and invite the employee to create an account there also. This is no longer necessary and it will cause the employee to have unlinked login credentials, even if they use the same email and password. To correct this, they must login to the MyToast app with their Toast Web credentials to link the two accounts.</li><li><span style="color: #ff4c00;">Important note:</span> When an employee is invited to create an account, <strong>they will not be able to log into a POS device</strong> until they finish their account creation.</li></ol>
+</li><li>The employee will be sent an email invitation. They should open this email and select the link to create a password (and ultimately an account).</li><li>After doing so, the employee should <a href="https://central.toasttab.com/s/article/The-MyToast-App-Account" target="_blank">download and log into the MyToast app</a>.
+<ol><li>Once they've signed in, Toast will automatically link their Toast Web account to their Sling account, allowing them access to Toast Web, the <a href="https://central.toasttab.com/s/article/The-MyToast-App-Account" target="_blank">MyToast app</a>, Sling, and the Sling app via the credentials they set up in step 5.</li></ol>
+</li><li>In the end, the employee will be able to see their schedule in both the Sling app and the MyToast app.</li></ol>
+<p> </p>
+<p>Employers will see different statuses to let them know where the employee is on this journey:</p>
+<p> </p>
+<ul><li>After step 4 above when the email invitation is sent from Toast Web, the employee will appear as <strong>Invited</strong>. Before Toast and Sling sync, the employee will <strong>not appear</strong> in Sling.
+<ul><li><span style="color: #ff4c00;">Important note:</span> When an employee is invited to create an account, <strong>they will not be able to log into a POS device</strong> until they finish their account creation.</li><li>If the status shows as Expired, seven days have passed and the employer will need to reinvite this person to proceed.</li></ul>
+</li><li>After step 5 above when the employee has created their Toast account (by setting a password), the employee will appear as <strong>Active</strong> in Toast Web. They will still show up in Sling as <strong>Not Invited</strong>, however.</li><li>Once step 6 above is complete and the employee has synced their account with Sling by logging into MyToast, they will appear as <strong>Active</strong> in Toast Web and <strong>Joined</strong> in Sling. These statuses now accurately reflect their account creation journey.</li></ul>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><a id="disconnect_from_sling" name="disconnect_from_sling"></a> <strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Disconnect from Sling</span></span></strong></h2>
+<ol><li>To disconnect from Sling by Toast, select the <em><strong>Scheduling</strong></em> tile from the left-hand navigation rail.
+<ol><li>If you see the calendar view after selecting Scheduling, select <em><strong>the three dots (overflow menu)</strong></em> in the upper-right corner and choose <em><strong>Connect locations to Sling </strong></em>to continue disconnecting from Sling.</li></ol>
+</li><li>Next to any location in the <strong>Connected</strong> status, select the three dots (overflow menu) and choose <em><strong>Disconnect</strong></em>. Once confirmed, that Toast location will be disconnected from Sling.<br/><br/><img alt="Disconnecting from Sling" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEDx&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NY96" style="width: 696px;height: 336px;"/><div class="image-description">📷 Image: Disconnecting from Sling</div><br/> </li></ol>
+<p><br/> </p>
+<h2><a id="troubleshooting" name="troubleshooting"></a> <span style="color: #ff4c00;"><b><span style="font-size: 20px;">Troubleshoot Sling</span></b></span></h2>
+<p>If you need additional support related to the Sling product or the Toast/Sling account integration, contact <i><b>Sling Support </b></i>via the in-product chat on <a href="https://getsling.com" target="_blank">getsling.com</a>. Visit the <a href="https://support.getsling.com/en/" target="_blank">Sling Help Center</a> for helpful articles and the <a href="https://www.youtube.com/c/Sling-scheduling" target="_blank">Sling YouTube channel</a> for lots of in-depth instructional videos.</p>
+<p><br/></p>
+<p> </p>
+<h2><a id="faqs" name="faqs"></a><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Frequently Asked Questions About Sling</span></span></b></h2>
+<h3><a id="q1" name="q1"><span style="color: #ff4c00;">Is there an extra charge to use Sling by Toast?</span></a></h3>
+<p style="margin-left: 40px;">There is no extra charge to use Sling Scheduling Lite. Depending on the scope of your Toast contract, Scheduling Pro access may be included in your subscription. If Scheduling Pro is not included in your existing Toast subscription, you can explore Sling by <a href="#steps_to_set_up_sling">creating a free Scheduling Lite account</a> or purchasing access to Scheduling Pro via <strong>Toast Shop</strong>.<br/><br/>If you're new to Toast, visit our <a href="https://pos.toasttab.com/products/restaurant-employee-scheduling-software" target="_blank">Sling product page</a> to learn more.<br/> </p>
+<h3><a id="q2" name="q2"><span style="color: #ff4c00;">How will I be billed for Sling?</span></a></h3>
+<p style="padding-left: 40px;">If you purchased <strong>Sling access through Toast</strong> (via Toast Shop, your Toast contract, or you upgraded to Scheduling Pro after onboarding through Toast), you will be billed for Sling through Toast. Please see your broader Toast monthly statement to clarify how you are being billed for this product. If you have further questions regarding billing, check out <a href="https://central.toasttab.com/s/article/Toast-Billing-Process" target="_blank">Toast Billing Process</a>. If you have questions related to billing through Toast, start a live chat <a href="https://restaurants.toasttab.com/uh7bX" target="_blank">here</a> with our Customer Support team. Chat is available in Toast Web and Payroll Web (blue support button in bottom right of every page) and the Support tab in the Toast Now app.</p>
+<ul><li style="list-style-type: none;">
+<ul></ul>
+</li></ul>
+<p style="margin-left: 40px;"> </p>
+<p style="margin-left: 40px;">If you purchased this product <strong>directly from Sling</strong> and then integrated your existing account to your Toast account, you will be billed through Sling. If you have any questions about your Sling-managed billing, contact Sling Support via the in-product chat on <a href="https://getsling.com" target="_blank">getsling.com</a>.<br/> </p>
+<h3><a id="q3" name="q3"><span style="color: #ff4c00;">What's the difference between Sling Scheduling Lite and Scheduling Pro?</span></a></h3>
+<p style="margin-left: 40px;">Visit <a href="https://central.toasttab.com/s/article/Sling-by-Toast-Compare-Sling-Lite-and-Sling-Pro" target="_blank">Sling by Toast: Compare Scheduling Lite and Scheduling Pro</a> for a comparison of the features of each version of Sling by Toast.<br/> </p>
+<h3><a id="q4" name="q4"><span style="color: #ff4c00;">Can I use Sling if I am not live on Toast POS?</span></a></h3>
+<p style="margin-left: 40px;">Yes, you can use Sling if you are not live on Toast POS, but you must be in <strong>Test Mode</strong> on Toast POS. If you customize your settings in Sling before being live on Toast POS or being in Test Mode, it may cause go-live problems, such as data integration errors.<br/> </p>
+<h3><a id="q5" name="q5"><span style="color: #ff4c00;">Can I enable schedule enforcement for Sling through Toast?</span></a></h3>
+<p style="margin-left: 40px;">Yes, you can enable schedule enforcement for Sling. <a href="https://central.toasttab.com/s/article/Toast-Scheduling-Setting-Up-Schedule-Enforcement" target="_blank">Sling by Toast: Set Up Schedule Enforcement</a> offers the steps to do so along with some frequently asked questions.<br/> </p>
+<h3><a id="q6" name="q6"><span style="color: #ff4c00;">How do I log into Sling by Toast?</span></a></h3>
+<p style="margin-left: 40px;">Select the <em><strong>Scheduling</strong></em> tile from the left-hand navigation in Toast Web and select <em><strong>Launch Sling</strong></em> on the next page. Log into Sling using the unique login credentials created when you set up your Sling account. If you have forgotten your login credentials, check out <a href="https://support.getsling.com/en/articles/2637757-password-reset" target="_blank">this Sling article</a>.<br/> </p>
+<h3><a id="q7" name="q7"><span style="color: #ff4c00;">Is Sling by Toast available in any other languages?</span></a></h3>
+<p style="margin-left: 40px;">Sling by Toast is not currently available in other languages besides English, but it may be in the future.<br/> </p>
+<h3><a id="q8" name="q8"><span style="color: #ff4c00;">Can employees clock in using both Sling and Toast?</span></a></h3>
+<p style="margin-left: 40px;">Whether an employee clocks in/out using a Toast device or the Sling app, the time entries will sync to both Toast and Sling, eliminating the need to make manual adjustments, copies, or spreadsheets. Managers can edit timesheets on Sling and those edits are reflected in Toast. Sling timesheets will sync to Toast Web, and over to Toast Payroll, if applicable.<br/> </p>
+<h3><a id="q9" name="q9"><span style="color: #ff4c00;">Where do I go for other help resources for Sling?</span></a></h3>
+<p style="margin-left: 40px;">Visit the <a href="https://support.getsling.com/en/" target="_blank">Sling Help Center</a> for helpful articles and the <a href="https://www.youtube.com/c/Sling-scheduling" target="_blank">Sling YouTube channel</a> for lots of in-depth instructional videos.<br/> </p>
+<h3><a id="q10" name="q10"><span style="color: #ff4c00;">What versions of Sling does Toast offer?</span></a></h3>
+<p style="margin-left: 40px;">If you are located in the United States, Toast offers two versions of Sling: Scheduling Lite and Scheduling Pro. Scheduling Lite customers have a built-in 15 day free trial of Scheduling Pro. Take a look at the differences between each version <a href="https://central.toasttab.com/s/article/Sling-by-Toast-Compare-Sling-Lite-and-Sling-Pro" target="_blank">here</a>.<br/><br/>If you are a Toast customer outside of the United States, you have access to Scheduling Pro. Check out the <a href="https://support.getsling.com/en/" target="_blank">Sling Help Center</a> for more details.</p>
+<p><br/><br/><br/></p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

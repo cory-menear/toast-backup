@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Manage the Guest Checkout Process - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Removing-Digital-Signatures-from-the-Checkout-Process" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to configure your settings in Toast Web to enable digital signatures, how to set up the tip screens, and speed up the checkout process for your guests."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Removing-Digital-Signatures-from-the-Checkout-Process English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Payments All-POS---Location-Operations-Payments-Cash-Management All-POS---Location-Operations-Payments-Close-Out All-POS---Location-Operations-Payments-Credit-Card-Processing All-POS---Location-Operations-Payments-Discounts---Voids All-POS---Location-Operations-Payments-Gratuity All-POS---Location-Operations-Payments-Payment-Integrations All-POS---Location-Operations-Payments-Payment-Methods All-POS---Location-Operations-Payments-PCI-Compliance All-POS---Location-Operations-Payments-Refunds All-POS---Location-Operations-Payments-Tips---Service-Charges All-POS---Location-Operations-Payments-Toast-Mobile-Order---Pay All-POS---Location-Operations-Payments-Transactions---Checks User-Guide Toast-Web signature-threshold amounts Payments guests restaurants credit selection POS-devices checkout-process card-companies
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Manage the Guest Checkout Process</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to configure your settings in Toast Web to enable digital signatures, how to set up the tip screens, and speed up the checkout process for your guests.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="Top" name="Top"><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></a></p>
+<ul><li><a href="#Removing_digital_signatures">Remove Digital Signatures</a></li><li><a href="#Tip_and_signature_screens">Tip &amp; Signature Screens</a>
+<ul><li><a href="#config_tip_sig_screen">Configure Tip &amp; Signature Screen</a></li></ul>
+</li><li><a href="#Default_tip_amount">Select a Default Tip Amount</a></li></ul>
+<p> </p>
+<h2><a id="Removing_digital_signatures" name="Removing_digital_signatures"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Remove Digital Signatures on Devices</span></span></b></a></h2>
+<p>Digital signatures are no longer required by credit card companies. To remove digital signatures from the checkout process at your restaurant, set the order signature threshold in <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>. The threshold you configure applies to the order signature threshold total. When the order total equals or exceeds this amount, the guest will be prompted to sign.</p>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <b><i>Paymen<em><strong>ts</strong></em></i></b><em><strong>  &gt; Payment methods &gt; Payment options</strong></em>.</li><li>Under the <b><i>Credit </i></b>header, change the <b><i>Signature Threshold </i></b>field. Toast recommends adding a high threshold of about $1,000 if you would like all signatures to be removed. <br/><br/><img alt="Credit signature threshold set at $1000" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anit&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008N4YK" style="width: 452px;height: 75px;"/><div class="image-description">📷 Image: Credit signature threshold set at $1000</div></li><li><b><i>Save </i></b>and <b><i>publish</i></b> your changes.</li></ol>
+<div><br/>If you want to require your guests to sign for <em>every</em> credit transaction, set the <strong>Signature Threshold</strong> to <strong><em>$0.01</em></strong>.</div>
+<p><br/><br/> </p>
+<h2><a id="Tip_and_signature_screens" name="Tip_and_signature_screens"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Tip &amp; Signature Screens</span></span></b></a></h2>
+<p>Restaurants can select between combined and legacy tip and signature screens. Learn more below on how each screen will look for your guests and how it will affect the tip options that appear for them. <br/><br/><strong><b>Combined Tip &amp; Signature Screen: </b></strong>Displays the tip options and signature field in a single screen. Three suggested tip amounts may be configured. Additionally, the default tip amount configured in Toast Web will be displayed on the tipping screen on POS devices. Learn how to configure the default tip options <a href="#Default_tip_amount">below</a>. </p>
+<div style="margin-left: 40px;"> </div>
+<p style="margin-left: 40px;"><img alt="guest facing display tip and signature screen" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anit&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NO2V" style="width: 362.984px;height: 204px;"/><div class="image-description">📷 Image: guest facing display tip and signature screen</div></p>
+<div><br/><br/> </div>
+<h3><a id="config_tip_sig_screen" name="config_tip_sig_screen"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">Configure Tip &amp; Signature Screen</span></span></h3>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <b><i>Payments &gt; Payment methods &gt; Payment options</i></b>.</li><li>Scroll to the <b><i>Credit &gt;</i></b> <b><i>Digital Receipt Options</i></b> section. Next to <b><i>Tip &amp; Signature Flow</i></b>, select the option you prefer for your restaurant. <br/><br/><img alt="Tip &amp; Signature Flow toggle" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anit&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008N4bn" style="width: 667px;height: 332px;"/><div class="image-description">📷 Image: Tip &amp; Signature Flow toggle</div></li><li><i><b>Save</b></i> and <b><i>publish</i></b> your changes.</li></ol>
+<div> </div>
+<p><br/> </p>
+<h2><a id="Default_tip_amount" name="Default_tip_amount"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Select a Default Tip Amount</span></span></b></a></h2>
+<p>When using the combined tip and signature screen on digital receipts, you can set the tip to a defaulted amount or percentage. This can be helpful for quick-service restaurants where customers tend to sign first and realize they missed their opportunity to tip.<br/> </p>
+<ol><li>To configure tips, log into <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a> and navigate to <b><i>Front of House setup &gt;</i></b> <b><i>Order screen setup &gt; UI options</i></b>.</li><li>Scroll to the <b><i>Tipping</i></b> section.</li><li>Begin with the <strong>Choose Tip Options</strong> toggle. If <em><strong>percentages only</strong></em> OR <em><strong>dollar amounts only</strong></em> are selected, you will only select one default tip. If <em><strong>dollars and percentages</strong></em> are selected, two default tips can be selected.<br/><br/><img alt="Choose Tip Options toggle" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anit&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008N4dj" style="width: 362px;height: 79px;"/><div class="image-description">📷 Image: Choose Tip Options toggle</div><br/> </li><li>Once that selection has been made, you'll see options similar to the image below. Begin by adding amounts and/or percentages to the <strong>Customize Tip Percentages</strong> fields. Once those are complete, you may select the <em><strong>Default Tip Selection button</strong></em> you wish. If you chose dollars and percentages above, you will do this twice.<br/> <br/><img alt="Customize Tip Percentages and Default Tip Selection options" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anit&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008N4eN" style="width: 399px;height: 260px;"/><div class="image-description">📷 Image: Customize Tip Percentages and Default Tip Selection options</div><br/> </li><li>Be sure to <b><i>save </i></b>and <b><i>publish</i></b> your changes. The combined tip and signature screen will appear with the default tip you selected.</li></ol>
+<div> </div>
+<p></p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

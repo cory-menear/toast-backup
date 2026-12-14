@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Void Items, Payments, and Checks - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Voiding-Items-Payments-and-Checks" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to void items, payments, and checks."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Voiding-Items-Payments-and-Checks English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Payments All-POS---Location-Operations-Payments-Discounts---Voids User-Guide payments guest pending amounts account restaurant transaction saying cash-drawer Select-Garden-Salad digital-receipt permissions employees adjustments management preparation
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Void Items, Payments, and Checks</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to void items, payments, and checks.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="top" name="top"><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></a></p>
+<ul><li><a href="#Video"></a><a href="#overview">Void Overview</a></li><li><a href="#Void_Single_Item">Void a Single Item</a></li><li><a href="#Void_Items_with_Quantities_Greater_than_One">Void Items with Quantities Greater than One</a></li><li><a href="#Voiding_Multiple_Items_on_a_Check">Void Multiple Items on a Check</a></li><li><a href="#Void_Entire_Order">Void an Entire Check</a></li><li><a href="#Void_Existing_Payments_on_Check">Void Existing Payments on a Check</a>
+<ul><li><a href="#voiding_cash_payments">Void Cash Payments</a></li><li><a href="#voiding_cc_payments">Void Credit Card Payments</a></li></ul>
+</li><li><a href="#FAQ">Void Payment FAQ</a>
+<ul><li><a href="#q1">A guest called in saying that several days after a transaction was voided, they still have a pending payment from the restaurant for the amount that was voided. Is this normal?</a></li><li><a href="#q2">After payment is voided, how quickly will it usually show up in the account as pending, and how quickly will it end up clearing itself from the account?</a></li><li><a href="#q3">I'm trying to issue a refund on a check. Why can I only void the payment?</a></li><li><a href="#q4">I voided a payment that was locked to a cash drawer from a different device. How do I fix this for cash reporting?</a></li><li><a href="#accidental_void">One of our employees accidentally voided a payment. Can we reverse that void?</a></li></ul>
+</li></ul>
+<div style="margin-left: 40px;text-align: center;"> </div>
+<h2><a id="overview" name="overview"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Void Overview</span></span></b></a></h2>
+<p>If an item has been sent to the kitchen for preparation already and needs to be removed from an order, a void will be required. Actions that send orders to the kitchen are:</p>
+<p style="margin-left: 40px;"><em><b>Send</b> - </em>causing the order to be sent for preparation <br/><em><b>Print</b> -</em> causing the receipt/bill for the order to be printed<br/><em><b>Pay</b> -</em> causing the order to be sent for preparation and opening the payment screen</p>
+<p> </p>
+<p>Toast POS provides you with the ability to perform item-level voids or void the entire check. You can void items in an order until a payment is captured. After the payment is captured, you must refund the payment on the items. Cash payments and Toast gift card payments are considered captured at the end of that business day, which is typically set to 4:00 AM. To learn more about refunds, see <a href="https://central.toasttab.com/s/article/Issuing-a-Refund" target="_blank">Issue a Refund</a>. <br/><br/><span style="color: #ff4c00;"></span></p>
+<p><span style="color: #ff4c00;">Note:</span> </p>
+<ul style="list-style-type: disc;"><li>Voiding is a user-specific permission that can be assigned at either the <strong>Job </strong>or <strong>Employee</strong> level. If an employee lacks the necessary permission to void an item or check, a manager's override is required to complete the action.</li><li>Employees with the <strong>3.31 Void/Refund Payments (Limited to Same Day Only)</strong> permission can void payments made on the same day without requiring manager approval by accessing the payment screen and selecting the <strong>Void</strong> option.</li><li>For a comprehensive overview of permissions, employees should refer to the <a href="https://central.toasttab.com/s/article/Access-Permissions-Reference" target="_blank">Permissions Reference Guide</a> available on Toast Central.</li><li>To prevent negative balances or errors caused by voided items and payments, follow these best practices:
+<ul style="list-style-type: disc;"><li>Always verify whether payment adjustments are needed when voiding items from a check.</li><li>Ensure payments are accurately rectified by accessing the payment screen, canceling, adjusting, and completing the payment process.</li><li>If a transaction needs to be refunded, follow the necessary refund workflow rather than simply voiding the items.</li></ul>
+</li></ul>
+<h2></h2>
+<div style="margin-left: 40px;"></div>
+<div style="margin-left: 40px;text-align: center;"><span style="font-size: 11px;">This 3-minute video covers how to create void reasons in Toast Web, as well as how to void individual items on the POS and the entire check.</span></div>
+<div style="margin-left: 40px;text-align: center;"> </div>
+<p><br/><br/> </p>
+<h2><a id="Void_Single_Item" name="Void_Single_Item"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Void a Single Item</span></span></b></a></h2>
+<p>If only a single item needs to be voided, but the remainder of the order will not be altered, an item-level void can be performed. </p>
+<ol><li>Find the check on the POS through one of the following methods:
+<ol><li>Access the Payment Terminal, locate the check, and select <strong><i>Update</i>.</strong></li><li>From Quick Orders mode, select the <em><strong>Lookup</strong></em> button on the top right and enter the check number.</li><li>Select <i><b>Find Checks</b></i> under <strong>Manager Activities</strong> and search by check number and date.</li></ol>
+</li><li>From the order screen, select the item to be voided by touching the name of the item.</li><li>Once the item is highlighted, select <em><i><b>Void</b></i>.<br/></em><br/><img alt="Void button on the POS screen" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDx7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NIUJ" style="width: 423px;height: 247px;"/><div class="image-description">📷 Image: Void button on the POS screen</div><br/><br/></li><li>On the pop-up, confirm you want to <em><strong>Void item.</strong></em></li><li>If there are void reasons set up at your restaurant, you will be required to select a reason for your void. Learn more about void reasons in this Toast Central article, <a href="https://central.toasttab.com/s/article/Add-Void-Reasons" target="_blank">Add Void Reasons</a>.</li><li>Once confirmed, the item appears marked out in the check details with the words <em><strong>VOIDED</strong></em>.<br/><br/><img alt="Voided item example" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDx7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000079fW2" style="width: 213px;height: 331px;"/><div class="image-description">📷 Image: Voided item example</div><br/> </li></ol>
+<p><span style="color: #ff4c00;">Note: </span>If you've voided an item on a check where payment has already been made, you can <a href="#Void_Existing_Payments_on_Check">adjust the payment</a> to reflect those changes. <br/><br/>Want to practice? Select the button below! For an optimal interactive experience, we suggest accessing with a computer.<br/> </p>
+<div style="text-align: center;"><a href="https://www.iorad.com/player/2366550/POS-FoH-Training--How-to-Adjust-a-Check#trysteps-1" style="display: inline-block;padding: 11px 24px 13px;font-size: 16px;margin: 0 0.3em 0.3em 0;border-radius: 8px;text-decoration: none;font-weight: 600;color: #ffffff;background-color: #5069c3;text-align: center;transition: all 0.2s;" target="_blank">Practice: Adjust a Check </a></div>
+<p><br/></p>
+<p> </p>
+<h2><a id="Void_Items_with_Quantities_Greater_than_One" name="Void_Items_with_Quantities_Greater_than_One"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Void Items with Quantities Greater than One</span></span></b></a></h2>
+<p>A user with adequate permissions to void items can partially void items with quantities of more than one.<br/><br/>Follow the video example below to learn how to void multiple items at once on a check. In this example, the guest has ordered three Garden Salads. The guest wants to cancel 2 of the 3 Garden Salads, so you need to void all but one.</p>
+<ol><li>Select <em><strong>Garden Salad</strong></em> to edit the item, and then select the <b><i>Void</i></b> button. </li><li>The POS recognizes that the item has a quantity greater than one and will prompt you to key in the quantity to void.</li><li>Select <i><b>Done </b></i>to confirm the void. </li><li>Once confirmed, you may have to select a reason to void (if void reasons are configured).</li></ol>
+<p> </p>
+<p>Entering the quantity for the check to be updated and to reflect the remaining order, which is now one Garden Salad.<br/><br/><img alt="Steps to enter a quantity that needs to void" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDx7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000079fcF" style="width: 642px;height: 362px;"/><div class="image-description">📷 Image: Steps to enter a quantity that needs to void</div><br/><br/><span style="color: #ff4c00;">Note: </span>If you've voided an item on a check where payment has already been made, you can <a href="#Void_Existing_Payments_on_Check">adjust the payment</a> to reflect those changes. <br/><br/><br/> </p>
+<h2><a id="Voiding_Multiple_Items_on_a_Check" name="Voiding_Multiple_Items_on_a_Check"><span style="color: #ff4c00;"><b><span style="font-size: 20px;">Void Multiple Items on a Check</span></b></span></a></h2>
+<ol><li>To void multiple items on a check, first, make sure that your device is configured to edit multiple items. To do this, navigate to <em><strong>Device Setup </strong></em>from the homepage of the Toast app. </li><li>Scroll to <i><b>Default Item Selection Mode</b></i> in the <strong>Order Screen</strong> section, and ensure that <i><b>Multiple items</b></i> is selected. </li><li>Next, on an order, select the items that need to be voided. They will appear highlighted as shown below.</li><li>Select <i><b>Void</b></i>, then confirm that you want to void the items.<br/><br/><img alt="multiple items selected, void button visible" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDx7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000079fWR" style="width: 621px;height: 350px;"/><div class="image-description">📷 Image: multiple items selected, void button visible</div></li><li>The voided items will then appear crossed off, and their amounts will be removed from the check's total. </li></ol>
+<p><br/><span style="color: #ff4c00;">Note: </span>If you've voided an item on a check where payment has already been made, you can <a href="#Void_Existing_Payments_on_Check">adjust the payment</a> to reflect those changes. <br/><br/><br/> </p>
+<h2><a id="Void_Entire_Order" name="Void_Entire_Order"><b><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Void an Entire Check</strong></span></span></b></a></h2>
+<p>In some cases, an entire order may need to be voided.</p>
+<ol><li>Find the check on the POS using one of the following methods: 
+<ol><li>Access the Payment Terminal, locate the check, and select <strong><i>UPDATE</i>.</strong></li><li>From the Quick Order screen, select the <em><strong>Lookup</strong></em> button on the top right and enter the check number.</li><li>Select <i><b>Find Checks</b></i> under<strong> Manager Activities</strong> and search by check number and date.</li></ol>
+</li><li>From the check details, select the overflow menu button in the top right corner (three dots).</li><li>From the drop-down menu, select <em><strong>Void order</strong></em>.<br/><br/><img alt="void order option on drop-down menu" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDx7&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NIVW" style="width: 272px;height: 294px;"/><div class="image-description">📷 Image: void order option on drop-down menu</div></li><li>If any void reasons are configured, select the appropriate option before the order is voided.</li></ol>
+<p><br/>Check out this Toast Central article, <a href="https://central.toasttab.com/s/article/Bulk-Check-Management?r=2691&amp;ui-knowledge-components-aura-actions.KnowledgeArticleVersionCreateDraftFromOnlineAction.createDraftFromOnlineArticle=1" target="_blank">Bulk Check Management</a>, to learn more about voiding checks in bulk. <br/><br/><span style="color: #ff4c00;">Note: </span>If you've voided a check where payment has already been made, you can <a href="#Void_Existing_Payments_on_Check">adjust the payment</a> to reflect those changes. <br/><br/><br/> </p>
+<h2><a id="Void_Existing_Payments_on_Check" name="Void_Existing_Payments_on_Check"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Void Existing Payments on a Check</span></span></b></a></h2>
+<p>A number of scenarios can arise in which a user may need to void the payment or payments that were taken to satisfy a guest's bill. This can easily be done with a few taps from the ordering screen. If you need to void a payment to refund a guest's money, follow the steps below. Voiding a payment differs from refunding a transaction—selecting 'Void' cancels the payment but retains details of the order. If you need to void a payment to refund a guest's money, follow the steps below.<br/> </p>
+<h3><a id="voiding_cash_payments" name="voiding_cash_payments"><span style="color: #ff4c00;"><span style="font-size: 18px;">Void Cash Payments</span></span></a></h3>
+<ol><li>Navigate to <em><strong>Closed Checks</strong></em> in the payment terminal and locate the check you want to void payment on.   
+<ol><li><span style="color: #ff4c00;">Note: </span>If you're voiding a cash payment on a device locked to a cash drawer, make sure the payment is voided on that drawer to avoid cash discrepancies. If you voided a cash payment from a different device, follow the steps in the <a href="#FAQ">FAQ section</a> of this article to correct the error. </li></ol>
+</li><li>Open the check, and select <i><b>Pay</b></i> to enter the payment screen of the check. This is the screen where the payment can be viewed and adjusted if necessary. </li><li>Select <i><b>Void</b></i>. This action cannot be undone, so as a safeguard against accidental voids, Toast will prompt the user to confirm the action before it is performed. </li><li>If<em><strong> Digital Receipts</strong></em> is turned on, you may be prompted to select a receipt option for the void. This would confirm to the guest that the void was processed for their records. Learn more about digital receipt settings in this Toast Central article, <a href="https://central.toasttab.com/s/article/Basic-Digital-Receipt-Configuration" target="_blank">Get Started With Digital Receipts</a>.</li><li>Once a selection is made, you'll be directed back to the payment screen, where you can enter a new payment or follow the steps to void the entire check. </li></ol>
+<p><br/><br/> </p>
+<h3><a id="voiding_cc_payments" name="voiding_cc_payments"><span style="color: #ff4c00;"><span style="font-size: 18px;">Void Credit Card Payments </span></span></a></h3>
+<p>An authorized credit card payment can only be voided and/or adjusted if the payment has <strong>not</strong> been batched or captured, which typically happens during the end-of-night credit card batch process.  </p>
+<ol><li>Navigate to <em><strong>Closed Checks</strong></em> and locate the check you want to void payment on.</li><li>Open the check and select <i><b>Pay</b></i> to enter the payment screen of the check. This is the screen where the payment can be viewed and adjusted if necessary.</li><li>Select the card payment you wish to adjust.</li><li>Select the <strong><em>Adjust</em></strong> button, and then choose the appropriate option to adjust the balance. </li><li>Select <strong><em>Done</em></strong> and close the check.</li></ol>
+<p> </p>
+<p>For more detailed instructions on adjusting credit card payments, see this Toast Central article, <a href="https://central.toasttab.com/s/article/Adjusting-Credit-Card-Payments-1492794694935" target="_blank">Adjust Credit Card Payments</a>.</p>
+<p><br/><br/><br/> </p>
+<h2><a id="FAQ" name="FAQ"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Void Payment FAQ</span></span></b></a></h2>
+<ul></ul>
+<h3><a id="q1" name="q1"><span style="color: #ff4c00;">A guest called in saying that several days after a transaction was voided, they still have a pending payment from the restaurant for the amount that was voided. Is this normal?</span></a></h3>
+<p style="margin-left: 40px;">Yes, it is common to have a pending transaction for a voided payment within the banking world. The card may be pre-authorized for the amount that is swiped or keyed, and funds can be held from the guest's available balance. <br/><br/>The bank's system is not aware that the payment is voided. It waits a pre-determined amount of time (varies by bank) and, if not settled within that time, releases the money back. <br/> </p>
+<h3><a id="q2" name="q2"><span style="color: #ff4c00;">After payment is voided, how quickly will it usually show up in the account as <em>pending</em>, and how quickly will it end up clearing itself from the account?</span></a></h3>
+<p style="margin-left: 40px;">How quickly will a voided payment show up in the account as pending and how quickly the voided payment will clear itself from the account is all dependent on each bank's own policy about these timeframes. Typically only a few business days are allowed before a pending charge must be released back to the customer if it does not settle. Voided payments can take up to 1-2 weeks before the bank refunds the money to the customer. If you see a payment as "void" in Toast, advise your guest to contact their bank if the refund is taking longer than expected. Sometimes voids look a little different than a refund on a bank statement, and your guest may overlook it. <br/> </p>
+<h3><a id="q3" name="q3"><span style="color: #ff4c00;">I'm trying to issue a refund on a check. Why can I only void the payment?</span></a></h3>
+<p style="margin-left: 40px;">Issuing a refund is something that can only be done with payments that have already been captured and batched. If the payment has not been captured and batched, the payment should be voided, and your customer is not charged.<br/><br/><span style="color: #ff4c00;">Note:</span> Voided payments may still show as a pending amount on your customer's banking statement. Depending on your customer's bank, it should drop off in 1-3 business days.<br/> </p>
+<h3><a id="q4" name="q4"><span style="color: #ff4c00;">I voided a payment that was locked to a cash drawer from a different device. How do I fix this for cash reporting?</span></a></h3>
+<p style="margin-left: 40px;">If you've voided a cash payment that was locked to a cash drawer from a different device, you'll see a cash overage or shortage for that drawer. To fix this error for cash reporting:</p>
+<ol><li style="margin-left: 40px;">Navigate to the <a href="https://central.toasttab.com/s/article/Using-the-Sales-Exception-Report-to-Identify-Voided-Payments-and-Items-for-Re-Opened-Checks" target="_blank">Voided Payments report</a> by selecting <em><strong>Reports</strong></em> &gt; <em><strong>Cash and loss management</strong></em> &gt; <em><strong>Voided payments</strong></em> in Toast's back-end.</li><li style="margin-left: 40px;">Adjust the date and location filters on the report, and check to see if any cash voids match up to the overage or shortage amount on the cash drawer.</li><li style="margin-left: 40px;">Once you've identified the check with the void, you can adjust your balance with a cash out/cash in entry. You may wish to add a note to clarify the entry, such as "Cash correction for check #4" -- or whatever works for your restaurant. To learn more about adjusting your cash drawer balance, see this Toast Central article, <a href="https://central.toasttab.com/s/article/Adjusting-Your-Starting-Cash-Drawer-Balance#reports" target="_blank">Adjust Starting Cash Drawer Balance</a>. </li></ol>
+<div style="margin-left: 40px;"> </div>
+<h3><a id="accidental_void" name="accidental_void"></a> <span style="color: #ff4c00;">One of our employees accidentally voided a payment. Can we reverse that void, or unvoid the payment?</span></h3>
+<p style="margin-left: 40px;">To reverse or unvoid a voided payment, follow these steps:</p>
+<ol><li>Locate the check in question in <strong>Find Checks</strong>.</li><li>Select <em><strong>Actions </strong></em>&gt; <em><strong>Void Reversal</strong></em>.
+<ul><li>If you do not see the option, check to ensure you have the <strong>3.31 Void / Refund Payments (Limited to Same Day Only) </strong>permission on your employee profile.</li><li>If you have the necessary permissions but cannot complete the void reversal, please contact Customer Care to request a void reversal. Be sure to have the check information ready.</li></ul>
+</li></ol>
+<p> </p>
+<p style="padding-left: 40px;"><span style="color: #ff4c00;">Note:</span> A void reversal must generally be processed on the same day the voided payment was made. Certain payment types may have restrictions on void reversals through the standard refund workflow.</p>
+<p><br/><br/> </p>
+<h2><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Additional Resources</span></span></b></h2>
+<div style="left: 21px;top: 8110.22px;">
+<ul><li><a href="https://central.toasttab.com/s/article/Voiding-Toast-Gift-Card-Payments-on-Online-Orders" target="_blank">Void Toast Gift Card Payments on Online Orders</a></li><li><a href="https://central.toasttab.com/s/article/Voiding-Payments-on-Online-Orders" target="_blank">Void Payments on Online Orders</a></li></ul>
+</div>
+<div id="" style="left: 100px;top: 4962.95px;"><br/></div>
+<div id="" style="left: 60px;top: 1710.94px;"> </div>
+<div id="" style="left: 99.9844px;top: 4333.83px;"> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

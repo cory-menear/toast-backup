@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Toast Data Exports Overview - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Automated-Nightly-Data-Export-1492723819691" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to configure data exports for use with a third-party system."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Automated-Nightly-Data-Export-1492723819691 English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Reporting---Business-Analytics All-POS---Location-Operations-Reporting---Business-Analytics-Analytics-Integrations All-POS---Location-Operations-Reporting---Business-Analytics-Cash-Management-Reports All-POS---Location-Operations-Reporting---Business-Analytics-Employee-Performance-Reports All-POS---Location-Operations-Reporting---Business-Analytics-Payment-Reports All-POS---Location-Operations-Reporting---Business-Analytics-Performance-Benchmarking All-POS---Location-Operations-Reporting---Business-Analytics-Sales-Reports All-POS---Location-Operations-Reporting---Business-Analytics-Toast-Now User-Guide restaurants Toast-Customer third-party keys reporting selecting folders Cyberduck Notes-Doc Toastweb keyboard username platform permission closeout back-end
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Toast Data Exports Overview</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to configure data exports for use with a third-party system.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="back-to-top" name="back-to-top"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#Data-export-overview" target="_self">Data Exports Overview</a></li><li><a href="#configuring-exports" target="_self">Configure Exports</a></li><li><a href="#steps" target="_self">Steps to Create SSH and Connected to SFTP via Cyberduck &amp; Terminal</a>
+<ul><li><a href="#steps" target="_self">Third-Party Vendor Access</a></li><li><a href="#cyberduck" target="_self">Access Files via Cyberduck</a></li><li><a href="#terminal" target="_self">Access Files via the Terminal</a></li></ul>
+</li><li><a href="#security">Data Exports Security</a></li><li><a href="#MissingData" target="_self">Missing/Incomplete Data</a></li></ul>
+<p> </p>
+<h2><a id="Data-export-overview" name="Data-export-overview"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Data Exports Overview</span></span></strong></h2>
+<p><span class="wysiwyg-font-size-medium">Some restaurants may have third-party systems that need to import data from Toast on a regular basis. To support this, Toast allows you to configure automated nightly exports for the following data types:</span><span class="wysiwyg-font-size-medium"></span></p>
+<p> </p>
+<ul><li><strong>Sales/Finance</strong>
+<ul><li>Order Details</li><li>Payment Details</li><li>Item Selection Details</li><li>Modifier Selection Details</li><li>Kitchen Details</li><li>Cash Management</li><li>Product Mix (All Items)</li></ul>
+</li><li><strong>Labor/Employee</strong>
+<ul><li>Time Entries</li></ul>
+</li><li><strong>Accounting</strong>
+<ul><li>Accounting</li></ul>
+</li><li><strong>Configuration</strong>
+<ul><li>Menu</li></ul>
+</li></ul>
+<p> </p>
+<p><span class="wysiwyg-font-size-medium">These are the same export files that can be manually downloaded from the online reports on Toast Web (your restaurant's back-end).</span><br/> </p>
+<p><span class="wysiwyg-font-size-medium">Exports are typically generated within one hour after each restaurant's configured closeout hour. By default, the closeout hour for a restaurant is 4:00 a.m. in the local timezone. Each export file will contain the relevant data for the previous business day.</span><br/> </p>
+<p><span class="wysiwyg-font-size-medium">This feature exports a day's worth of reports per location at a time, not aggregated data for a date range. Data is stored for seven days before being cycled out.</span><br/> </p>
+<p><span class="wysiwyg-font-size-medium">If your location is part of a multi-location group within Toast, the login credentials Toast provides will give access to the exported data of all locations within the group. Each location will have its own numbered folder. You can download a report of your Restaurant Number Mappings <a href="https://www.toasttab.com/restaurants/admin/export/restaurantidmapping" target="_blank">here</a> after logging in to </span><a href="https://www.toasttab.com/login" target="_blank"><span class="wysiwyg-font-size-medium">Toast Web</span></a><span class="wysiwyg-font-size-medium">.</span><br/><br/><a href="#back-to-top" target="_self">Back to top</a><br/> </p>
+<h2><a id="configuring-exports" name="configuring-exports"></a><b><span style="color: #ff4c00;"><span style="font-size: 20px;"><span class="wysiwyg-font-size-x-large">Configure Exports</span></span></span></b></h2>
+<p><span class="wysiwyg-font-size-medium">Only users with the <strong>8.3 Data Export Config</strong> permission can modify the data export</span> <span class="wysiwyg-font-size-medium">setup for your restaurant group. </span><span class="wysiwyg-font-size-medium">Once a user has been granted this permission, the Data Exports configuration page will be visible via <em><strong>Reports</strong></em> &gt; <em><strong>Settings</strong></em> &gt; <em><strong>Data Exports</strong></em>.</span><br/> </p>
+<p><span class="wysiwyg-font-size-medium">If your restaurant's group has not yet been set up for exports, you'll see the following warning on that page:</span></p>
+<p> </p>
+<p><img alt="warning message" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV000008ViRZ"/><div class="image-description">📷 Image: warning message</div> <br/>  </p>
+<p><span class="wysiwyg-font-size-medium">Once you've contacted Toast Customer Care and they've set up your access, you'll be able to enable and configure the different exportable data types. You can choose the name and order of the columns you'd like to export. This order and selection will remain consistent even as the default reporting columns on the web change with new Toast releases.</span></p>
+<p> </p>
+<p><img alt="Data Export Configuration" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV000008VYqQ"/><div class="image-description">📷 Image: Data Export Configuration</div> <br/> </p>
+<p><span class="wysiwyg-font-size-medium">As indicated in the image above, if your restaurant is part of a restaurant group, the export configuration will apply to all restaurants in that group.</span><br/><br/><a href="#back-to-top">Back to top</a><br/> </p>
+<h2><a id="steps" name="steps"></a><span class="wysiwyg-font-size-medium"><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Create SSH and Connect to SFTP via Cyberduck &amp; Terminal</span></span></strong></span></h2>
+<p><span class="wysiwyg-font-size-medium">The steps to create a public SSH (Secure Shell) key and add the key in Toast Web are described in our </span><a href="https://doc.toasttab.com/doc/platformguide/adminSshKeys.html" target="_blank"><span class="wysiwyg-font-size-medium">platform guide</span></a><span class="wysiwyg-font-size-medium">.</span><br/><br/><a href="#back-to-top">Back to top</a><br/> </p>
+<h3><a id="vendors" name="vendors"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Third-Party Vendor Access for Data Exports</span></span></h3>
+<ol><li>Third-party vendors (partners of restaurants) would be required to follow the above process and generate their own SSH key(s). </li><li>The third-party vendor would then share their SSH public key with the restaurant user contact. </li><li>The restaurant user would then add the third-party vendor's SSH key to the Toast back-end on the SSH keys page (see images above). </li><li>When the steps above are completed, the third-party vendor will be able to access data exports by using the customer's SFTP username, server URL, and third-party's SSH key. </li></ol>
+<p><br/><a href="#back-to-top">Back to top</a><br/> </p>
+<h3><a id="cyberduck" name="cyberduck"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">Access Data Export Files via Cyberduck</span></span></h3>
+<ol><li>In Toast Web, navigate to <em><strong>Internal Tools &gt; Toast Restaurant Setup &gt; Toast Restaurant Setup</strong></em>.<br/><br/><img alt="Internal Tools in Toast Web" height="345" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000RAqDt" width="638"/><div class="image-description">📷 Image: Internal Tools in Toast Web</div> <br/><br/></li><li>On the <strong>Toast Restaurant Setup</strong> page, <strong>copy the Data Export User</strong> for the location and put this in a <strong>Notes Doc</strong>. You will need this to access the folder in <strong>Cyberduck</strong>.<br/><br/><img alt="Copy the Data Export User" height="421" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000RAtgP" width="639"/><div class="image-description">📷 Image: Copy the Data Export User</div> <br/><br/></li><li>Create an <strong>SSH Key</strong> for the location and add it to their Toast Account. Refer to <a href="https://toasttab.atlassian.net/wiki/spaces/INTSUP/pages/3882910405" target="_blank">Creating SSH Keys &amp; Adding To Toast Web.</a></li><li>Once the key is added, you can access the location through <strong>Cyberduck</strong>.
+<ol><li>If you do not have Cyberduck downloaded, use this <a href="https://cyberduck.io/download/" target="_blank">link </a>to download it to your computer.</li></ol>
+</li><li>Next, open <strong>Cyberduck </strong>and select the <strong><em>Open Connection </em></strong>option.<br/><br/><img alt="Open Connection" height="262" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000RAsUF" width="313"/><div class="image-description">📷 Image: Open Connection</div> <br/><br/></li><li>Copy the <strong>Server URL</strong> from the <strong>SSH Key</strong> page on the Toast Web account. Paste this into the <strong>Server Field</strong> in Cyberduck.<br/><br/><img alt="Server URL" height="185" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000RAuB3" width="319"/><div class="image-description">📷 Image: Server URL</div> <br/><br/></li><li>Set the top drop-down to <strong><em>SFTP File Transfer Protocol</em></strong>.
+<ol><li>Paste the <strong>Data Export</strong> user from the <strong>Restaurant Setup</strong> page into the <strong>Username </strong>field, and leave the <strong>password </strong>field blank.</li><li> Select the private SSH file on your device to get it to connect. <em><strong><br/><br/><img alt="Set the SSH Private Key" height="241" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000RAdrm" width="284"/><div class="image-description">📷 Image: Set the SSH Private Key</div> <br/><br/></strong></em></li></ol>
+</li><li>Select the <em><strong>Connect Button,</strong></em> then select <em><strong>Allow </strong></em>for <strong>Unknown Fingerprint.<br/><br/><img alt="Select the Connect Button then Allow for Unknown Fingerprint" height="354" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000RAv5V" width="313"/><div class="image-description">📷 Image: Select the Connect Button then Allow for Unknown Fingerprint</div> <br/><br/></strong></li><li>Cyberduck will open the <strong>S3 Bucket</strong>. In this pop-up up you will see folders that contain the <strong>Data Export Information.<br/><br/><img alt="S3 Bucket" height="399" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000RAf2M" width="474"/><div class="image-description">📷 Image: S3 Bucket</div> <br/></strong></li></ol>
+<p> </p>
+<p>When you have completed your work with the Data Export, remove your SSH Key from the locations account through the SSH Key Page.</p>
+<p><br/><a href="#back-to-top">Back to top</a><br/> </p>
+<h3><a id="terminal" name="terminal"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">Access Data Export Files via the Terminal</span></span></h3>
+<p>To access files via the terminal, please follow these steps:</p>
+<p> </p>
+<ol><li>Navigate to <strong>Terminal </strong>on your Mac by simultaneously selecting <em><strong>Command </strong></em>and the <em><strong>space bar,</strong></em> then search for <strong>Terminal. </strong>The following window should appear on your screen.<br/><br/><img alt="Navigate to Terminal on Mac" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000RAbBd"/><div class="image-description">📷 Image: Navigate to Terminal on Mac</div> <br/><br/></li><li>Next, type in the command <strong>ssh-keygen</strong> and select <em><strong>Enter </strong></em>on your keyboard to begin the process of generating the <strong>SSH keys. <br/></strong></li><li>Select <em><strong>Enter </strong></em>on your keyboard to save the file in your <strong>users/.ssh/id_rsa folder.</strong>
+<ol><li><span style="color: #ff4c00;">Note:</span> You do not have to enter any information for the passphrase and can just select <strong><em>Enter </em></strong>twice to bypass.<br/><br/><strong><img alt="ssh-keygen" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000RAbht"/><div class="image-description">📷 Image: ssh-keygen</div></strong><br/><br/></li></ol>
+</li><li>Type in the command <strong>cat .ssh/id_rsa.pub</strong> and select <strong><em>Enter </em></strong>again to create your <strong>ssh-rsa key</strong>.<br/><br/><img alt="cat .ssh/id_rsa.pub" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000RAbzd"/><div class="image-description">📷 Image: cat .ssh/id_rsa.pub</div> <br/><br/></li><li><strong>Highlight and copy the SSH key</strong> below, starting with <strong>ssh-rsa</strong> to the right before where your name begins on the screen.
+<ol><li><span style="color: #ff4c00;">Note:</span><strong> DO NOT</strong> include the space in front of your name. For example, in the screenshot above, you should highlight and copy the following:<br/><br/>ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCW38C1+EtwqrQhYMNg+Btl1EqVjzCPx3nnko7+hv/DrZeHcGnokluCA6jACn8UviRYxfFDictXwr70DAvP1y59jG7LjbRZL5pteWvJKG4t8CfR3LZkc4TUT6OALAcY5XRLh7/2Sf1PWG8miemOhXJX/2YD4cR6EvBR23w/CHiX7fAcpE/61TtBi4BZ8uB1ucQvCN9dRbp42VBWwXGSMMmwqGr2larvKeEIWw+ROYTKH0FNlS7k7377LZ12gG21cYu9PNhX9vnyiN2N5Zcfdpj5ecfGs69QHORv3zz1ZzxQY0pczOdQzT8j+QKyWhCC4OABz/12kjeJGtgHG2djxBe9hSjwnOtbuCU7wegHpZ8Ajs9MKBL2J+96v0FMbU675Ky70aQE7KgHpxYAQTXp7Qnw3e22enPI9v7Oe5R+N5U9l0abIOSd7n5vPmVCS2J0apIgVUVHrrDemgq7qiR7xD6Ll6LWV9e4e094GSKtvCA70EvvzUcCkbtcrgZC7OYwGL0=<br/><br/></li></ol>
+</li><li>In <strong>Toast Web</strong>, navigate to <strong><em>Reports &gt; Settings &gt; SSH Keys.</em></strong></li><li>Select <em><strong>Add New Key.</strong></em><br/><br/><img alt="Add New Key" height="162" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000RAcIz" width="545"/><div class="image-description">📷 Image: Add New Key</div> <br/><br/></li><li>Copy and paste your <strong>SSH key</strong>, then select<strong><em> Add key.</em></strong></li><li>Once added, the setup is completed.<br/><br/><img alt="Add SSH Keys" height="381" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000RAcfZ" width="395"/><div class="image-description">📷 Image: Add SSH Keys</div> </li></ol>
+<p> </p>
+<p><a href="#back-to-top">Back to top</a></p>
+<p> </p>
+<h2><a id="security" name="security"></a><b><span style="color: #ff4c00;"><span style="font-size: 20px;"><span class="wysiwyg-font-size-x-large">Data Exports Security</span></span></span></b></h2>
+<p><span class="wysiwyg-font-size-medium">The contents of your restaurant group's folder can only be accessed by users who have generated their SSH key and whose public keys are added to the Toast Web, following the process above. You cannot view other restaurant groups' data and vice versa. <br/><br/>If your public key is compromised, that key's access can be revoked by selecting the <strong><em>Delete </em></strong>icon next to the public key list and generating a new key to add to Toast Web. </span><br/> </p>
+<p><img alt="SSH Keys page" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDy4&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV000008VQha"/><div class="image-description">📷 Image: SSH Keys page</div></p>
+<p> </p>
+<p><a href="#back-to-top">Back to top</a></p>
+<p> </p>
+<h2><span style="color: #ff4c00;"><strong><a id="MissingData" target="_blank"></a>Missing/Incomplete Data</strong></span></h2>
+<p><strong>Once Data Exports</strong> are processed, the data within the export will remain the same as of the time/day it was exported. Any alterations made to a previous day's sales/reporting in Toast after the files are exported will not be reflected in the data export, as it does not automatically update data.</p>
+<p> </p>
+<p><strong>Sale Dates</strong> with altered data cannot be recent to the Data Export. Reports in Toastweb will need to be exported manually in order to export reports with changed or altered information.  </p>
+<p> </p>
+<p>Alternatively, a <strong>Reporting Partner</strong> can be used to allow for updates to be re-pulled as needed by the Partners platform. Please navigate to <strong><em>My Integrations</em></strong> on your ToastWeb account to see a list of currently available Reporting Integrations.</p>
+<p> </p>
+<p><a href="#back-to-top">Back to top</a></p>
+<p> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

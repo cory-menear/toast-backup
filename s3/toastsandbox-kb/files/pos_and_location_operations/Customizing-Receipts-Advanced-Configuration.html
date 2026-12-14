@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Customize Receipts: Advanced Configuration - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Customizing-Receipts-Advanced-Configuration" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="You can customize your itemized receipts, configure tip lines, change how modifiers appear, and more."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Customizing-Receipts-Advanced-Configuration English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Payments All-POS---Location-Operations-Payments-Transactions---Checks User-Guide guest-receipts house-account credit-card survey-code settings special-requests printing show mobile-payments room-charge discounted-amount Promo-Area
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Customize Receipts: Advanced Configuration</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> You can customize your itemized receipts, configure tip lines, change how modifiers appear, and more.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="top" name="top"><span style="font-size: 18px;"><span style="color: #ff4c00;">In this Article:</span></span></a></p>
+<ul><li><a href="#large_order_numbers">Add a Large Order Number on Receipts</a></li><li><a href="#guest_count">Show Guest Count</a></li><li><a href="#Print_Guest_Details">Print Guest Details for Takeout &amp; Delivery</a></li><li><a href="#free_items_mods">Show Free Items/Modifiers on Dine-in Receipts</a>  </li><li><a href="#Hide_All_Modifiers">Hide All Modifiers</a></li><li><a href="#special_requests">Show Free Special Requests on Dine-in Receipts</a></li><li><a href="#discount_totals">Show Discount Totals</a></li><li><a href="#itemized_receipts">Enable Itemized Receipts</a></li><li><a href="#Configuring_Receipt_Tip_Lines">Configure Receipt Tip Lines</a></li><li><a href="#roomcharge">Display a Room Charge Prompt</a></li><li><a href="#guest_count">Add a Promotional Area for Printed and Digital Receipts</a></li><li><a href="#AddingaSurveyCodetoPrintedandDigitalReceipts">Add a Survey Code to Printed and Digital Receipts</a></li><li><a href="#charity_tip_line_configuration">Charity Tip Line Configuration</a></li><li><a href="#Closed_Check_Receipt">Closed Check Receipt</a></li><li><a href="#CreditCArdReceipts">Credit Card Receipt Printing on POS Orders</a></li><li><a href="#house_accounts">Show House Account Name</a></li><li><a href="#single_item_quant">Show Item Quantities</a></li><li><a href="#barcodes" target="_self">Enable Guest Receipt Barcodes</a></li></ul>
+<p><br/>You can access your receipt configuration in Toast Web by navigating to <b><i>Payments </i></b>&gt; <strong><em>Checks &amp; receipt setup </em></strong>&gt; <strong><em>Guest receipt setup. </em></strong>On this page, use the instructions throughout this article to further customize your receipt setup. <br/> </p>
+<h2><span style="font-size: 20px;"><b><a id="large_order_numbers" name="large_order_numbers"><span style="color: #ff4c00;">Add a Large Order Number to Receipts</span></a></b></span></h2>
+<p>You can configure your printed receipts to show the order number in large font (about 32 point font) in the header. This will appear above your restaurant logo (if enabled) at the top of the receipt. <br/><br/>To enable this, scroll down to the <strong>Advanced</strong> header and toggle the <strong>Show Large Order Number in Receipt Header</strong> to the <i><b>Show Order Number</b></i> option. <strong><em>Save</em></strong> and <strong><em>publish</em></strong> your changes.</p>
+<p><br/><br/> </p>
+<h2><span style="font-size: 20px;"><a id="guest_count" name="guest_count"><span style="color: #ff4c00;"><b>Show Guest Count</b></span></a></span></h2>
+<p>If enabled, receipts for dine-in orders will display the guest count based on the number of guests entered at the beginning of the order. To use this feature, set the <strong>Show Guest Count</strong> setting to <strong><em>Show guest count</em></strong>. <strong><em>Save</em></strong> and <strong><em>publish</em></strong> your changes.</p>
+<p><br/><span style="color: #ff4c00;">Note:</span> If you split the check, each check will reflect the total number of guests from the original check.</p>
+<div><br/></div>
+<p> </p>
+<h2><a id="Print_Guest_Details" name="Print_Guest_Details"><span style="color: #ff4c00;"><span style="font-size: 20px;"><b>Print Guest Details for Takeout &amp; Delivery</b></span></span></a></h2>
+<p>You may want to include guest information (name, phone number, etc.) on takeout and delivery receipts in order to identify the correct individual to receive the order. In some cases, takeout and delivery orders may be placed in an area where others can view guest information included on tickets, or your staff may not need all of the guest information printed on the ticket to complete the order. In either case, you can choose how much guest information should be made visible on the receipt.<br/><br/>For both the <strong>Print Guest Details - Takeout</strong> and <strong>Print Guest Details - Delivery</strong> settings, choose your desired configuration from the following options:</p>
+<ul><li>Include full guest details (name, phone number, address, email)</li><li>Include guest's first name and last initial only</li><li>Don't include guest details</li></ul>
+<p><strong><em>Save</em></strong> and <strong><em>publish</em></strong> any changes.</p>
+<div style="margin-left: 40px;"> </div>
+<div></div>
+<div> </div>
+<h2><span style="font-size: 20px;"><a id="free_items_mods" name="free_items_mods"><span style="color: #ff4c00;"><b>Show Free Items/Modifiers on Dine-In Receipts</b></span></a></span></h2>
+<p>To avoid guest confusion, you can set up your receipts to show zero-dollar ($0) items and modifiers like water. There are two settings separate settings for this: <strong>Free Items </strong>and <strong>Free Modifiers</strong>. Select <b><i>Show<strong><em> </em></strong></i></b>or <strong><em>Don't show</em></strong> as desired, and then <strong><em>save</em></strong> and <strong><em>publish</em></strong> your changes.<br/> </p>
+<p><span style="color: #ff4c00;">Note: </span>The <strong>Item Modifiers</strong><i><b> </b></i>setting must be set to <i><b>Always Display Item Modifiers </b></i>in order to see the <strong>Free Modifiers </strong>setting.<br/> </p>
+<div></div>
+<p> </p>
+<h2><span style="font-size: 20px;"><a id="Hide_All_Modifiers" name="Hide_All_Modifiers"><span style="color: #ff4c00;"><b>Hide All Modifiers</b></span></a></span></h2>
+<p>You can configure your receipts to hide all modifiers and only show the “parent” items on receipts. <br/><br/>This is controlled by the <strong>Item Modifiers </strong>setting. Note that this setting houses all other modifier config options for receipts. The other modifier configuration options will show if this setting is enabled and remain hidden if disabled. </p>
+<ul><li><i><b>Don’t display item modifiers</b></i> - Only parent items will show on the receipt. Paid modifier prices will always roll up into the price of the parent item.<span style="font-size: 16px;">​​​​</span></li><li><i><b>Always display item modifiers</b></i> - Additional configuration options will appear, allowing you the same granular control over how modifier prices and free modifiers will appear on receipts.</li></ul>
+<p><span style="color: #ff4c00;">Note:</span> This feature doesn’t affect any existing behavior. <br/><br/>You can also control how your modifiers appear on the screen. If you'd like to learn more about modifier consolidation, see <a href="https://central.toasttab.com/s/article/Advanced-Modifier-Configuration?r=71&amp;ui-knowledge-components-aura-actions.KnowledgeArticleVersionCreateDraftFromOnlineAction.createDraftFromOnlineArticle=1" target="_blank">Configure Modifier Display Options</a>.</p>
+<p><br/><br/> </p>
+<div>
+<h2><span style="font-size: 20px;"><a id="special_requests" name="special_requests"><span style="color: #ff4c00;"><b>Show Free Special Requests on Dine-In Receipts</b></span></a></span></h2>
+<p>You can set up your dine-in receipts (printed and digital) to show/hide zero-dollar special requests, like "Add 'Happy Birthday, Dad'" to a dessert. To enable your receipts to display these free requests, select <i><b>Show free special requests on Dine-In receipts</b></i> for the <strong>Special Requests</strong> setting. <strong><em>Save</em></strong> and <strong><em>publish</em></strong> any changes.<br/><br/><span style="color: #ff4c00;">Note: </span>This configuration will <em>not</em> affect the behavior for Takeout/Delivery receipts. Special requests should always print on these receipts.<br/><br/>This setting will default to the same configuration you've set for the <strong>Show Free Modifiers</strong><i> </i>setting. For example, if you've chosen to <i><b>Show free modifiers on Dine-In receipts</b></i>, then <i><b>Show free special requests on Dine-In</b> </i><b><i>receipts</i> </b>will be selected, by default.</p>
+<br/></div>
+<p>  </p>
+<h2><span style="font-size: 20px;"><a id="discount_totals" name="discount_totals"><span style="color: #ff4c00;"><b>Show Discount Totals</b></span></a></span></h2>
+<p>You can have all discounted items on a receipt total up to display the total discounted amount. Set the <strong>Display Discounts Above Subtotal</strong><b> </b>setting to <i><b>Yes</b></i>.<br/><br/>To enable this feature, a new receipt code is required. Please reach out to Toast Customer Care if you do not see this setting.<br/><br/>Your receipts will include a section that states the pre-discount total (helpful for tipping purposes) and the total discount amount. <br/> </p>
+<div style="margin-left: 40px;"><img alt="pre-discount subtotal" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDwi&amp;feoid=00N3c000006fwBw&amp;refid=0EMC0000002Bhu3"/><div class="image-description">📷 Image: pre-discount subtotal</div><br/><br/> </div>
+<div></div>
+<p> </p>
+<div>
+<h2><span style="font-size: 20px;"><a id="itemized_receipts" name="itemized_receipts"><span style="color: #ff4c00;"><b>Enable Itemized Receipts</b></span></a></span></h2>
+<p>Itemized receipts can help avoid guest confusion or make things easier for the business. To enable itemized receipts, follow these steps:</p>
+<ol><li>In Toast Web, navigate to <b><i>Payments </i></b>&gt; <strong><em>Checks &amp; receipt setup </em></strong>&gt; <strong><em>Guest receipt setup.</em></strong></li><li>For the <strong>Itemize Quick Order Receipts</strong> and <strong>Itemize Table Service Receipts</strong> settings, select <strong><em>Always itemize</em></strong>.</li><li><strong><em>Save</em></strong> and <b><i>publish<strong><em> </em></strong></i></b>your changes.</li></ol>
+<p><br/>If you're interested in setting up <strong><i><b>mobile payments</b></i>,</strong> check out <a href="https://central.toasttab.com/s/article/Setting-up-mobile-payments-and-digital-menus" target="_blank">Set Up Mobile Payments and Digital Menus</a>. This is a fast and easy way for guests to view their bills, tip, and pay. With mobile payments like Apple Pay, guests can pay in as little as 10 seconds. You can collect guest data on every transaction that can be leveraged to power your marketing and loyalty programs. <br/><br/><span style="color: #ff4c00;">Note:</span> A tip line will never display on itemized receipts because it is not attached to a credit card or payment; it will only display on the guest copy of the receipt.<br/><br/><br/> </p>
+<h2><span style="font-size: 20px;"><a id="Configuring_Receipt_Tip_Lines" name="Configuring_Receipt_Tip_Lines"><span style="color: #ff4c00;"><b>Configure Receipt Tip Lines</b></span></a></span></h2>
+<p>If you'd like a tip line to display on customer receipts, first ensure that you've selected <i><b>Show tip line on credit card receipts</b></i> next to the <strong>Display Tip Line</strong> setting. <br/><br/>For transactions that include service charges or gratuities, you can choose to configure the text that appears next to the tip line on guest receipts to read as <i><b>Additional Tip</b></i> or <i><b>Tip</b></i>. You may choose to change the tip language to discourage guests from assuming a tip has already been added to the balance due. Tip line language can be configured for both physical and digital receipts. </p>
+<p style="margin-left: 40px;"><img alt="example of tip line language" height="343" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDwi&amp;feoid=00N3c000006fwBw&amp;refid=0EMC0000002Buae" width="500"/><div class="image-description">📷 Image: example of tip line language</div></p>
+<p><br/>To configure, find the <strong>Tip Line with Gratuities </strong>setting and select <strong><em>Use "Additional Tip" text</em></strong> or <strong><em>Use "Tip" </em></strong><em><strong>text, </strong></em>as desired. <strong><em>Save</em></strong> and <strong><em>publish</em></strong> any changes.<br/><br/><span style="color: #ff4c00;">Note:</span> If your tip line is not displaying on a printed receipt, that may be because you're not printing a guest receipt. Tip lines will only be displayed on the guest copy of the credit card receipt. Also, the '<em>Additional Tip or Tip' </em>configuration is not working as expected. Toast is working on a solution.<br/><br/><strong>The printed merchant copy of the credit card receipt will <em>not</em> have a tip line if digital receipts are enabled.</strong><br/><br/><br/> </p>
+<h2><a id="roomcharge" name="roomcharge"><strong><span style="font-size: 20px;"><span style="color: #ff4c00;">Display a Room Charge Prompt on Receipts</span></span></strong></a></h2>
+<p>If you use a hotel property management system (PMS) integration with Toast, you can configure your receipts to prompt guests to pay their bill by charging it to their room and paying upon checkout. </p>
+<div>
+<div>
+<p>To enable this feature, scroll down to <strong>Display room charge prompt on receipts</strong>, and select from the list of options. If you'd like to display the guests room number on the receipt, select <strong>Yes</strong> under <strong>Display room number on receipts</strong>.</p>
+ 
+<div><img alt="Receipt Set up - Room Charge.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDwi&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008O2nq" style="width: 858px;height: 300px;"/><div class="image-description">📷 Image: Receipt Set up - Room Charge.png</div></div>
+<div> </div>
+<p>The following fields will be printed on the receipt:</p>
+<div style="margin-left: 40px;"><br/><img alt="room charge prompt.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDwi&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W00000648KH" style="width: 311px;height: 312px;"/><div class="image-description">📷 Image: room charge prompt.png</div><br/> </div>
+<p>To learn more about Hotel PMS integrations with Toast, check out this Toast Central article, <a href="https://central.toasttab.com/s/article/Hotel-Property-Management-Systems-PMS-Integrations-with-Toast" target="_blank">Hotel Property Management Systems (PMS) Integration Overview</a>.</p>
+<br/></div>
+ 
+<h2><span style="font-size: 20px;"><a id="AddingaPromotionalAreatoReceipts" name="AddingaPromotionalAreatoReceipts"><span style="color: #ff4c00;"><b>Add a Promotional Area for Printed and Digital Receipts</b></span></a></span></h2>
+<p>You can add a custom promotional message in the footer of printed and digital receipts. <br/><br/>Under <strong>Promo Area</strong>, enter your message in the space provided. Note that there is a character limit for width but no vertical limit. The character limit will vary based on your restaurant's configured printer. The length will continue to extend based on your message. This feature functions similarly to the custom header texts on receipts. <br/><br/><br/> </p>
+<div>
+<h2><span style="font-size: 20px;"><a id="AddingaSurveyCodetoPrintedandDigitalReceipts" name="AddingaSurveyCodetoPrintedandDigitalReceipts"><span style="color: #ff4c00;"><b>Add a Survey Code to Printed and Digital Receipts:</b></span></a></span></h2>
+<p>You can add a unique 15-digit survey code for third-party survey providers that will appear on the bottom of both printed and digital receipts. </p>
+<ol><li>Select <strong><em>Yes</em></strong> for the <strong>Survey Code on Receipts </strong>setting.</li><li>Then, contact your third-party survey provider to accept and decode the 15-digit code for use in their system. Currently, Toast's 15-digit code is accepted by ClearVision. </li></ol>
+<div style="margin-left: 40px;">Here is an example of what a survey code could look like:</div>
+<div style="margin-left: 80px;"><br/>14129010023121<b>5</b> <b>Generated Code:</b></div>
+<div style="margin-left: 40px;"> </div>
+<div style="margin-left: 40px;">Let's say the check number is #0001<b>5</b>. Therefore, the first digit of this survey code would be <b>5</b>. </div>
+<br/>See the table below for more information on 15-digit encoding:<br/> 
+<table border="1" style="width: 100%;"><thead><tr><th colspan="1" rowspan="1" style="background-color: #fce8e5;text-align: center;">Digit</th><th colspan="1" rowspan="1" style="background-color: #fce8e5;">15 Digit Encoding</th></tr></thead><tbody><tr><td colspan="1" rowspan="1" style="text-align: center;">1</td><td colspan="1" rowspan="1">Check number digit 5</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">2</td><td colspan="1" rowspan="1">Hour Digit 2</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">3</td><td colspan="1" rowspan="1">Location Code Digit 4 (if your location code contains letters, this will be a letter)</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">4</td><td colspan="1" rowspan="1">Check Number Digit 4</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">5</td><td colspan="1" rowspan="1">Location Code Digit 2 (if your location code contains letters, this will be a letter)</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">6</td><td colspan="1" rowspan="1">Month Digit 2</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">7</td><td colspan="1" rowspan="1">Check Number Digit 3</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">8</td><td colspan="1" rowspan="1">Location Code Digit 1 (if your location code contains letters, this will be a letter)</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">9</td><td colspan="1" rowspan="1">Check Number Digit 2</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">10</td><td colspan="1" rowspan="1">Month Digit 1</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">11</td><td colspan="1" rowspan="1">Day Digit 2</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">12</td><td colspan="1" rowspan="1">Location Code Digit 3 (if your location code contains letters, this will be a letter)</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">13</td><td colspan="1" rowspan="1">Day Digit 1</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">14</td><td colspan="1" rowspan="1">Hour Digit 1</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">15</td><td colspan="1" rowspan="1">Check Number Digit 1 + 1</td></tr></tbody></table>
+<br/><span style="color: #ff4c00;">Note:</span> By adding a number for the <strong>Survey Code &amp; Promo Area Frequency</strong> field, you can control the frequency of receipts the survey code will print on (out of every 100 receipts).<br/><br/><br/> 
+<h2><a id="charity_tip_line_configuration" name="charity_tip_line_configuration"><span style="color: #ff4c00;"><b><span style="font-size: 20px;">Charity Tip Line Configuration </span></b></span></a></h2>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="border-color: #ffffff;text-align: center;width: 60px;"><img alt="warning-outline (5).png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDwi&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008gEHt" style="width: 32px;height: 32px;"/><div class="image-description">📷 Image: warning-outline (5).png</div></td><td colspan="1" rowspan="1" style="border-color: #ffffff;background-color: #fce8e5;">
+<p>This functionality is different than the Toast Fundraising Product. We encourage you to use that functionality to fundraise for causes you care about. We hope to unify the physical receipt charity feature into the Fundraising product in the near future. To learn more, see <a href="https://central.toasttab.com/s/article/Getting-Started-Fundraising-Round-Up-Feature" target="_blank">Get Started With the Toast Fundraising Product</a>.</p>
+</td></tr></tbody></table>
+<p>A charity tip line allows you to accept donations on your receipts. Follow the steps below to enable a charity tip line on your receipts and track the donations collected in reporting. </p>
+<ol><li>Scroll down to the <strong>Display Charity Tip Line</strong><i><b> </b></i>setting and select <i><b>Yes.</b></i> </li><li>Then, customize your tip line by entering a message in the <i><b>Charity Tip Line Message</b></i> field. This is the message that will precede the tip line on your receipts. </li><li><strong><em>Save</em></strong> and <strong><em>publish </em></strong>your changes.</li><li>Next, create an open-priced item and set the <i><b>Defer Revenue</b></i> setting to<i><b> Yes. </b></i>Name the item something like "Charity". For more instructions, see <a href="https://central.toasttab.com/s/article/Creating-an-Open-Item-or-Open-Priced-Menu-Item-1492811097670" target="_blank">Create an Open Item or Open Priced Menu Item</a>.</li><li>Add this item to checks when customers add an amount on the receipt for charity. </li><li>The revenue from this item will now be grouped in the <strong>Deferred Amount</strong><i><b> </b></i>section of the <strong>Sales Summary </strong>report, and the total revenue for that item in a certain timeframe can be seen in the <strong>Menu Breakdown</strong> report.</li></ol>
+<div><br/></div>
+</div>
+ 
+<h2><a id="Closed_Check_Receipt" name="Closed_Check_Receipt" style="font-size: 20px;background-color: #ffffff;"><b><span style="color: #ff4c00;">Closed Check Receipt</span></b></a></h2>
+<p>The closed check receipt is configured to print automatically. If you'd like to disable this option, navigate to <strong>Guest Receipt Setup</strong> &gt; <strong>Closed Check Receipt</strong> and select <em><strong>Only print on demand</strong></em>. <em><strong>Save</strong></em> and <em><strong>publish</strong></em> your changes.<br/><br/></p>
+</div>
+</div>
+<p>Upon entering the tip after payment on a check, the closed check receipt will print out and will include information like itemized lines, finalized totals, and the check closed timestamp. <br/> </p>
+<div style="margin-left: 40px;"><span style="font-size: 16px;"><img alt="Itemized sample receipt" height="457" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDwi&amp;feoid=00N3c000006fwBw&amp;refid=0EMC0000002BuaZ" width="500"/><div class="image-description">📷 Image: Itemized sample receipt</div></span><br/> </div>
+<p><span style="color: #ff4c00;">Note:</span> If digital receipts are enabled, this setting will be overridden and no receipts will automatically print. This setting will instead behave as print only on demand. To print receipts automatically, you will need to disable digital receipts.<br/><br/><br/><br/><b><span style="color: #ff4c00;"><span style="font-size: 20px;"><a id="CreditCArdReceipts" name="CreditCArdReceipts"></a>Credit Card Receipt Printing on POS Orders</span></span><span style="color: red;"> </span> </b></p>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="border-color: #ffffff;width: 50px;text-align: center;"><img alt="image6.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDwi&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008O3PV" style="width: 32px;height: 32px;"/><div class="image-description">📷 Image: image6.png</div></td><td colspan="1" rowspan="1" style="background-color: #fce8e5;border-color: #fce8e5;">For guests paying with a debit or credit card, the payment line item will be labeled “Card” for physical and digital receipts. If surcharging is enabled, Toast’s Credit Card Surcharging product will automatically print or display the necessary disclosures on checks and receipts for your credit card surcharge. For more information on Credit Card Surcharging, see:
+<ul><li><a href="https://central.toasttab.com/s/article/Get-Started-with-Credit-Card-Surcharging" target="_blank">Get Started With Credit Card Surcharging</a></li><li><a href="https://central.toasttab.com/s/article/Toast-Surcharge-Overview" target="_blank">Surcharging Overview</a></li></ul>
+</td></tr></tbody></table>
+<p><br/>You can choose to have credit card receipts for orders taken on the POS (not online orders) print automatically. For the <strong>Credit Card Receipts - POS orders</strong> setting, select either <strong><em>Automatically print merchant and customer copy</em></strong> or <strong><em>Automatically print merchant copy only</em></strong>. <strong><em>Save</em></strong> and <em><strong>publish</strong></em> any changes.<br/><br/>Need more information for printing online orders? Check out <a href="https://central.toasttab.com/s/article/Configuring-Receipt-Printing-For-Online-Ordering" target="_blank">Customize Receipt Printing For Online Orders</a>.<br/><br/><br/> </p>
+<h2><span style="font-size: 20px;"><a id="house_accounts" name="house_accounts"><span style="color: #ff4c00;"><b>Show House Account Name on Receipts</b></span></a></span></h2>
+<p>If a house account was used for payment, you have the option to print the guest's name from that house account on guest receipts (both printed and digital). Receipts will default to show the house account number but can be changed to show the name instead. <br/><br/>For the <strong>Show House Accounts</strong> setting, choose either <strong><em>Show house account number</em></strong> or <strong><em>Show name associated with house account</em></strong>. <strong><em>Save</em></strong> and <strong><em>publish</em></strong> any changes.<br/><br/><br/> </p>
+<h2><span style="font-size: 20px;"><b><a id="single_item_quant" name="single_item_quant"><span style="color: #ff4c00;">Show Item Quantities</span></a></b></span></h2>
+<p>The <strong>Display Item Quantity </strong>setting allows you to choose whether or not an item count appears for single items, on guest receipts. </p>
+<ul><li><i><b>Always display item quantity</b></i> - Quantities for all items will show on receipts</li><li><i><b>Don’t display quantity on single items</b></i> - Items quantities of two or more wilI show on receipts. Items with a quantity of one (1) will <em>not</em> show.</li></ul>
+<p><span style="color: #ff4c00;">Note:</span> The default setting is <i><b>Don’t display quantity on single items</b></i>.<br/><br/></p>
+<p> </p>
+<h2><a id="barcodes" target="_blank"><span style="color: #ff4c00;"><strong>Enable Guest Receipt Barcodes</strong></span></a></h2>
+<div>If you have a barcode scanner, you can enable scannable barcodes on your guest receipts so you can quickly find checks to assist customers with check adjustments or returns. </div>
+<div> </div>
+<div>To enable guest receipt barcodes scroll down to the <strong>Print barcode on the bottom of receipts</strong> setting and select <em><strong>Yes. </strong></em></div>
+<div> </div>
+<div></div>
+<div id="" style="left: 59.9766px;top: 7210.43px;"> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

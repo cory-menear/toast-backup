@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Toast Payroll: Configure Custom Payroll Imports - Payroll - Payroll</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Toast-Payroll-Custom-Payroll-Imports" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="One way to add employee earnings and deductions to Toast Payroll is to import them via a CSV file. Find the template and import directions here."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Toast-Payroll-Custom-Payroll-Imports English en_US United-States Payroll All All-Payroll All-Payroll-Running-Payroll All-Payroll-Running-Payroll-Deductions All-Payroll-Running-Payroll-Direct-Deposit All-Payroll-Running-Payroll-Earnings All-Payroll-Running-Payroll-Highlights---Exceptions All-Payroll-Running-Payroll-Payroll-Reporting All-Payroll-Running-Payroll-Paystubs All-Payroll-Running-Payroll-Time-Entry-Management All-Payroll-Running-Payroll-Tips---Tip-Makeup All-Payroll-Running-Payroll-Toast-Pay-Card Configuration User-Guide custom-import payrolls employees templates spreadsheet earnings deductions selections Labor-Summary Google-Sheets drop-down dollar-signs blue-border instructions exceptions filled-out
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Payroll
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Toast Payroll: Configure Custom Payroll Imports</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> One way to add employee earnings and deductions to Toast Payroll is to import them via a CSV file. Find the template and import directions here.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="top" name="top"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#template">Custom Import Template</a></li><li><a href="#ImportHours" target="_self">Import Hours Into the Toast Payroll System</a></li><li><a href="#instructions">Import Instructions</a></li><li><a href="https://central.toasttab.com/s/article/Custom-Import-FAQ-TP" target="_blank">Toast Payroll: Get Help With Custom Payroll Imports</a> (new page)</li></ul>
+<p> </p>
+<h2><a id="template" name="template"></a> <strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Custom Import Template</span></span></strong><img alt="image" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008fcOR"/><div class="image-description">📷 Image: image</div></h2>
+<p>If you regularly need to add earnings and/or deductions to multiple employees on payroll, the custom import option allows you to add data using a formatted spreadsheet. This process is most often used to import a tip pooling spreadsheet from a source that is not integrated with Toast.</p>
+<p><br/>To import earnings and deductions, begin by creating a template that will tell Toast Payroll what to look for and how to import this data. All templates and imported files should be in CSV format. This process can be executed using an Excel spreadsheet; however, employing a Google Sheet has proven to be the most efficient method for importing this information. If you'd like assistance with setting up a template, contact us via the <em><strong>blue chat dot</strong></em> in the lower-right corner of any Toast Payroll page. Otherwise, follow the directions below:</p>
+<p> </p>
+<ol><li>Open a spreadsheet program on your computer. <strong>Microsoft Excel or Google Sheets</strong> are recommended.</li><li>In row 1 of a blank spreadsheet, create headers for each column you'd like to include.
+<ol><li><strong>In all cases</strong>, include an "Employee Number" column and some sort of earnings and/or deductions column, such as "Credit Card Tips". Other fields may be added as necessary (first name and last name are common), but these will likely be for your own reference and not for Toast Payroll to look at. Do not add any data to the template. The example below could be what your template looks like.<br/><br/><img alt="Template example" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008fcTg" style="width: 459px;height: 91px;"/><div class="image-description">📷 Image: Template example</div><br/><br/></li></ol>
+</li><li><a id="step_3" name="step_3"></a>Once the template is finished, save it as a CSV (comma separated values) file.
+<ol><li>With Excel, select <i><b>File &gt; Save As </b></i>and select the <em><strong>CSV format</strong></em> before saving.</li><li>Using Google Sheets, select <i><b>File &gt; Download &gt; Comma Separated Values</b></i>.</li><li>Make sure to save this in an easily accessible place. After the steps in this Template section have been completed, you will add data to this same file and upload it into a payroll run. Make sure to avoid dollar signs and save this file in CSV format as well.</li></ol>
+</li><li>Next, we want to upload the blank template to Toast Payroll. Navigate to <em><strong>Settings &gt; Payroll &gt; Custom Import</strong></em>.</li><li>Select <i><b>Choose File</b></i> and upload the template you just created. It will then appear in the line with the Choose File button.<br/><br/><img alt="Template uploaded to Toast Payroll" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008fcQw" style="width: 680px;height: 343px;"/><div class="image-description">📷 Image: Template uploaded to Toast Payroll</div><br/><br/></li><li>Press the blue <i><b>Create Template</b></i> button. In the pop-up, name your template and select <i><b>Column </b></i>in the second field. Select the green <i><b>Create Template</b></i> button to continue.</li><li>Once the page refreshes, you will see the column headers you created. These are where we tell the system where to look for the data you're importing.<br/><br/><img alt="Template uploaded, waiting for columns to be assigned" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008fcRV" style="width: 687px;height: 438px;"/><div class="image-description">📷 Image: Template uploaded, waiting for columns to be assigned</div><br/><br/></li><li>For the employee number column, select the drop-down and choose <i><b>Employee Number</b></i>.<br/><br/><img alt="Employee number column" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000048e8o" style="width: 292px;height: 95px;"/><div class="image-description">📷 Image: Employee number column</div><br/><br/></li><li>For a tips amount column, select the drop-down menu and choose <i><b>Select...</b></i>. The drop-down menu should now have a blue border around it as shown below.<br/><br/><img alt="Credit card tips column" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000048aBK" style="width: 302px;height: 98px;"/><div class="image-description">📷 Image: Credit card tips column</div><br/><br/></li><li>With the blue border present, select <i><b>Add Earning/Deduction</b></i> to produce a pop-up. In this example, locate the correct earning code that these tips should apply to in the <i><b>Earning Code</b></i> field. For the <i><b>Earning Amount</b></i> field, select the title of the associated column in your spreadsheet. Similar instructions apply if this is a deduction. In this example, the Tips Owed earning code and the Credit Card Tips earning amount were selected. Select <i><b>Save</b></i>.<br/><br/><img alt="Filling in earning details" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000048mEJ" style="width: 494px;height: 331px;"/><div class="image-description">📷 Image: Filling in earning details</div><br/><br/></li><li>Repeat steps 9 and 10 for any other earning or deduction columns in your spreadsheet template.</li><li>Since employees have already been identified by their employee number, Toast Payroll does not require the info from demographic columns on your spreadsheet, so those fields may be ignored. Select <i><b>Save Template</b></i>.</li></ol>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><span style="color: #ff4c00;"><strong><a id="ImportHours" target="_blank"></a>Import Hours Into the Toast Payroll System</strong></span></h2>
+<p>In the event that a custom import is required for importing employee hours, such situations may arise when executing an off-cycle payroll or processing prior payrolls at the end of a calendar year for tax compliance. When utilizing an Off-Cycle Payroll for this import, it is essential to manually include employees—this includes any terminated employees that must be accounted for in the pay cycle—into the Off-Cycle Payroll before initiating the custom import process; otherwise, the employee imports will lack the necessary attachments at the time of file importation.</p>
+<p> </p>
+<ol><li>Launch a spreadsheet application on your computer, such as Microsoft Excel or Google Sheets.</li><li>In the first row of a blank spreadsheet, create headers for each column intended for inclusion. To achieve this, we recommend utilizing the following data:<strong> Employee Number, Job Code, Regular Hours Worked</strong>, and <strong>Overtime Hours Worked</strong>. The format of your spreadsheet should resemble the one illustrated below.<br/><br/><img alt="Spreadsheet Data" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hq4FR"/><div class="image-description">📷 Image: Spreadsheet Data</div> <br/><br/></li><li>Once you have completed the creation of your spreadsheet and saved it as a <strong>CSV file</strong>, you will need to create a template in Toast Payroll. Navigate to <em><strong>Payroll &gt; Settings &gt; Payroll &gt; Custom Imports</strong></em>, where you can upload the template you have created.<br/><br/><img alt="Custom Imports" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000HpFEY"/><div class="image-description">📷 Image: Custom Imports</div> <br/><br/></li><li>After selecting your template, select <strong><em>Create Template</em></strong>. Your display should match the illustration provided below. <span style="color: #ff4c00;">Note:</span> Please verify that the selected template is configured according to columns instead of rows.<br/><br/><img alt="Create Template" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hq4CE"/><div class="image-description">📷 Image: Create Template</div> <br/><br/></li><li>From this point, we will fill in the following fields based on the information you entered in your spreadsheet: <strong>Employee ID</strong> that matches the <strong>Employee Number</strong>, <strong>Job Title</strong> that matches the <strong>Job</strong>, and so on, until we reach the <strong>Regular Hours</strong> column.<br/><br/><img alt="Fields" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hq5mb"/><div class="image-description">📷 Image: Fields</div> <br/><br/></li><li>With the <strong>Select Box</strong> above the<strong> Regular Hours</strong> section highlighted by a blue ring, select the <strong><em>Add Earnings/Deduction</em></strong>s option, which will generate a pop-up window resembling the following.<br/><br/><img alt="Add Earnings/Deductions" height="248" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hq6HF" width="386"/><div class="image-description">📷 Image: Add Earnings/Deductions</div> <br/><br/></li><li>From this point, input the data for the <strong>Regular Hours</strong>. Your selections should resemble the box illustrated below.<br/><br/><img alt="Regular Hours" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hq6vZ"/><div class="image-description">📷 Image: Regular Hours</div> <br/><br/></li><li>We will repeat the same procedure outlined in <strong>steps five to six</strong>; however, instead of configuring the <strong>Select box for Regular Hours</strong>, we will adjust it for <strong>Overtime Hours</strong>. By following these instructions again for the <strong>Overtime Hours</strong>, your screen should resemble the one illustrated below.<br/><br/><img alt="Adjust Overtime Hours" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hq7YH"/><div class="image-description">📷 Image: Adjust Overtime Hours</div> <br/><br/></li><li>With these templates set up, you can now get your Labor Summary Report through Toast Web by following this path: <strong><em>Toast Web &gt; Reports &gt; Employee Performance &gt; Labor Summary</em></strong>.
+<ol><li>Be sure to choose the date range that applies to this <strong>Off-Cycle</strong> run.</li><li>Download the <strong>Payroll Export PDF</strong> and gather the information that matches what you included in your template, like <strong>Employee ID, Job Title, Hours, Overtime hours</strong>, and so on.</li><li>Your spreadsheet should look similar to the one shown below.</li><li><span style="color: #ff4c00;">Note:</span> Be advised that if you utilize placeholder accounts such as AM Bartender, PM Bartender, AM Server, PM Server, etc., it is necessary to delete their information from the spreadsheet.<br/><br/><img alt="Labor Summary Report" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hq7y6"/><div class="image-description">📷 Image: Labor Summary Report</div><br/><br/></li></ol>
+</li><li>By saving this file in CSV format, you will return to Toast Payroll to start the Off-Cycle Payroll that we are preparing to process. After starting the payroll, ensure that all employees are included in the employee earnings section of the payroll.
+<ol><li>You may need to manually add all employees, including any potentially terminated employees identified in the <strong>Labor Summary Report.</strong></li></ol>
+</li><li>Upon the completion of adding all employees to the payroll, navigate to the <strong><em>Advance Actions</em></strong> tab located in the upper right-hand corner. This action will reveal a drop-down menu, from which you will select <em><strong>+ Add Custom Import</strong></em>. By selecting our created template for <strong>Hours and Overtime Hours</strong>, we will proceed to select <em><strong>Choose File</strong></em> to upload our previously saved CSV file that contains the comprehensive information regarding all employees and their respective working hours.<br/><br/><img alt="Choose File" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000HqAuL"/><div class="image-description">📷 Image: Choose File</div> <br/><br/></li><li>From this point, we will select the preview option to review all the information that we are about to import.<br/><br/><img alt="Preview Option" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Hpd7D"/><div class="image-description">📷 Image: Preview Option</div> <br/><br/></li><li>After reviewing all the information and selecting the import button, your screen should display as illustrated in the image below.<br/><br/><img alt="Earnings/Deductions Imported" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000HqBLl"/><div class="image-description">📷 Image: Earnings/Deductions Imported</div> <br/><br/></li><li>At this point, we will select the <strong><em>Next </em></strong>button situated in the upper right corner. This action will initiate the importation of all data from our CSV file, which processes all employee hours, overtime, and job codes, into the current off-cycle payroll. Subsequently, we will verify the imported data for accuracy before proceeding with the standard payroll processing.</li></ol>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><a id="instructions" name="instructions"></a> <b><span style="color: #ff4c00;"><span style="font-size: 20px;">Import Instructions</span></span></b></h2>
+<p>Once a <a href="#template">template</a> has been created within your database, you may begin using it to import tips into payroll. Follow these instructions when you have all earnings and/or deductions entered onto the spreadsheet file from <a href="#step_3">step 3 above</a> and you are ready to process payroll. Check <a href="https://central.toasttab.com/s/article/Toast-Payroll-Preparing-to-Run-Payroll" target="_blank">Toast Payroll: Prepare to Run Payroll</a> for a list of items to complete before running payroll.</p>
+<p> </p>
+<ol><li>Navigate to <em><strong>Payroll</strong></em> and select <i><b>Preview</b></i> for the appropriate payroll.</li><li>On the <a href="https://central.toasttab.com/s/article/Toast-Payroll-Enhanced-Payroll-Preview" target="_blank">Preview payroll step</a>, select <i><b>Next</b></i>.</li><li>From the <a href="https://central.toasttab.com/s/article/Toast-Payroll-Employee-Step" target="_blank">Employee earnings step</a>, select the<i><b> Advanced actions</b></i> drop-down menu and choose <i><b>+Add Custom Import</b></i>.
+<ol><li>If your custom import includes terminated employees, they will not be imported unless they are already added to the payroll. If this is the case, select <em><strong>+Add &gt; Add employee</strong></em> before selecting <strong>+Add Custom Import</strong>. In the pop-up, locate the employee and select <em><strong>Add employee</strong></em>. Only employees within this pay group will appear in this list.<br/><br/><img alt="Advanced actions on the Employee earnings step" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008feKv" style="width: 542px;height: 289px;"/><div class="image-description">📷 Image: Advanced actions on the Employee earnings step</div><br/><br/></li></ol>
+</li><li>This will bring you to the import page. Locate the name of the import template (created above) from the drop-down menu. Then select the <i><b>Choose File</b></i> button and upload your filled-out CSV spreadsheet. An example of a filled-out spreadsheet appears below.
+<ol><li><strong>Do not add dollar signs</strong> in front of monetary values. Adding dollar signs will cause exceptions (import errors) and the earnings/deductions cannot be imported properly. Periods indicating dollars and cents are allowed, e.g. <strong>$35.50</strong> is not allowed, but <strong>35.50</strong> is.<br/><br/><img alt="Example of a filled out spreadsheet template" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000048mJs" style="width: 420px;height: 165px;"/><div class="image-description">📷 Image: Example of a filled out spreadsheet template</div><br/><br/></li></ol>
+</li><li>Select the <i><b>Preview</b></i> button to see the spreadsheet as Toast sees it. This will allow you to view any errors that may have come up during the template setup or editing the spreadsheet. When you're ready, select the <i><b>Import</b></i> button to view a summary of the import.<br/><br/><img alt="Import page with data uploaded, but not yet imported" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CXZh&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000048mKl" style="width: 828px;height: 272px;"/><div class="image-description">📷 Image: Import page with data uploaded, but not yet imported</div><br/><br/></li><li>Before progressing, review and note any exceptions in the <i><b>Exceptions</b></i> tab. These may need to be addressed on the Employee Earnings step.</li><li>Select <i><b>Next</b></i> to continue with payroll, where you will see the imported tips on the Employee earnings step. They will be listed under the appropriate employees.</li></ol>
+<p> </p>
+<p><br/> </p>
+<p><em><span style="font-size: 14px;">This content is for informational purposes and is not intended as legal, tax, HR, or any other professional advice. Please contact an attorney or other professional for advice.</span></em></p>
+<div id="" style="left: 60px;top: 4778.55px;"> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

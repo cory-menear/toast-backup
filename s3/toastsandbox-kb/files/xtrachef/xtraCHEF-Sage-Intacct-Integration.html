@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>xtraCHEF: Sage Intacct Integration - xtraCHEF - xtraCHEF</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/xtraCHEF-Sage-Intacct-Integration" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn more about xtraCHEF&#x27;s integration with Sage Intacct and how to configure it."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/xtraCHEF-Sage-Intacct-Integration English en_US United-States xtraCHEF All All-xtraCHEF All-xtraCHEF-Accounting---Invoicing All-xtraCHEF-Accounting---Invoicing-COGS All-xtraCHEF-Accounting---Invoicing-Invoicing All-xtraCHEF-Accounting---Invoicing-Journal-Entries---General-Ledger-Codes All-xtraCHEF-Accounting---Invoicing-Orders All-xtraCHEF-Accounting---Invoicing-Purchase-Categories All-xtraCHEF-Accounting---Invoicing-Quickbooks-Integration All-xtraCHEF-Accounting---Invoicing-Sales-Sync All-xtraCHEF-Accounting---Invoicing-Vendors All-xtraCHEF-Accounting---Invoicing-xtraCHEF-Reporting User-Guide Sage-Intacct accounting-system xtrachef integration bills sender-ID Web-Services gear-icon Company-tab journal-entries permissions connection daily-sales Similarly instructions
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    xtraCHEF
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>xtraCHEF: Sage Intacct Integration</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn more about xtraCHEF&#x27;s integration with Sage Intacct and how to configure it.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <table border="0"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;">
+<p>Third party products like Sage Intacct are provided solely according to the warranty and other terms specified by the third party provider, who is solely responsible for service and support for its product.</p>
+</td></tr></tbody></table>
+<p> </p>
+<p><a id="top" name="top"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#Integrationsummary">Sage Intacct Integration Summary</a></li><li><a href="#integrationconfiguration">Integration Configuration</a>
+<ul><li><a href="#step1">Step 1: Add Web Services User</a></li><li><a href="#step2">Step 2: Edit Subscription Permissions</a></li><li><a href="#step3">Step 3: Edit Role Permissions</a></li><li><a href="#step4">Step 4: Add Sender ID</a></li><li><a href="#step5">Step 5: Add Invoice URL</a></li><li><a href="#step6">Step 6: xtraCHEF Configuration Settings</a></li></ul>
+</li><li><a href="#IntacctClass">Use Class (Location ID) with Intacct Extracts</a></li><li><a href="#Example">Intacct Sync Example</a></li></ul>
+<p> </p>
+<h2><a id="Integrationsummary" name="Integrationsummary"></a> <span style="color: #ff4c00;"><strong><span style="font-size: 20px;">Sage Intacct Integration Summary</span></strong></span></h2>
+<p>If you are using Sage Intacct and choose to sync your accounting system with xtraCHEF, the integration will allow you to:</p>
+<ol><li>Transfer bills and their corresponding scans to your accounting system.</li><li>Transfer journal entries to your accounting system.</li><li>Simplifying your accounts payable workflow and saving valuable time.</li></ol>
+<p><br/>To get started, connect with our support team at <a href="mailto:support@xtrachef.com" target="_blank">support@xtrachef.com</a> to have your account's extract configured to support the Sage Intacct connection.</p>
+<p><br/></p>
+<p> </p>
+<h2><a id="integrationconfiguration" name="integrationconfiguration"></a> <strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Integration Configuration</span></span></strong></h2>
+<p>To support this integration, you'll need to make a few changes in your Sage Intacct account. To do this, <strong>you will need admin access in Sage Intacct.</strong></p>
+<p><br/><br/><a id="step1" name="step1"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">Step 1: Add Web Services User</span></span></p>
+<ol><li>In Sage Intacct, subscribe to Web Services by visiting <em><strong>Company &gt; Subscriptions</strong></em>. Next, scroll down until you see <em><strong>Web Services</strong></em> and toggle this feature on. With Web Services on, you will then need to give xtraCHEF access to your account by creating a new web user. To do this, return to your <em><strong>Company</strong></em> tab. Then, select <em><strong>Web Services Users</strong></em> and <em><strong>Add</strong></em>.</li><li>Sage Intacct will require a <strong>User ID</strong>, <strong>First Name</strong>, <strong>Last Name</strong>, and <strong>Email Address</strong>. Enter "<strong>sync_xtrachef</strong>" as the User ID, First Name, and Last Name. This username will indicate a non-billable user and will be used strictly for the integration. For the remaining Email Address field, use the address of the person managing your xtraCHEF account so they can monitor your future syncs.</li><li>You will also need to select <em><strong>Business</strong></em> as your User type and grant <em><strong>Full</strong></em> Admin Privileges. Once the Web Services xtraCHEF user is created, you'll receive an email from Sage Intacct containing a temporary password.</li></ol>
+<p> </p>
+<p><img alt="In User information tab, for User type, Business is selected and for Admin privileges, Full is selected" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anve&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fow2" style="width: 314px;height: 636px;"/><div class="image-description">📷 Image: In User information tab, for User type, Business is selected and for Admin privileges, Full is selected</div></p>
+<p> </p>
+<p></p>
+<p> </p>
+<h3><a id="step2" name="step2"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">Step 2: Edit Subscription Permissions</span></span></h3>
+<p>Next, you'll need to configure permissions for this Web Services User. To do this, return to your <em><strong>Company</strong></em> tab. Then, select <em><strong>Web Services Users</strong></em> and your <em><strong>new user</strong></em> (sync_xtrachef). There, you'll see a Subscriptions button. Select <em><strong>Subscriptions</strong></em> to ensure permissions are enabled for all modules.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<p><a id="step3" name="step3"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">Step 3: Edit Role Permissions</span></span></p>
+<ol><li>If you're using role-based permissions, you will need to create a new role for the user (sync_xtrachef). To do this, select <em><strong>Company</strong></em> in your Sage Intacct accounts. Then, select <em><strong>Roles</strong></em> and <em><strong>Add</strong></em>.</li><li>To create a role, you will need to add a role name. We recommend naming this "xtraCHEF Role."<br/><br/><img alt='In Roles Information, recommended under Name: "xtraCHEF Role". Description: "xtraCHEF Role"' src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anve&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fov9" style="width: 824px;height: 223px;"/><div class="image-description">📷 Image: In Roles Information, recommended under Name: "xtraCHEF Role". Description: "xtraCHEF Role"</div><br/><br/></li><li>From here, select <em><strong>All</strong></em> for each Application/Module. Be sure to <em><strong>save</strong></em> your changes once complete. <span style="color: #ff4c00;">Note: </span>Some modules have an additional Reports permission section. Select <em><strong>All</strong></em> for Reports as well</li></ol>
+<p> </p>
+<p style="padding-left: 40px;"><img alt="Under Company Permissions, select all for each Application/Module" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anve&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fovO" style="width: 873px;height: 236px;"/><div class="image-description">📷 Image: Under Company Permissions, select all for each Application/Module</div></p>
+<p> </p>
+<p></p>
+<p> </p>
+<h3><a id="step4" name="step4"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">Step 4: Add Sender ID</span></span></h3>
+<ol><li>Next, add your company's Sender ID to the allowed list in your Sage Intacct account. To do this, select <em><strong>Company &gt; Company Info</strong></em>. Next, select <em><strong>Edit</strong></em>, then select <em><strong>Security</strong></em>.</li><li>Scroll down to the section labeled <strong>Web Services Authorizations</strong> and add your <em><strong>Sender ID</strong></em>. Input the sender ID you received from Sage and assign a description of "<strong>Sender ID for xtraCHEF</strong>". If Sage asks for it, xtraCHEF's sender ID is <strong>xtraCHEFMPP</strong>. Finally, select <em><strong>Save</strong></em>.</li></ol>
+<p> </p>
+<p></p>
+<p> </p>
+<h3><a id="step5" name="step5"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">Step 5: Add Invoice URL</span></span></h3>
+<ol><li>For xtraCHEF to successfully sync invoice images to Sage Intacct, an Invoice URL needs to be created. To do this, select <em><strong>Company &gt; Customization Service</strong></em>. Next, select <em><strong>Custom Fields</strong></em>.
+<ol><li>For some accounts, your Custom Fields section could be under <strong>Platform Services</strong>.</li></ol>
+</li><li>Select <em><strong>Add</strong></em>, then choose <em><strong>AP Bill</strong></em> from the <strong>Choose Object to Extend</strong> drop-down.<br/><br/><img alt="Under Custom Field Select Add. For Choose Object to Extend drop-down, select AP Bill" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anve&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fow7" style="width: 880px;height: 163px;"/><div class="image-description">📷 Image: Under Custom Field Select Add. For Choose Object to Extend drop-down, select AP Bill</div><br/> </li><li>Next, choose <em><strong>URL</strong></em> from your <strong>Choose Field Data Type</strong> drop-down. Continue by selecting <em><strong>Next</strong></em>.<br/><br/><img alt="Under Custom Field, for Choose Field Data Type drop down, select Next" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anve&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fowH" style="width: 869px;height: 164px;"/><div class="image-description">📷 Image: Under Custom Field, for Choose Field Data Type drop down, select Next</div><br/>   </li><li>You will then be prompted to <strong>Choose URL Field Characteristics</strong>. Under <strong>Label</strong>, enter "<strong>Bill_Image</strong>". For your <strong>Field ID</strong>, input "<strong>XC_INVOICE_URL</strong>"<br/><br/><img alt='For Choose URL Field Characteristics, Label should be "Bill_Image" and Field ID should be "XC_INVOICE_URL"' src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anve&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fowM" style="width: 855px;height: 259px;"/><div class="image-description">📷 Image: For Choose URL Field Characteristics, Label should be "Bill_Image" and Field ID should be "XC_INVOICE_URL"</div><br/> </li><li>To proceed, select <em><strong>Next</strong></em>. Next, you can <strong>Choose Deployment Options</strong>. Enter <strong>Field Set</strong> as "<strong>xtraCHEF</strong>" and <strong>Show on Page</strong> as "<strong>Header</strong>." Finally, select <em><strong>Done</strong></em>.</li></ol>
+<p> </p>
+<p style="padding-left: 40px;"><img alt='For Step 4: Choose Deployment Options. Field Set should be "xtraCHEF" and Show on page should be "Header"' src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anve&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fowW" style="width: 852px;height: 294px;"/><div class="image-description">📷 Image: For Step 4: Choose Deployment Options. Field Set should be "xtraCHEF" and Show on page should be "Header"</div><br/> </p>
+<p><br/> </p>
+<h3><a id="step6" name="step6"></a> <span style="color: #ff4c00;"><span style="font-size: 18px;">Step 6: xtraCHEF Configuration Settings</span></span></h3>
+<ol><li>With your Sage Intacct setup steps completed, we can finalize your connection with xtraCHEF. To do this, log in to your xtraCHEF account and navigate to the <em><strong>gear icon &gt; Account Setup</strong></em>.</li><li>Then, select <em><strong>Integrations</strong></em> and <em><strong>Intacct</strong></em>. Here, you can enter the IDs you set up previously in your Sage Intacct account. Based on the previous instructions, these fields should read as follows:
+<ol><li><strong>Company ID</strong>: <em>This field will be provided by Sage</em></li><li><strong>User ID</strong>: sync_xtrachef</li><li><strong>Password</strong>: Check the email associated with your sync_xtrachef user. A password was emailed to that address when the user was created in step 1 above.</li></ol>
+</li></ol>
+<p> </p>
+<div style="padding-left: 40px;"><img alt="Integrations&gt;Intacct&gt;Under Configurations: Company ID, User ID and Password" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anve&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005floj" style="width: 860px;height: 416px;"/><div class="image-description">📷 Image: Integrations&gt;Intacct&gt;Under Configurations: Company ID, User ID and Password</div></div>
+<p> </p>
+<p></p>
+<p> </p>
+<div>
+<h2><a id="IntacctClass" name="IntacctClass"></a> <strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Use Class (Location ID) with Intacct Extracts</span></span></strong></h2>
+<p>Customers can extract invoices from xtraCHEF using Class (at the location level), Department, or both. To have this configured in xtraCHEF, navigate to the <em><strong>gear icon &gt; Locations</strong></em>. You will then be able to select the location that you would like to extract at the location level and edit this location’s Account Number.<br/> </p>
+<ul><li>If you wish to only use Class, the value in the "Account Number" field should be the location's Class ID in Intacct followed by a tilde. For example, ABCD~
+<ul><li>Class may be labeled as "Location ID" in Intacct.</li></ul>
+</li><li>If you only wish to use Department, the value in the "Account Number" field should be a tilde followed by the Department ID in Intacct. For example, ~1234</li><li>If you wish to use both Class and Department, the value in the "Account Number" field should look something like this: ABCD~1234</li></ul>
+<p><br/><span style="color: #ff4c00;">Note:</span> The integration supports extracting invoices at the Class invoice level. To have this configured, please reach out to your xtraCHEF customer care team at <a href="mailto:support@xtrachef.com" target="_blank">support@xtrachef.com</a>.</p>
+<p><br/><br/> </p>
+<h2><a id="Example" name="Example"></a><span style="font-size: 20px;"> <strong><span style="color: #ff4c00;">Intacct Sync Example</span></strong></span></h2>
+<p>Once synced, invoices will carry over into your accounting system as a bill. Similarly, daily sales will appear as journal entries. The image below depicts an example of a bill synced via the xtraCHEF integration.</p>
+<p> </p>
+<p><img alt="Sample bill synced via xtraCHEF integration" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000Anve&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W00000896Ms" style="width: 851px;height: 483px;"/><div class="image-description">📷 Image: Sample bill synced via xtraCHEF integration</div></p>
+<p> </p>
+<p></p>
+</div>
+<div id=""> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Set Menu Visibility in the Menu Builder - Menu &amp; Items - Menu &amp; Items</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Setting-Ordering-Visibility-in-the-Menu-Builder" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to control which menu is used for in-store terminals, Kiosk, Online Ordering, and/or online ordering partners in a few steps."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Setting-Ordering-Visibility-in-the-Menu-Builder English en_US United-States Canada Ireland United-Kingdom Menu---Items All All-Menu---Items All-Menu---Items-Setup---Management All-Menu---Items-Setup---Management-Setup-Methods Configuration User-Guide online-ordering visibility menus availability POS in-restaurant guests Uber-Eats selecting restaurant management terminals prep-stations tax-rates configuration left-hand
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Menu & Items
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Set Menu Visibility in the Menu Builder</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to control which menu is used for in-store terminals, Kiosk, Online Ordering, and/or online ordering partners in a few steps.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="top" name="top"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#menu-visibility-overview" target="_self" title="Menu Visibility Overview">Menu Visibility Overview</a></li><li><a href="#set-menu-visibility" target="_self" title="Set Menu Visibility">Set Menu Visibility</a>
+<ul><li><a href="#menu-visibility" target="_self" title="Menu Visibility">Menu-Level Visibility</a></li><li><a href="#menu-group-visibility" target="_self" title="Menu Group Visibility">Menu Group-Level Visibility</a><a href="#menu_groups" target="_self"></a></li><li><a href="#menu-item-visibility" target="_self" title="Menu Item Visibility">Menu Item-Level Visibility</a></li></ul>
+</li><li><a href="#PartnerOverview" target="_self">Partner-Specific Menu Visibility</a><a href="#PartnerMenuBuilder" target="_self"></a></li></ul>
+<p> </p>
+<h2><span style="font-size: 20px;"><a id="menu-visibility-overview" target="_blank"></a><strong><span style="color: #ff4c00;">Menu Visibility Overview</span></strong></span></h2>
+<p>The menu visibility tool gives you the flexibility to adjust the menus, menu groups, and/or menu items your guests will see on their in-restaurant and online orders. For information on menu availability (to set days/times for menus to appear and not appear from your Toast Online Ordering site or POS device), visit this Toast Central article: <a href="https://central.toasttab.com/s/article/Setting-Menu-Availability-in-the-Menu-Builder" target="_blank" title="Set Menu Availability in the Menu Builder">Set Menu Availability in the Menu Builder</a>.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><a id="set-menu-visibility" target="_blank"></a><span style="font-size: 20px;"><b><span style="color: #ff4c00;">Set Menu Visibility </span></b></span></h2>
+<p>Each menu, menu group, or menu item has a visibility setting under the <strong>Channel visibility</strong> section within the menu builder. The channels where the menus are visible are also where the menus are available. Options include:</p>
+<ul><li><b>POS</b> - in-restaurant orders placed on a terminal
+<ul><li><span style="color: #ff4c00;">Note:</span> If you want certain menus to only appear on specific terminals, you can set it up as a hidden menu that is then re-enabled on your desired device. To learn more, see <a href="https://central.toasttab.com/s/article/Showing-Hidden-Menus-on-Select-Devices" target="_blank">Configure Hidden Menus</a>.</li></ul>
+</li><li><b>Kiosk, Toast Order and Pay</b> - in-restaurant orders placed on a kiosk, using Toast Mobile Order and Pay™, or with digital menus
+<ul><li>This option may not list <b>Kiosk</b> if your restaurant does not use them.</li></ul>
+</li><li><b>Toast Online Ordering, Local by Toast app</b> - online orders placed on your Toast Online Ordering site or on Local by Toast (formerly known as the Toast Takeout app).</li><li><b>Online ordering partners</b> - orders placed on Toast online ordering sites that you have integrated with Toast (e.g. Uber Eats, DoorDash, or Grubhub). When you toggle this <em><strong>On</strong>, y</em>ou'll see additional options appear that allow you to control your menu visibility settings for individual partners.<br/><br/><img alt="Online Ordering Toggles" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BL17&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008N5YG"/><div class="image-description">📷 Image: Online Ordering Toggles</div><br/><span style="color: #ff4c00;"><br/></span>This partner-specific visibility feature is currently available for select direct online ordering partners (including DoorDash, Grubhub, and Uber Eats) as well as several other integration partners. Toast is working to include all online ordering partners soon.</li></ul>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> If you're a Toast Websites user and if you need to designate menus specifically on your website's view-only menu, follow the steps described in the <strong>View-Only Menu for Websites</strong> section of this article <a href="https://central.toasttab.com/s/article/Optimize-Toast-Websites" target="_blank" title="Optimize Toast Websites">Optimize Toast Websites</a>.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<h3><a id="menu-visibility" target="_blank"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Menu-Level Visibility</span></span></h3>
+<p>To set visibility on the menu level, follow these steps:</p>
+<ol><li>Begin in the Menu builder. In <a href="https://www.toasttab.com/login" target="_blank" title="Toast Web">Toast Web</a>, navigate to <b><em>Menus</em> &gt; <em>Menu management </em>&gt; Menu <em>builder</em>. </b></li><li>Find the menu you'd like to adjust on the list on the left-hand side of the menu builder screen, then using the <i><b>three dots</b></i>, select <i><b>Edit</b></i>. </li><li>Scroll down to the <i><b>Channel visibility</b></i> section on the menu details page, and use the toggles to select which order sources should have this menu visible. When a channel is set to <strong>On</strong>, the menu group is visible on that channel to restaurant employees and guests.<br/><br/><img alt="Channel Visibility Toggles" height="282" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BL17&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008N3fF" width="469"/><div class="image-description">📷 Image: Channel Visibility Toggles</div><br/><br/>Restaurants using Toast Multilocation Management (MLM) will have the ability to select specific locations or location groups that the menu should be visible to for each online ordering partner. <br/><br/></li><li><i><b>Save</b></i> and <i><b>publish</b></i> your changes.</li></ol>
+<p> </p>
+<p></p>
+<p> </p>
+<h3><a id="menu-group-visibility" target="_blank"></a><span style="font-size: 18px;"><span style="color: #ff4c00;">Menu Group-Level Visibility</span><i><b><span style="color: #ff4c00;"> </span></b></i></span></h3>
+<p>Menu group visibility<i><b> </b></i>can be adjusted the same way by selecting the <i><b>three dot </b></i>menu, selecting <i><b>Edit, </b></i>and then navigating to the <i><b>Availability</b></i> section to choose where the menu group will be visible. <b><i>Save</i></b> and <i><b>publish</b></i> any changes at the top of the page.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<h3><span style="font-size: 16px;"><a id="menu-item-visibility" target="_blank"></a></span><span style="font-size: 18px;"><span style="color: #ff4c00;">Menu Item-Level Visibility </span></span></h3>
+<p>In some instances, you may want to edit the visibility of a specific menu item. </p>
+<ol><li>Using the menu builder, navigate to the item that you would like to adjust, and select the item to open the item details page.<span style="font-size: 16px;"><br/><br/><img alt="Brussel Sprouts Honey Item" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BL17&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000004PTWm" style="width: 454.941px;height: 76.9922px;"/><div class="image-description">📷 Image: Brussel Sprouts Honey Item</div><br/><br/></span></li><li>Navigate the channel visibility settings and select your desired channels.</li><li>At the top of the page, <i><b>save</b></i> and <i><b>publish </b></i>your changes.</li></ol>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> Unlike tax rates and prep stations, the settings for channel visibility do not let you link and unlink the configuration of a menu group or items to its parent menu or menu group. If a menu item or modifier group belongs to a menu or menu group that is hidden from view for any of the Toast channels, then the item or modifier group will also be hidden from those channels.</p>
+<p> </p>
+<p><a id="PartnerOverview" target="_blank"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong></strong></span></span></a><span style="font-size: 18px;"><a id="PartnerMenuBuilder" target="_blank"><span style="color: #ff4c00;"></span></a></span></p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

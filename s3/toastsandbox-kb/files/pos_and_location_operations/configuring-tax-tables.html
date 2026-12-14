@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Configure Tax Tables - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/configuring-tax-tables" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to build your tax tables and identify tax rate patterns."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/configuring-tax-tables English en_US United-States POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Payments All-POS---Location-Operations-Payments-Cash-Management All-POS---Location-Operations-Payments-Close-Out All-POS---Location-Operations-Payments-Credit-Card-Processing All-POS---Location-Operations-Payments-Discounts---Voids All-POS---Location-Operations-Payments-Gratuity All-POS---Location-Operations-Payments-Payment-Integrations All-POS---Location-Operations-Payments-Payment-Methods All-POS---Location-Operations-Payments-PCI-Compliance All-POS---Location-Operations-Payments-Refunds All-POS---Location-Operations-Payments-Tips---Service-Charges All-POS---Location-Operations-Payments-Toast-Mobile-Order---Pay All-POS---Location-Operations-Payments-Transactions---Checks User-Guide tax sales pattern Repeat-column select amount Toast-Web rest-of-the-form calculator Non-patterned auto-fill
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Configure Tax Tables</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to build your tax tables and identify tax rate patterns.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;width: 100%;">If you're not sure if you should be configuring tax tables, <strong>consult a tax expert in your state</strong>.</td></tr></tbody></table>
+<p><br/><a id="top" name="top"><span style="font-size: 18px;"><span style="color: #ff4c00;">In this Article:</span></span></a></p>
+<ul><li><a href="#step1">Step 1: Create a New Tax Table</a></li><li><a href="#step2">Step 2: Configure the $0.00 Tax Value</a></li><li><a href="#step3">Step 3: Fill Out Your Table</a></li><li><a href="#step4">Step 4: Find the Pattern</a>
+<ul><li><a href="#tips">Tips for Identifying the Pattern</a></li></ul>
+</li><li><a href="#step5">Step 5: Clean Up Your Table</a></li><li><a href="#step6">Step 6: Test the Table and Save</a></li><li><a href="#additionalresources">Additional Resources</a></li></ul>
+<p> </p>
+<h2><a id="step1" name="step1"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Step 1: Create a New Tax Table</strong></span></span></a></h2>
+<p>If you’re using tax tables to calculate your sales tax, follow these steps to get started:<br/> </p>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to navigate to <em><strong>Menus</strong></em> &gt; <em><strong>Settings</strong></em> &gt; <em><strong>Manage tax rates</strong></em>.</li><li>Select <em><strong>+ Add Tax Rate</strong></em> (or select an existing tax rate).</li><li>In the <strong>Basic</strong> section, name your tax and change the <strong>Type</strong> setting to <em><strong>Tax Table</strong></em>. </li></ol>
+<p><br/><br/> </p>
+<h2><a id="step2" name="step2"><span style="font-size: 20px;"><strong><span style="color: #ff4c00;">Step 2: Configure the $0.00 Tax Value</span></strong></span></a></h2>
+<p> </p>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;width: 100%;">Have your state’s sales tax table on hand as a reference. </td></tr></tbody></table>
+<p> </p>
+<p>Toast’s tax table requires you to configure an amount that is not taxed. In both examples below, you’ll see that the $0.00 tax amount is not listed. </p>
+<div style="margin-left: 40px;"><br/><img alt="two example tax tables that do not show a tax rate for the 0.00 sale amount" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnaC&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008f5Cz" style="width: 530px;height: 175px;"/><div class="image-description">📷 Image: two example tax tables that do not show a tax rate for the 0.00 sale amount</div></div>
+<div style="margin-left: 40px;">                      </div>
+<p style="margin-left: 40px;">In the first example, the first sales bracket starts at $0.10. Because Toast requires you to include the $0.00 tax, you'd configure your tax table so the first bracket of $0.00-$0.09 has zero tax. <br/> </p>
+<p style="margin-left: 40px;">In the second example, the first sales bracket starts at $0, but it looks as though a $0 sale would be taxed $0.01. Because a zero-dollar sale cannot be taxed, your first sales bracket that you set up in Toast Web should say that a sale of $0.00-$0.00 has zero tax. </p>
+<p><br/><br/> </p>
+<h2><a id="step3" name="step3"><span style="font-size: 20px;"><span style="color: #ff4c00;"><strong>Step 3: Fill Out Your Table</strong></span></span></a></h2>
+<ol><li>Begin filling out the first bracket on your tax table by entering a value in the <strong>To (Sale Price</strong><strong>) </strong>field.</li><li>Select <strong><em>+ Add</em></strong> to create the second row. You only need to enter the <strong>To (Sale Price) </strong>field -- the rest of the form will auto-fill. </li><li>Continue this process for each cent of sales tax until a pattern emerges. </li></ol>
+<p><br/>An example is shown below:<br/> </p>
+<p style="margin-left: 40px;"><img alt="sample tax table configured in Toast Web" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnaC&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008f5FK" style="width: 666px;height: 302px;"/><div class="image-description">📷 Image: sample tax table configured in Toast Web</div></p>
+<p><br/></p>
+<div> </div>
+<h2><a id="step4" name="step4"><span style="font-size: 20px;"><span style="color: #ff4c00;"><strong>Step 4: Find the Pattern</strong></span></span></a></h2>
+<p>Tax tables need to be configured to calculate any possible price point. Instead of making a table with infinite possibilities, try to find the pattern using the <strong>Price Difference</strong> column.<br/><br/>For example, with this table, we can see that a 6-bracket pattern is visible. </p>
+<p> </p>
+<div style="margin-left: 40px;"><img alt="sample tax table showing price difference pattern of $0.06, $0.16, $0.16, $0.15, $0.16, $0.25" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnaC&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008f5Hz" style="width: 561px;height: 389px;"/><div class="image-description">📷 Image: sample tax table showing price difference pattern of $0.06, $0.16, $0.16, $0.15, $0.16, $0.25</div></div>
+<p><br/>Select the <strong><em>checkbox</em></strong> in the <strong>Repeat</strong> column on the bracket that starts the pattern.</p>
+<p><br/><br/> </p>
+<h2><a id="tips" name="tips"><span style="font-size: 18px;"><span style="color: #ff4c00;">Tips for Identifying the Pattern</span></span></a></h2>
+<ul><li><strong>Some of the first sales brackets may not match the overall pattern.</strong><em> </em>Keep <strong>Repeat</strong> <em>unchecked</em> for these rows, but don't delete them from your tax table.</li><li><b>The Repeat column only needs to be checked off one time<strong>. </strong></b>The pattern will continue indefinitely.</li><li><strong>Non-patterned parts only appear before the regular pattern begins. </strong>A pattern won't break and then resume.</li></ul>
+<p><br/>If you're having trouble identifying a pattern, double-check that you've added the sales brackets correctly.</p>
+<p><br/><br/> </p>
+<h2><a id="step5" name="step5"><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Step 5: Clean Up Your Table</span></span></strong></a></h2>
+<ol><li>Remove any rows (sales brackets) that occur <strong>after the first pattern set</strong>. You can do this by selecting the <strong><em>trash can icon</em></strong> on the right of each bracket. Below is what our example table will look like after it's been cleaned up: <br/><br/><img alt="filled out tax table showing only one iteration of the tax pattern" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnaC&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008f5J2" style="width: 571px;height: 242px;"/><div class="image-description">📷 Image: filled out tax table showing only one iteration of the tax pattern</div><br/> </li><li>Select <em><strong>Done</strong></em>. You may have to click outside of the table to enable the Done button. </li></ol>
+<p><br/><br/> </p>
+<h2><a id="step6" name="step6"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Step 6: Test the Table and Save</strong></span></span></a></h2>
+<p>Once you've identified your pattern, it's time to test it.<br/><br/>Below the tax table, you'll see a calculator. Enter any dollar amount as a Menu Item Price and select <strong><em>Calculate</em></strong>. </p>
+<p> </p>
+<div style="margin-left: 40px;"><img alt="tax calculator showing $.78 tax applied for $12.99 menu item price" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnaC&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008f5K5" style="width: 395px;height: 142px;"/><div class="image-description">📷 Image: tax calculator showing $.78 tax applied for $12.99 menu item price</div></div>
+<div style="margin-left: 40px;"> </div>
+<p>Ensure the <strong>Tax Applied</strong> field matches your state’s tax table. <strong><em>Save</em></strong> and <strong><em>publish</em></strong> to finalize your changes. Your table is complete! </p>
+<p><br/><br/> </p>
+<h2><a id="additionalresources" name="additionalresources"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Additional Resources</strong></span></span></a></h2>
+<ul><li><a href="https://doc.toasttab.com/doc/platformguide/adminTaxTableRates.html" target="_blank">Platform Guide: Understanding tax tables</a></li></ul>
+<p><br/></p>
+<div id="" style="left: 60px;top: 3261.82px;"> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

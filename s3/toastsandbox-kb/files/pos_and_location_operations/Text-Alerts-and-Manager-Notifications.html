@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Set Up Text Alerts and Manager Notifications - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Text-Alerts-and-Manager-Notifications" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to configure and send text alerts from the POS to chosen employees, and how to send manager notifications from Toast Web to your POS device."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Text-Alerts-and-Manager-Notifications English en_US United-States POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Employee-Management All-POS---Location-Operations-Employee-Management-Jobs---Employees All-POS---Location-Operations-Employee-Management-Labor-Integrations All-POS---Location-Operations-Employee-Management-Multi-Location-Labor All-POS---Location-Operations-Employee-Management-MyToast-App All-POS---Location-Operations-Employee-Management-Permissions All-POS---Location-Operations-Employee-Management-Sling-by-Toast All-POS---Location-Operations-Employee-Management-Timesheet-Management All-POS---Location-Operations-Employee-Management-Tips-Manager User-Guide POS-devices alerts notifications employees managers restaurants discount recipients Toast-Web-User-Account select-Send delivery-times peak-business capability
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Set Up Text Alerts and Manager Notifications</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to configure and send text alerts from the POS to chosen employees, and how to send manager notifications from Toast Web to your POS device.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p>Want to optimize staff communication in your restaurant during operating hours? Manager text alerts allow restaurant employees to request immediate assistance from mangers and support staff by sending text messages in real time from Toast POS devices to recipients' mobile phone. These notifications can be used to uphold bartender safety, request manager approval for the use of a promotional discount or signal an unsatisfied guest. In addition, manager notifications allow managers to send notifications directly to POS devices. <br/> </p>
+<p><a id="Top" name="Top"><span style="color: #ff4c00;"><span style="font-size: 20px;">In this Article:</span></span></a></p>
+<ul><li><a href="#TextAlertSetup">Set Up Text Alerts</a>
+<ul><li><a href="#configurecontent">Configure Message Content</a></li><li><a href="#usersandrecipients">Configure Text Alert Users and Message Recipients</a></li></ul>
+</li><li><a href="#SndAndRcvTxtAlert">Send a Text Alert From the POS</a></li><li><a href="#SndMgrNotificationToDevice">Send Manager Notifications to POS Devices</a></li></ul>
+<h2><strong><a id="TextAlertSetup" name="TextAlertSetup"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Set Up Text Alerts</span></span></b></a></strong></h2>
+<p>In Toast Web, you have the ability to enable text alerts and create pre-written messages that can be sent via text message to specific users from the POS. For example, you may want to be able to send a text alert to a manager if a meal was comped. At this time, these text alerts are <strong>not</strong> automatic - the user on the POS will need to manually send a text alert from the POS. </p>
+<p>In order to set up and manage text alerts, you must have the<strong> 3.27 Send Notifications</strong> permission assigned to your account. To learn more, check out the <a href="https://central.toasttab.com/s/article/Access-Permissions-Reference" target="_blank">Permissions Reference Guide</a>.</p>
+<p>To set up text alerts, there are three things to configure: <i><b>messages, recipients, and senders</b></i>. Let's get started!</p>
+<ol><li>In <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <em><strong>Front of house </strong></em>&gt; <em><strong>Employee SOS </strong></em>&gt; <em><strong>Text alert</strong></em>.</li><li>Select <b><i>Yes<strong><em> </em></strong></i></b>for the <strong>Enable Text Alerts</strong> setting.</li></ol>
+<p>Continue on to manage the SMS messages you want to use for your restaurant. </p>
+<p><br/></p>
+<p> </p>
+<h3><a id="configurecontent" name="configurecontent"><span style="font-size: 18px;"><span style="color: #ff4c00;">Configure Message Content</span></span></a></h3>
+<p>The text alert feature comes with four preset SMS (Short Message System) text messages:</p>
+<ul><li>Customer satisfaction assistance required</li><li>Increase in volume, assistance required</li><li>Urgent guest issue, immediate assistance needed!</li><li>Comp / void / discount requested</li></ul>
+<p>After you've enabled text alerts, you'll have the ability to add, edit, reorder, or delete the messages as needed in the <strong>SMS Messages</strong> section of the text alert setup page.</p>
+<p>Once your messages are configured as desired, it's time to determine which employees recieve the text alerts and who is able to send them from your POS device.</p>
+<p><br/></p>
+<p> </p>
+<h3><a id="usersandrecipients" name="usersandrecipients"><span style="color: #ff4c00;"><span style="font-size: 18px;">Configure Text Alert Users and Message Recipients</span></span></a></h3>
+<div>
+<p>Underneath the SMS Messages section of the text alert setup page, you'll see the <strong>Who can receive SMS alerts</strong> setting. On this list, you can select which roles (such as "Owner" or "Manager") will receive the text alerts to the phone number they've set up for their Toast Web account. </p>
+<p>To learn how employees can add their phone number, check out this Toast Central article: <a href="https://central.toasttab.com/s/article/Updating-Your-Account-Information" target="_blank">Update Your Toast Web User Account</a>.</p>
+<p>The last section of the text alert setup page shows the <strong>Who can send SMS alerts</strong> setting. Here, you can check off all jobs that will be allowed to send text messages from the POS system. </p>
+<p><span style="color: #ff4c00;">Note:</span> Employees need to be assigned a job to send messages. </p>
+<p><strong><em>Save</em></strong> and <strong><em>publish </em></strong>all changes made on the text alert setup page.</p>
+<p><br/></p>
+ 
+<h2><strong><a id="SndAndRcvTxtAlert" name="SndAndRcvTxtAlert"><span style="font-size: 20px;"><b><span style="color: #ff4c00;">Send a Text Alert From the POS</span></b></span></a></strong></h2>
+</div>
+<p>To send a text alert from the POS device, follow these steps:</p>
+<ol><li>Select the three dot <strong><em>overflow icon</em></strong><em> </em>(⋮) on the top right corner of your device screen and select <strong><em>Send Text Alert</em></strong>.<br/><br/><img alt="POS screenshot with overflow menu open, and send text alert button highlighted" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnkV&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008fHX7" style="width: 382px;height: 162px;"/><div class="image-description">📷 Image: POS screenshot with overflow menu open, and send text alert button highlighted</div><br/> </li><li>Select the preset text alert you'd like to send.</li><li>Select the employee(s) you'd like to send the alert to.</li><li>Select <strong><em>Send.</em></strong></li></ol>
+<p>Employees in job roles set up to receive alerts will receive a text message with the selected alert. </p>
+<p><strong><b>Every text alert will contain the following information:</b></strong></p>
+<div>
+<ul><li><b>Sender's Name:</b> The name of the employee who is currently logged into the device used to send the alert.</li><li><b>Alert Content:</b> The preset message selected.</li><li><b>Point of Origin: </b>The name of the POS device used by the employee to send the alert.</li></ul>
+<p><span style="color: #ff4c00;">Note: </span>For multi-location restaurant groups, the alert will contain the name of the restaurant location instead of the name of the POS device.</p>
+</div>
+<p><br/><br/> </p>
+<h2><strong><a id="SndMgrNotificationToDevice" name="SndMgrNotificationToDevice"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Send Manager Notifications to POS Devices</span></span></b></a></strong></h2>
+<p>You can also send notifications to POS devices from Toast Web to help communicate important information during peak business hours.<br/><br/>Here are some examples of how this may come in handy:</p>
+<ul><li>Alert staff if the kitchen is running behind</li><li>Alert takeout staff to quote longer pickup/delivery times on orders</li><li>Communicate with staff if a particular station is in need of assistance</li></ul>
+<p>Follow these steps to send a notification to your POS:</p>
+<ol><li>In Toast Web, navigate to <em><strong>Front of house</strong></em> &gt; <em><strong>POS notifications</strong></em> &gt; <em><strong>Send notifications</strong></em>.</li><li>Fill in the details of your message.<br/><br/><ul><li>Select a <strong>Restaurant </strong>(or restaurants!)<strong> </strong>if you are part of a multi-location group. </li><li><em>Optional</em>: Select the <strong>Device Type(s) </strong>and <strong>Job(s)</strong> that should receive this notification.</li><li>Enter your message text.<br/><br/></li></ul>
+</li><li>Select <strong><em>Send</em></strong>.</li></ol>
+<p>The message will now show up as a notification when users sign in to a device. The user can select the <i><b>yellow bell icon </b></i>to view notifications and can select <strong><em>Clear</em></strong> to remove the notification once they've read it. At this time, the capability to remove the yellow bellow icon is unavailable. </p>
+<p> </p>
+<p>All <strong>Active Notifications</strong> are listed at the bottom of this page. If you no longer wish for notifications to be sent to your POS devices, you can choose to delete an active notification by selecting the <em><strong>trash can icon </strong></em>next to the notification. <br/> </p>
+<p><br/> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

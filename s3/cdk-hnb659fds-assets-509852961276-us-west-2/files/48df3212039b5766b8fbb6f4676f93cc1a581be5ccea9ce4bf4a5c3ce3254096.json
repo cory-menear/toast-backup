@@ -1,0 +1,374 @@
+{
+ "Resources": {
+  "WebSg75AA54D5": {
+   "Type": "AWS::EC2::SecurityGroup",
+   "Properties": {
+    "GroupDescription": "ZapNet demo host — 22 admin only, 80/443 public",
+    "SecurityGroupEgress": [
+     {
+      "CidrIp": "0.0.0.0/0",
+      "Description": "Allow all outbound traffic by default",
+      "IpProtocol": "-1"
+     }
+    ],
+    "SecurityGroupIngress": [
+     {
+      "CidrIp": "99.8.55.31/32",
+      "Description": "SSH from admin CIDR",
+      "FromPort": 22,
+      "IpProtocol": "tcp",
+      "ToPort": 22
+     },
+     {
+      "CidrIp": "0.0.0.0/0",
+      "Description": "HTTP (redirects to 443)",
+      "FromPort": 80,
+      "IpProtocol": "tcp",
+      "ToPort": 80
+     },
+     {
+      "CidrIp": "0.0.0.0/0",
+      "Description": "HTTPS — marketing page + /chat reverse-proxy",
+      "FromPort": 443,
+      "IpProtocol": "tcp",
+      "ToPort": 443
+     }
+    ],
+    "VpcId": "vpc-033885d3e125b015a"
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetWebStack/WebSg/Resource"
+   }
+  },
+  "WebInstanceRole7E7D0E48": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "ec2.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "Description": "ZapNet demo EC2 — read/invoke perms on existing backend"
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetWebStack/WebInstanceRole/Resource"
+   }
+  },
+  "WebInstanceRoleDefaultPolicyD0D50BA9": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": [
+        "ssm:GetParameter",
+        "ssm:GetParameters"
+       ],
+       "Effect": "Allow",
+       "Resource": "arn:aws:ssm:us-west-2:509852961276:parameter/zapnet/*"
+      },
+      {
+       "Action": [
+        "bedrock:Converse",
+        "bedrock:ConverseStream",
+        "bedrock:InvokeModel",
+        "bedrock:InvokeModelWithResponseStream"
+       ],
+       "Effect": "Allow",
+       "Resource": [
+        "arn:aws:bedrock:*::foundation-model/*",
+        "arn:aws:bedrock:us-west-2:509852961276:inference-profile/*"
+       ]
+      },
+      {
+       "Action": [
+        "bedrock:GetIngestionJob",
+        "bedrock:ListIngestionJobs",
+        "bedrock:Retrieve",
+        "bedrock:RetrieveAndGenerate",
+        "bedrock:StartIngestionJob"
+       ],
+       "Effect": "Allow",
+       "Resource": "arn:aws:bedrock:us-west-2:509852961276:knowledge-base/*"
+      },
+      {
+       "Action": "bedrock:ApplyGuardrail",
+       "Effect": "Allow",
+       "Resource": "arn:aws:bedrock:us-west-2:509852961276:guardrail/*"
+      },
+      {
+       "Action": "lambda:InvokeFunction",
+       "Effect": "Allow",
+       "Resource": "arn:aws:lambda:us-west-2:509852961276:function:ZapnetComputeStack-*"
+      },
+      {
+       "Action": [
+        "dynamodb:GetItem",
+        "dynamodb:Scan"
+       ],
+       "Effect": "Allow",
+       "Resource": "arn:aws:dynamodb:us-west-2:509852961276:table/*"
+      },
+      {
+       "Action": [
+        "s3:DeleteObject",
+        "s3:GetObject",
+        "s3:ListBucket",
+        "s3:PutObject"
+       ],
+       "Effect": "Allow",
+       "Resource": [
+        "arn:aws:s3:::zapnetdatastack-*",
+        "arn:aws:s3:::zapnetdatastack-*/*"
+       ]
+      },
+      {
+       "Action": [
+        "logs:CreateLogStream",
+        "logs:PutLogEvents"
+       ],
+       "Effect": "Allow",
+       "Resource": {
+        "Fn::GetAtt": [
+         "WebLogGroup68B8CF3C",
+         "Arn"
+        ]
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "WebInstanceRoleDefaultPolicyD0D50BA9",
+    "Roles": [
+     {
+      "Ref": "WebInstanceRole7E7D0E48"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetWebStack/WebInstanceRole/DefaultPolicy/Resource"
+   }
+  },
+  "WebLogGroup68B8CF3C": {
+   "Type": "AWS::Logs::LogGroup",
+   "Properties": {
+    "RetentionInDays": 7
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "ZapnetWebStack/WebLogGroup/Resource"
+   }
+  },
+  "WebInstanceInstanceProfile57246EB7": {
+   "Type": "AWS::IAM::InstanceProfile",
+   "Properties": {
+    "Roles": [
+     {
+      "Ref": "WebInstanceRole7E7D0E48"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetWebStack/WebInstance/InstanceProfile"
+   }
+  },
+  "WebInstanceF774E10D": {
+   "Type": "AWS::EC2::Instance",
+   "Properties": {
+    "AvailabilityZone": "us-west-2a",
+    "BlockDeviceMappings": [
+     {
+      "DeviceName": "/dev/xvda",
+      "Ebs": {
+       "DeleteOnTermination": true,
+       "VolumeSize": 20,
+       "VolumeType": "gp3"
+      }
+     }
+    ],
+    "IamInstanceProfile": {
+     "Ref": "WebInstanceInstanceProfile57246EB7"
+    },
+    "ImageId": {
+     "Ref": "SsmParameterValueawsserviceamiamazonlinuxlatestal2023amikernel61x8664C96584B6F00A464EAD1953AFF4B05118Parameter"
+    },
+    "InstanceType": "t3.small",
+    "KeyName": "zapnet-demo",
+    "SecurityGroupIds": [
+     {
+      "Fn::GetAtt": [
+       "WebSg75AA54D5",
+       "GroupId"
+      ]
+     }
+    ],
+    "SubnetId": "subnet-0a8054ff240b95d19",
+    "Tags": [
+     {
+      "Key": "Name",
+      "Value": "ZapnetWebStack/WebInstance"
+     },
+     {
+      "Key": "Project",
+      "Value": "ZapNetDemo"
+     },
+     {
+      "Key": "Stack",
+      "Value": "ZapnetWebStack"
+     }
+    ],
+    "UserData": {
+     "Fn::Base64": "#!/bin/bash\n#!/bin/bash\n# ZapNet EC2 user-data — runs once on first boot of the demo box.\n#\n# Sets up the OS scaffolding only. The actual application code lives on the\n# user's laptop; deploy_web.sh rsyncs it in after this script finishes.\n#\n# Idempotent-ish: re-running pieces by hand after first boot is safe, but the\n# whole script is designed to be run once by cloud-init.\n\nset -euo pipefail\n\n# ---- 0. logging ------------------------------------------------------------\nexec > >(tee -a /var/log/zapnet-user-data.log) 2>&1\necho \"[user-data] starting at $(date -u +%FT%TZ)\"\n\n# ---- 1. system packages ----------------------------------------------------\ndnf update -y\ndnf install -y \\\n    git \\\n    nginx \\\n    httpd-tools \\\n    python3.12 \\\n    python3.12-pip \\\n    openssl \\\n    rsync\n\n# ---- 2. application user ---------------------------------------------------\nif ! id -u zapnet >/dev/null 2>&1; then\n    useradd --create-home --shell /bin/bash zapnet\nfi\n# Let the zapnet user manage the chainlit service without sudo prompts.\ncat > /etc/sudoers.d/zapnet-chainlit <<'EOF'\nzapnet ALL=(root) NOPASSWD: /bin/systemctl restart zapnet-chainlit, /bin/systemctl status zapnet-chainlit, /bin/systemctl start zapnet-chainlit, /bin/systemctl stop zapnet-chainlit\nEOF\nchmod 440 /etc/sudoers.d/zapnet-chainlit\n\n# Application directories — empty for now, filled by rsync from the laptop.\nsudo -u zapnet mkdir -p /home/zapnet/zapnet\nmkdir -p /var/www/zapnet\nchown -R zapnet:zapnet /var/www/zapnet\n\n# ---- 3. python venv --------------------------------------------------------\n# Pre-create the venv so the systemd unit's ExecStart path exists. pip install\n# of requirements happens after the first rsync (deploy_web.sh does it).\nsudo -u zapnet python3.12 -m venv /home/zapnet/zapnet/.venv\nsudo -u zapnet /home/zapnet/zapnet/.venv/bin/pip install --upgrade pip\n\n# ---- 4. systemd unit -------------------------------------------------------\n# Source-of-truth lives in the repo; first boot has no repo yet so write a\n# baked copy. deploy_web.sh will sync the file from the repo on every push.\ncat > /etc/systemd/system/zapnet-chainlit.service <<'EOF'\n[Unit]\nDescription=ZapNet Chainlit agent\nAfter=network-online.target\nWants=network-online.target\n\n[Service]\nType=simple\nUser=zapnet\nGroup=zapnet\nWorkingDirectory=/home/zapnet/zapnet\nEnvironment=CHAINLIT_ROOT_PATH=/chat\nEnvironment=PATH=/home/zapnet/zapnet/.venv/bin:/usr/local/bin:/usr/bin:/bin\nExecStart=/home/zapnet/zapnet/.venv/bin/chainlit run app/chainlit_app.py --host 127.0.0.1 --port 8000 --headless\nRestart=on-failure\nRestartSec=5\nStandardOutput=journal\nStandardError=journal\n\n[Install]\nWantedBy=multi-user.target\nEOF\nsystemctl daemon-reload\n# Do NOT enable+start yet — Chainlit will exit immediately because the app\n# code isn't here. deploy_web.sh enables + starts after first rsync.\n\n# ---- 5. nginx config + self-signed cert ------------------------------------\nmkdir -p /etc/nginx/ssl\nPUBLIC_HOSTNAME=$(curl -fs http://169.254.169.254/latest/meta-data/public-hostname || echo \"zapnet-demo\")\nopenssl req -x509 -newkey rsa:2048 -nodes -days 365 \\\n    -keyout /etc/nginx/ssl/zapnet.key \\\n    -out    /etc/nginx/ssl/zapnet.crt \\\n    -subj \"/CN=${PUBLIC_HOSTNAME}\"\nchmod 600 /etc/nginx/ssl/zapnet.key\n\n# Wipe Amazon Linux's default server block to avoid a 8080 / 443 collision\n# with our own. Source-of-truth nginx config lives in the repo; baked copy\n# below mirrors infra/scripts/zapnet.nginx.conf and will be overwritten on\n# the first rsync.\nrm -f /etc/nginx/conf.d/default.conf\n# Comment out the default server in /etc/nginx/nginx.conf if AL2023 ships\n# with one (it doesn't, on AL2023 base AMI — but defensive).\nsed -i '/^[[:space:]]*server {/,/^[[:space:]]*}$/s/^/#/' /etc/nginx/nginx.conf || true\n\ncat > /etc/nginx/conf.d/zapnet.conf <<'EOF'\nserver {\n    listen 80 default_server;\n    listen [::]:80 default_server;\n    return 301 https://$host$request_uri;\n}\n\nserver {\n    listen 443 ssl http2 default_server;\n    listen [::]:443 ssl http2 default_server;\n    server_name _;\n\n    ssl_certificate     /etc/nginx/ssl/zapnet.crt;\n    ssl_certificate_key /etc/nginx/ssl/zapnet.key;\n    ssl_protocols TLSv1.2 TLSv1.3;\n    ssl_prefer_server_ciphers off;\n\n    root /var/www/zapnet;\n    index index.html;\n    location = / {\n        try_files /index.html =404;\n    }\n    location /assets/ {\n        try_files $uri =404;\n    }\n\n    location /chat {\n        auth_basic           \"ZapNet Support\";\n        auth_basic_user_file /etc/nginx/.htpasswd;\n\n        proxy_pass http://127.0.0.1:8000;\n        proxy_http_version 1.1;\n        proxy_set_header Host              $http_host;\n        proxy_set_header X-Real-IP         $remote_addr;\n        proxy_set_header X-Forwarded-For   $proxy_add_x_forwarded_for;\n        proxy_set_header X-Forwarded-Proto https;\n        proxy_set_header Upgrade           $http_upgrade;\n        proxy_set_header Connection        \"upgrade\";\n        proxy_read_timeout 3600s;\n        proxy_send_timeout 3600s;\n        proxy_redirect default;\n    }\n}\nEOF\n\n# Start nginx. /chat will 500 until htpasswd is created (intentional gate);\n# / will return 404 until the marketing index.html is rsynced in.\nnginx -t\nsystemctl enable --now nginx\n\n# ---- 6. SELinux / permissions tweaks (AL2023 doesn't ship SELinux enforcing) -\n# No-op for now; document just so the file is greppable.\n\necho \"[user-data] done at $(date -u +%FT%TZ)\"\necho \"[user-data] next steps (from laptop):\"\necho \"  1. rsync code: ./infra/scripts/deploy_web.sh <public-dns>\"\necho \"  2. set password: ssh ec2-user@<public-dns> 'sudo htpasswd -c /etc/nginx/.htpasswd zapnet'\"\n"
+    }
+   },
+   "DependsOn": [
+    "WebInstanceRoleDefaultPolicyD0D50BA9",
+    "WebInstanceRole7E7D0E48"
+   ],
+   "Metadata": {
+    "aws:cdk:path": "ZapnetWebStack/WebInstance/Resource"
+   }
+  },
+  "WebEip": {
+   "Type": "AWS::EC2::EIP",
+   "Properties": {
+    "Domain": "vpc"
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetWebStack/WebEip"
+   }
+  },
+  "WebEipAssoc": {
+   "Type": "AWS::EC2::EIPAssociation",
+   "Properties": {
+    "AllocationId": {
+     "Fn::GetAtt": [
+      "WebEip",
+      "AllocationId"
+     ]
+    },
+    "InstanceId": {
+     "Ref": "WebInstanceF774E10D"
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetWebStack/WebEipAssoc"
+   }
+  },
+  "CDKMetadata": {
+   "Type": "AWS::CDK::Metadata",
+   "Properties": {
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/+1VW2/TMBT+LfMjcgPrQEh9KwyhSAiirG9TNbnHZ62pYwdfOkVR/ju2E7fdBjzsbRIPkY/P7Ts+t8yL+Yf3xbsL9mBnwPczKTZFf+MY7GmNVnsDeEveEPrkW9NgcNcjzIM2gjfCdV+N9u1tTw4tkEXSY1Lqh6WUP7zbaK84WTjjkRKOFoxondAqaQ60J4zzUm0NWlt7iWQRHAFTpZJC4cgZbUErhRBN7YTilfjlseTZ1XAM8tX5XdPP9+pRPmmprGMqVKEnYiJXXYuTr4bBLgCWDdtm1in9G6lhf40HAWhTgDzR31lz1NXST5eATfbYnQmNlpm05yHlZ1g018yxE+yN3yh0AaonNpFToJXfSAFkGJ+XHxTpL2U1HUtrNQgW8zRQwZqirwN8iJlZG0Lkn7rotjVCgWiZXAKEhnK5z5JONFjCWVP9rc9WutIhoC7mZFifmNn5M6kL87AbS3uUHfvgn8IXgP03eZHJH6Wp4WJf0JGdVlmu2UrXqcOflPI5m/OwEB02qJx9BPv62CkhYy7OZ7Ey+l5IHKjUW1v03/Q2L3ODjT6cshpHyhndxfWALjhOo/Vx9JvNhiGhMBN2iUMTL+EP0Ho30KpzO63eXhWX8+Ly6uKnFWJmwiCLBot6PH8DikDeoJIGAAA="
+   },
+   "Metadata": {
+    "aws:cdk:path": "ZapnetWebStack/CDKMetadata/Default"
+   }
+  }
+ },
+ "Parameters": {
+  "SsmParameterValueawsserviceamiamazonlinuxlatestal2023amikernel61x8664C96584B6F00A464EAD1953AFF4B05118Parameter": {
+   "Type": "AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>",
+   "Default": "/aws/service/ami-amazon-linux-latest/al2023-ami-kernel-6.1-x86_64"
+  },
+  "BootstrapVersion": {
+   "Type": "AWS::SSM::Parameter::Value<String>",
+   "Default": "/cdk-bootstrap/hnb659fds/version",
+   "Description": "Version of the CDK Bootstrap resources in this environment, automatically retrieved from SSM Parameter Store. [cdk:skip]"
+  }
+ },
+ "Outputs": {
+  "PublicDns": {
+   "Description": "EC2 public DNS — visit https://<this>/ for the demo",
+   "Value": {
+    "Fn::GetAtt": [
+     "WebInstanceF774E10D",
+     "PublicDnsName"
+    ]
+   }
+  },
+  "ElasticIp": {
+   "Description": "Elastic IP attached to the demo host",
+   "Value": {
+    "Ref": "WebEip"
+   }
+  },
+  "SshCommand": {
+   "Description": "SSH (assumes KeyPair .pem is at ~/.ssh/<key_name>.pem)",
+   "Value": {
+    "Fn::Join": [
+     "",
+     [
+      "ssh -i ~/.ssh/zapnet-demo.pem ec2-user@",
+      {
+       "Ref": "WebEip"
+      }
+     ]
+    ]
+   }
+  },
+  "DeployCommand": {
+   "Description": "Push code to the box and (re)start the Chainlit service",
+   "Value": {
+    "Fn::Join": [
+     "",
+     [
+      "./infra/scripts/deploy_web.sh ",
+      {
+       "Ref": "WebEip"
+      }
+     ]
+    ]
+   }
+  },
+  "SetPasswordCommand": {
+   "Description": "One-time: set the shared basic-auth password for /chat",
+   "Value": {
+    "Fn::Join": [
+     "",
+     [
+      "ssh -i ~/.ssh/zapnet-demo.pem ec2-user@",
+      {
+       "Ref": "WebEip"
+      },
+      " 'sudo htpasswd -c /etc/nginx/.htpasswd zapnet'"
+     ]
+    ]
+   }
+  }
+ },
+ "Rules": {
+  "CheckBootstrapVersion": {
+   "Assertions": [
+    {
+     "Assert": {
+      "Fn::Not": [
+       {
+        "Fn::Contains": [
+         [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+         ],
+         {
+          "Ref": "BootstrapVersion"
+         }
+        ]
+       }
+      ]
+     },
+     "AssertDescription": "CDK bootstrap stack version 6 required. Please run 'cdk bootstrap' with a recent version of the CDK CLI."
+    }
+   ]
+  }
+ }
+}

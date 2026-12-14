@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>xtraCHEF: Variance Analysis and Product Mix Reports - xtraCHEF - xtraCHEF</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/xtraCHEF-Recipe-Reporting" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Once recipes have been created and mapped, xtraCHEF can begin diving into your menu item profit margins and show how your prime costs rise and fall overtime."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/xtraCHEF-Recipe-Reporting English en_US United-States xtraCHEF All All-xtraCHEF All-xtraCHEF-Accounting---Invoicing All-xtraCHEF-Accounting---Invoicing-xtraCHEF-Reporting User-Guide product-mix prep-recipes reporting sales costing variance xtraCHEF tracking modifiers carat-icon profitability inventory ingredients discounts customize restaurant
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    xtraCHEF
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>xtraCHEF: Variance Analysis and Product Mix Reports</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Once recipes have been created and mapped, xtraCHEF can begin diving into your menu item profit margins and show how your prime costs rise and fall overtime.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><strong><span style="font-size: 18px;"><a id="top" name="top"></a></span></strong><span style="font-size: 18px;"> <span style="color: #ff4c00;">In this Article:</span></span></p>
+<ul><li><a href="#Recipereportingsummary">Recipe Reporting Summary</a></li><li><a href="#video">Video Tutorial</a></li><li><a href="#va">Variance Analysis</a>
+<ul><li><a href="#VAGuide">Variance Analysis Guide</a></li></ul>
+</li><li><a href="#pmr">Product Mix Report</a>
+<ul><li><a href="#ProductMixReportGuide">Product Mix Report Guide</a></li><li><a href="#Columns">Product Mix Report Columns</a></li></ul>
+</li><li><a href="#nextsteps">Next Steps</a></li></ul>
+<p> </p>
+<h2><span style="font-size: 20px;"><span style="color: #ff4c00;"><a id="Recipereportingsummary" name="Recipereportingsummary"></a> <strong>Recipe Reporting Summary</strong></span></span></h2>
+<p>Once you've created your <a href="https://central.toasttab.com/s/article/xtraCHEF-Recipe-Costing" target="_blank">Recipes and Prep Recipes</a> and you've completed <a href="https://central.toasttab.com/s/article/xtraCHEF-Recipe-Product-Mix-Mapping" target="_blank">Product Mix Mapping</a>, xtraCHEF will be able to automatically create advanced recipe-related reporting.<br/><br/>More specifically, by combining your daily sales from Toast and xtraCHEF's ability to track real-time plate costing and variance updates, you can keep track of the health of your menu and spotlight where changes can be made to increase profitability.<span style="font-size: 16px;"><br/><br/></span>The <strong>Variance Analysis</strong><em><strong> </strong></em>and <strong>Product Mix Reports</strong> can be found by selecting the <em><strong>Recipe</strong></em> tab on your xtraCHEF accounts navigation bar. Then select either <em><strong>Variance Analysis</strong></em> or <em><strong>Product Mix Report</strong></em> (product mix mapping must be completed for this report to populate; map your products as soon as possible because retroactive Product Mix reporting is not possible).</p>
+<p> </p>
+<p><img alt="Variance Analysis or Product Mix Report selection" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnvX&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000007p0Kn" style="width: 833.969px;height: 437px;"/><div class="image-description">📷 Image: Variance Analysis or Product Mix Report selection</div></p>
+<p><br/><span style="font-size: 16px;"> </span><br/> </p>
+<h2><span style="font-size: 20px;"><strong><a id="va" name="va"><span style="color: #ff4c00;">Variance Analysis </span></a></strong></span></h2>
+<p>The <strong>Variance Analysis</strong> tab tracks how the cost of your recipe ingredients fluctuates over time. This allows you to have a more holistic view of your pricing strategy and provide data-driven justification for raising prices if needed in the future. <br/> </p>
+<p>xtraCHEF will automatically track the cost of products you use in your prep recipes and recipes when you scan your invoices. As a result, you can track incremental price changes you may not otherwise have the time to analyze manually. <br/> </p>
+<p><br/><br/><br/> </p>
+<h3><span style="font-size: 18px;"><a id="VAGuide" name="VAGuide"><span style="color: #ff4c00;">Variance Analysis Guide</span></a><span style="color: #ff4c00;"> </span></span></h3>
+<p>Each of your recipes and prep recipes will be listed by default, but you can use the options on the left side of the page to customize your display results. </p>
+<p> </p>
+<p><img alt="Variance filter" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnvX&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000007oHBS" style="width: 812.953px;height: 455px;"/><div class="image-description">📷 Image: Variance filter</div></p>
+<p><br/>You can dive into an individual recipe for in-depth insights into your plate costs, and profit margins, as well as a line graph showing how the price of ingredients in the recipe changed over time. To do this, select <em><strong>View Details</strong></em>.</p>
+<p> </p>
+<p><img alt="Variance view details" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnvX&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000007oH8j" style="width: 812.953px;height: 455px;"/><div class="image-description">📷 Image: Variance view details</div></p>
+<p><br/>Then review the data of each individual date. For days with a fluctuation in cost, you can even review the specific ingredients that contributed to a rising or falling prime cost by selecting the date (highlighted in blue).</p>
+<p> </p>
+<p><img alt="Variance table" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnvX&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000007oHBX" style="width: 817px;height: 553px;"/><div class="image-description">📷 Image: Variance table</div></p>
+<p><br/><br/> </p>
+<h2><span style="font-size: 20px;"><strong><a id="pmr" name="pmr"><span style="color: #ff4c00;">Product Mix Report</span></a></strong></span></h2>
+<p>Once Product Mix Mapping has been completed, your <strong>Product Mix Report</strong> will begin to populate with actionable data. Your Product Mix report gives you deeper insights than just tracking daily sales alone. Go beyond simple numbers and see which items are discounted the most, which net you the highest profits, and which cost more than they make.<br/> </p>
+<p><br/><br/><br/> </p>
+<h3><a id="ProductMixReportGuide" name="ProductMixReportGuide"><span style="color: #ff4c00;"><span style="font-size: 18px;">Product Mix Report Guide</span></span></a></h3>
+<p>To view this report, select <em><strong>Product Mix Report</strong></em> from the Recipe page. You'll have tabs to view your sales <strong>By Menu Item</strong> or <strong>By Modifier</strong>. You can also customize the data according to specific date ranges using the date range and calendar icon just below the tabs.</p>
+<p> </p>
+<p><img alt="Product mix report with the two tabs and the date selector highlighted" height="322" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnvX&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000MnGgT" width="855"/><div class="image-description">📷 Image: Product mix report with the two tabs and the date selector highlighted</div></p>
+<p><br/>These tabs are essentially filters by which you can view your sales reporting:</p>
+<ul><li><strong>By Menu Item</strong> will drill into your sales and margins for specific Menu Items. Selecting the <em><strong>&gt; carat icon</strong></em> to the left of an item in your data set will reveal insight by date. This report is often utilized to explore margins by menu item, identify top-performing items, and reveal how discounts affect profit.</li><li><strong>By Modifier</strong> will drill into your sales and margins solely for your existing Toast modifiers. Selecting the <em><strong>&gt; carat icon</strong></em> to the left of a modifier in your data set will reveal insight by the corresponding (and modified) menu item. This report is often utilized to explore how modifiers affect margins.</li></ul>
+<p><br/><br/> </p>
+<h3><a id="Columns" name="Columns"><span style="color: #ff4c00;"><span style="font-size: 18px;">Product Mix Report Columns</span></span></a></h3>
+<p>Your data will be broken out and presented in <strong>Sales</strong> and <strong>Cost</strong> related columns. Your <strong>Sales</strong> columns will lay out information such as your average menu price, the quantity of each menu item sold, total discounts, and gross and net sales values. Definitions of these columns can be found in the table below.<br/> </p>
+<table border="1" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;width: 100px;text-align: center;">
+<p><strong>Column</strong> <strong>Name</strong></p>
+</td><td colspan="1" rowspan="1" style="background-color: #fce8e5;text-align: center;">
+<p><strong>Definition</strong></p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>Menu Price</p>
+</td><td colspan="1" rowspan="1">
+<p>This is the price your menu item sells for, synced directly from your Toast POS.</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;background-color: #f7f7f7;">
+<p>Qty Sold</p>
+</td><td colspan="1" rowspan="1" style="background-color: #f7f7f7;">
+<p>This is the quantity sold of the corresponding menu item.</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>Gross Amount</p>
+</td><td colspan="1" rowspan="1">
+<p>Your Gross Amount is the sales total for a corresponding menu item. It's important to note that this total does not consider variables such as discounts. (Formula: Menu Price x Quantity Sold)</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;background-color: #f7f7f7;">
+<p>Discounts</p>
+</td><td colspan="1" rowspan="1" style="background-color: #f7f7f7;">
+<p>Discounts will display the total discount amount given to customers between your set date range.</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>Net Sales</p>
+</td><td colspan="1" rowspan="1">
+<p>Net Sales is the sales total for a corresponding menu item. Compared to Gross Sales, Net Sales have been adjusted to factor in your discount amount for a more accurate breakdown of your sales total by menu item. (Formula: (Menu Price x Quantity Sold) - Discounts)</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;background-color: #f7f7f7;">
+<p>Net Menu Price</p>
+</td><td colspan="1" rowspan="1" style="background-color: #f7f7f7;">
+<p>Net Menu Price factors in your discounts to create an average menu price per order. (Formula: Net Sales / Qty Sold)</p>
+</td></tr></tbody></table>
+<p><br/>On the other hand, the <strong>Cost</strong> columns compare your sales information with prime costs from corresponding recipes. The result is gross and net margin reporting for your consideration. Definitions of these columns can be found in the table below.<br/> </p>
+<table border="1" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #fce8e5;width: 100px;text-align: center;">
+<p><strong>Column Name</strong></p>
+</td><td colspan="1" rowspan="1" style="background-color: #fce8e5;text-align: center;">
+<p><strong>Definition</strong></p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>Gross Margin</p>
+</td><td colspan="1" rowspan="1">
+<p>Gross Margin is your expected profit, not including variables such as discounts.</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;background-color: #f7f7f7;">
+<p>Net Margin</p>
+</td><td colspan="1" rowspan="1" style="background-color: #f7f7f7;">
+<p>Net Margin is your expected profit, including variables such as discounts.</p>
+</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;">
+<p>Prime Cost</p>
+</td><td colspan="1" rowspan="1">
+<p>Prime Cost is your cost of sale for a corresponding menu item.</p>
+</td></tr></tbody></table>
+<p><br/>Are your margins too low? Perhaps raising your menu item price, scaling back portions, or turning to different vendors for better pricing could offset unhealthy margins spotlighted by your Product Mix report. </p>
+<p><br/><br/> </p>
+<h2><span style="font-size: 20px;"><a id="nextsteps" name="nextsteps"><span style="color: #ff4c00;"><strong>Next Steps</strong></span></a></span></h2>
+<p>Do you want to see how variables such as waste, shrinkage, theft, and more might affect these margins? Start taking physical inventory counts in xtraCHEF.</p>
+<p><br/>Doing so will enable you to view your <a href="https://central.toasttab.com/s/article/xtraCHEF-Inventory-Analytics" target="_blank">Inventory Analytics</a> and track your theoretical and actual inventory consumption, monitor inventory depletion, identify waste, and control your restaurant costs for maximum profitability.</p>
+<p><br/>Learn how to get started with <a href="https://central.toasttab.com/s/article/xtraCHEF-Inventory-Getting-Started" target="_blank">xtraCHEF: Get Started With Inventory Area Setup and Count Lists</a>.</p>
+<p><br/><br/> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

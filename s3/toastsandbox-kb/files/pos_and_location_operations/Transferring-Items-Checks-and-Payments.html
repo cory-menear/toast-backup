@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Transfer Items, Checks, and Payments - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Transferring-Items-Checks-and-Payments" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to transfer an item to another table, transfer a check to another employee, combine two checks, and move a payment to another check."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Transferring-Items-Checks-and-Payments English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Payments All-POS---Location-Operations-Payments-Transactions---Checks Troubleshooting User-Guide checks cards payments individual-item server select moving Toast-Central permissions employees managers review-data Queso-Fundido instructions
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Transfer Items, Checks, and Payments</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to transfer an item to another table, transfer a check to another employee, combine two checks, and move a payment to another check.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><span style="font-size: 18px;"><a name="Top"><span style="color: #ff4c00;">In this Article: </span></a></span></p>
+<ul><li><a href="#overview" target="_self">Check Status Overview</a></li><li><a href="#Move_a_check_from_one_table_to_Another" target="_self">Move a Check from One Table to Another</a></li><li><a href="#transferringchecksemployee" target="_self">Transfer Checks to Another Employee</a></li><li><a href="#Transfer_Item_to_Different_Check" target="_self">Transfer an Individual Item to Another Check</a></li><li><a href="#Transfer_Payments_to_Another_Check" target="_self">Transfer a Payment to Another Check</a></li><li><a href="#Combining_Checks" target="_self">Combine Checks</a></li><li><a href="#split">Split </a><a href="#split" target="_self">Checks</a></li><li><a href="#implications" target="_self">Implications of Transferring Checks</a></li></ul>
+<p> </p>
+<h2><a id="overview" name="overview"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Check Status Overview</strong></span></span></a></h2>
+<p>Checks can be considered open, paid, or closed: </p>
+<ul><li><strong>Open check</strong> - A check with no payments attached. It is still active with a balance due. </li><li><strong>Paid check</strong> - A credit card has been swiped, but the check hasn't been closed. You can adjust the payment, like add a tip, before closing the check. </li><li><strong>Closed check</strong> - A check that has been adjusted to its final amount. This is what will be charged at the end of the day. </li></ul>
+<p><br/><br/> </p>
+<h2><a id="Move_a_check_from_one_table_to_Another" name="Move_a_check_from_one_table_to_Another"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Move a Check from One Table to Another</span></span></b></a></h2>
+<p>There are two ways to move a check from one table to another using Toast.<br/><br/>In <strong>Table Service mode</strong>, first, select the current table number, and then select the new table number where the check should be transferred.<br/><br/>In <strong>Quick Order mode</strong>, from the overflow menu, select <em><strong>Transfer to table</strong></em> and select the table where the check should be moved. </p>
+<p style="margin-left: 40px;"><br/><img alt="Transfer to table option in overflow menu drop-down" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOK0&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Nyzx" style="width: 372px;height: 215px;"/><div class="image-description">📷 Image: Transfer to table option in overflow menu drop-down</div></p>
+<p><br/>Once you select <strong><em>Move check</em></strong> on the pop-up to confirm that you're moving the check to the table, the check will update to the new table number.</p>
+<p><br/></p>
+<p> </p>
+<h2><a id="transferringchecksemployee" name="transferringchecksemployee"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Transfer Checks to Another Employee</span></span></b></a></h2>
+<p>A server that is moving or reassigning checks to another server must have the appropriate user permission to perform this feature. Staff who don't have permission to move checks to another server should contact the on-duty manager to obtain an override. Before transferring checks, ensure these requirements are met:</p>
+<ul><li>Both the current and new servers must be clocked in</li><li>The user performing the transfer needs permissions to edit other employees' orders and change server ownership</li><li>Only open checks can be transferred - closed checks cannot be modified</li><li>Transfers must be completed using the Toast POS interface</li></ul>
+<p><br/>Once you have the necessary permissions, you can quickly move checks to another server through the order screen. To do so:</p>
+<ol><li>Access the open check from<strong> Table Service</strong> or <strong>Quick Order </strong>mode from your Toast POS. </li><li>Navigate to the <em><strong>overflow menu</strong> </em>at the top-right of the check, and select the option to change server (in this example, you'd select <em><strong>Lauren E (Change)</strong></em>). </li><li>Select the server that<b><i> </i></b>you want to assign the check to. Only currently clocked-in employees will be accessible. </li><li>To commit the changes, select <i><b>Send</b></i> or<i><b> Hold,</b></i> depending on whether or not there are items you haven't yet sent.<br/><br/><img alt="change server button on overflow menu" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOK0&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Nz0W" style="width: 372px;height: 215px;"/><div class="image-description">📷 Image: change server button on overflow menu</div></li></ol>
+<p><br/><br/> </p>
+<h2><a id="Transfer_Item_to_Different_Check" name="Transfer_Item_to_Different_Check"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Transfer an Individual Item to a Different Check</span></span></b></a></h2>
+<p>Individual items on a check can be transferred to another check. This is useful when an item is accidentally added to the wrong check and needs to be moved to the correct one. </p>
+<ol><li>To transfer an item, you must know the check number of the check that is receiving the item. This can be found by opening<i><b> All Checks</b></i>.<br/><br/><span style="font-size: 16px;"><img alt="All check screen" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOK0&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000088YPf" style="width: 680.99px;height: 255px;"/><div class="image-description">📷 Image: All check screen</div><br/></span></li><li>To transfer an item, select the item on the check and select <i><b>Split </b></i>from the check overflow menu.<br/><br/><img alt="split check button on overflow menu" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOK0&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Nz0g" style="width: 352px;height: 201px;"/><div class="image-description">📷 Image: split check button on overflow menu</div></li><li>Select <i><b>Look up check,</b></i> and enter the check number that the item will be transferred to. The check you entered will appear next to the original check.<br/><br/><img alt="split checks screen on POS" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOK0&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Nz0v" style="width: 599px;height: 371px;"/><div class="image-description">📷 Image: split checks screen on POS</div><br/><br/></li><li>In this example, the Queso Fundido will be moved from <strong>check #2</strong> to <strong>check #1</strong>.<br/><br/><span style="font-size: 16px;"><img alt="example of item being transferred to a different check" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOK0&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000088YQ4" style="width: 347px;height: 365.984px;"/><div class="image-description">📷 Image: example of item being transferred to a different check</div><br/></span></li><li>Select the individual item that needs to be transferred, then select <em><strong>Add</strong></em> to the check number. This moves the item onto the other check.</li><li>Select <i><b>Done </b></i>to complete the transfer. </li></ol>
+<p> </p>
+<p>The individual item you've transferred will appear on the new check.</p>
+<p> </p>
+<p><br/> </p>
+<h2><a id="Transfer_Payments_to_Another_Check" target="_blank"><span style="color: #ff4c00;"><span style="font-size: 20px;"><b>Transfer a Payment to Another Check</b></span></span></a></h2>
+<p> </p>
+<p style="margin-left: 40px;"></p>
+<p style="text-align: center;"><span style="font-size: 14px;">Find previous checks and payments.</span><br/> </p>
+<p>You can move a payment to another check for any instances where you've applied the payment to the wrong check or need to accommodate customer payment changes to multiple checks. <br/> </p>
+<p style="margin-left: 40px;"></p>
+<p style="text-align: center;"><span style="font-size: 14px;">Correct a payment made on the wrong check.</span></p>
+<p style="margin-left: 40px;"> </p>
+<ol><li>First, locate the check that contains the payment from the <strong>Payment Terminal.</strong></li><li>Select the <strong><em>Pay ($)</em></strong> button to view the check's payment.<br/><br/><img alt="Pay button at the bottom of a check" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOK0&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Nz1j" style="width: 292px;height: 360px;"/><div class="image-description">📷 Image: Pay button at the bottom of a check</div><br/><br/></li><li>Highlight the payment you want to move by selecting it. Select the <em><strong>Adjust</strong></em> button at the bottom right corner of the check.<br/><br/><img alt="Payment selected and adjust button showing on the bottom of a check" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOK0&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Nz1y" style="width: 243px;height: 372px;"/><div class="image-description">📷 Image: Payment selected and adjust button showing on the bottom of a check</div></li><li>A prompt will appear with different options. Select <em><strong>Move Payment to a Different Check</strong></em>, and then enter the check number where the payment should be moved.<br/><br/><img alt="Adjust payment pop-up" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOK0&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Nz28" style="width: 310px;height: 211px;"/><div class="image-description">📷 Image: Adjust payment pop-up</div><br/><br/></li><li>You'll receive a confirmation prompt and then can either stay on the current check or move to the check where the payment has been transferred.<br/><br/><img alt="Payment moved successfully pop-up" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOK0&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Nz2I" style="width: 315px;height: 130px;"/><div class="image-description">📷 Image: Payment moved successfully pop-up</div></li></ol>
+<p><br/></p>
+<p> </p>
+<h2><a id="Combining_Checks" name="Combining_Checks"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Combine Checks</span></span></b></a></h2>
+<p>Combining or merging checks with Toast is quick and easy! Follow the steps below to combine open checks:</p>
+<ol><li>Open the<em><strong> Payment Terminal </strong></em>from the Toast app main menu. </li><li>Select the <em><strong>overflow (three dots) menu</strong></em> in the top-right corner of your POS screen and select <em><strong>Combine checks.<br/></strong></em><br/><img alt="combine checks button" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOK0&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Nz2X" style="width: 311px;height: 172px;"/><div class="image-description">📷 Image: combine checks button</div></li><li>Select the checks you want to combine. The first check you select is the destination check. The second check will be merged with the destination check.</li><li>Confirm by selecting the blue <em><strong>Combine checks</strong></em> button in the top right corner of your screen.<br/><br/><img alt="blue Combine checks button" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BOK0&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008Nz2c" style="width: 373px;height: 314px;"/><div class="image-description">📷 Image: blue Combine checks button</div></li></ol>
+<p> </p>
+<p>Your checks will show as successfully combined!</p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note: </span>If checks are <strong>Open</strong>, but have pre-authorized cards attached, you will need to run a new payment method after combining the checks, as the pre-authorized cards only apply to the original checks authorized. </p>
+<p><br/><br/> </p>
+<h2><span style="font-size: 20px;"><a id="split" name="split"><span style="color: #ff4c00;"><strong>Split Checks</strong></span></a></span></h2>
+<p>For instructions on how to split checks (or un-combine checks that you combined), check out this Toast Central article: <a href="https://central.toasttab.com/s/article/Splitting-Checks-by-Item-1492811097734" target="_blank">Split Checks on the POS</a>.</p>
+<p> </p>
+<h2><a id="implications" target="_blank"><span style="color: #ff4c00;"><strong>Implications of Transferring Checks</strong></span></a></h2>
+<p>Important considerations when transferring checks:</p>
+<ul><li>Transfers count towards the current business day's end-of-day reports</li><li>Revenue and tips associated with the transferred check will be attributed to the server who finalized it</li><li>Transfers do not retroactively change previously finalized reports<br/><br/></li></ul>
+<p>The check will now be attached to the new server, and managers can view or access the check through the payment terminal. Keep in mind that if this was a closed check and the guest paid in cash, that cash should also be transferred to the new server, or shift review data may be inconsistent</p>
+<p><br/><br/> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

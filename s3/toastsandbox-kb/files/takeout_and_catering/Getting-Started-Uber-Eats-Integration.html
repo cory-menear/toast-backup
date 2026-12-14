@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Get Started With the Uber Eats Integration - Takeout &amp; Catering - Takeout &amp; Catering</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Getting-Started-Uber-Eats-Integration" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to set up your direct integration with Uber Eats and manage incoming orders."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Getting-Started-Uber-Eats-Integration English en_US United-States Canada Takeout---Catering All All-Takeout---Catering All-Takeout---Catering-To-Go-and-Delivery-Orders All-Takeout---Catering-To-Go-and-Delivery-Orders-Third-Party---Online-Order-Menus Configuration restaurants dining-options integrations setup merchant-bridge Uber-Eats-Manager Toast-Central Facilitator-Taxes guests selections visibility message-stating confirmation Uber-Eats Toast-Delivery confirmation-email
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Takeout & Catering
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Get Started With the Uber Eats Integration</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to set up your direct integration with Uber Eats and manage incoming orders.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="Top" name="Top"></a> Get Uber Eats orders fired straight to your kitchen! Streamline the ordering process for your guests and seamlessly integrate orders from the Uber Eats marketplace without double-entering orders into your Toast POS.</p>
+<p> </p>
+<p>For information on Marketplace Facilitator Taxes and how they affect your restaurant if you are integrating with Uber Eats, check out our FAQ guide <a href="https://central.toasttab.com/s/article/Understanding-Marketplace-Facilitator-Laws-How-They-Affect-Your-Restaurant" target="_blank">here</a>. </p>
+<p><br/><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#video_walkthrough" target="_self">Video Walkthrough</a></li><li><a href="#Uber_Eats_Integration_Overview">Uber Eats Integration Overview</a></li><li><a href="#Timeline">Timeline &amp; Process Overview</a></li><li><a href="#Adding_the_integration">Add the Uber Eats Integration</a></li><li><a href="#Menu_dining_options_settings">Menu, Dining Options &amp; Settings</a>
+<ul><li><a href="#Menu">Menu</a></li><li><a href="#price_increases">Price Increases</a></li><li><a href="#Dining_options">Dining Options</a></li><li><a href="#alcohol_labeling">Alcohol Labeling</a></li><li>
+<div><a href="#toggle" target="_blank"><span>Manage Availability Through the Snooze Feature and the On/Off Function</span></a><a href="#toggle"></a></div>
+</li><li><a href="#Online_Ordering_Schedule">Online Ordering Schedule</a></li><li><a href="#Payment_type">Payment Type</a></li><li><a href="#order_ready" target="_self">Order Ready</a></li><li><a href="#revenue">Revenue Centers</a></li><li><a href="#mpf_tax">Marketplace Facilitator Tax (MPF Tax)</a></li></ul>
+</li><li><a href="#FAQ">Frequently Asked Questions</a></li></ul>
+<p> </p>
+<h2 style="box-sizing: border-box;padding: 0px;font-size: 1.5em;display: block;margin-inline: 0px;line-height: 1.2;margin-block: 0.83em;color: #181818;font-family: -apple-system, 'system-ui', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';white-space: normal;background-color: #ffffff;margin: 0px 0px var(--lwc-spacingSmall,0.75rem) 0px;"><strong style="box-sizing: border-box;font-weight: var(--lwc-fontWeightBold,700);"><span style="box-sizing: border-box;color: #ff4c00;"><span style="box-sizing: border-box;font-size: 20px;"><a id="video_walkthrough" target="_blank"></a>Video Walkthrough</span></span></strong></h2>
+<p style="box-sizing: border-box;margin: 0px;padding: 0px;color: #181818;font-family: -apple-system, 'system-ui', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';font-size: 14px;white-space: normal;background-color: #ffffff;"><br style="box-sizing: border-box;"/><br style="box-sizing: border-box;"/> </p>
+<p style="box-sizing: border-box;margin: 0px;padding: 0px;color: #181818;font-family: -apple-system, 'system-ui', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';font-size: 14px;white-space: normal;background-color: #ffffff;"></p>
+<p style="box-sizing: border-box;margin: 0px;padding: 0px;color: #181818;font-family: -apple-system, 'system-ui', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';font-size: 14px;white-space: normal;background-color: #ffffff;"> </p>
+<h2><strong><a id="Uber_Eats_Integration_Overview" name="Uber_Eats_Integration_Overview"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Uber Eats Integration Overview</span></span></b></a></strong></h2>
+<p>Uber Eats now offers a direct integration between your Toast POS (Point of Sale) and Uber Eats' marketplace. This connection allows your restaurant to:</p>
+<ul><li><span style="color: #ff4c00;"><b>Receive orders placed on the Uber Eats app directly on your Toast POS </b></span>- Eliminated the need to manually enter orders from a tablet into Toast. </li><li><b><span style="color: #ff4c00;">Manage your Uber Eats menu via Toast POS -</span></b> Menus, including 86'd items (an item removed from the menu because it is no longer available), are synced within minutes. </li><li><span style="color: #ff4c00;"><b>Reporting into Toast in real-time - </b></span>Uber Eats orders use a unique payment type and dining option for ease of reporting and tracking. </li></ul>
+<p> </p>
+<p>The integration doesn't currently support:</p>
+<ul><li>Viewing of future scheduled orders</li><li>Pre-modifiers</li><li>Auto-application of discounts</li><li>Images for menus, groups, and modifiers (Uber Eats DOES support images on items, though)</li></ul>
+<p> </p>
+<p><br/> </p>
+<h2><strong><a id="Timeline" name="Timeline"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Timeline &amp; Process Overview for Uber Eats</span></span></b></a></strong></h2>
+<p>To integrate Toast with Uber Eats, you'll need to follow these setup steps:</p>
+<ol><li>Sign up for a third-party integration via Toast Shop. </li><li>The integration will be automatically added to Toast Web. Complete the onboarding checklist. (You <strong>must</strong> fully complete this checklist or your integration won't work!)
+<ul><li>You can find this checklist under the <strong>setup </strong>button on the top right of the Toast Web home page. </li></ul>
+</li><li>Complete menu and pricing details.</li><li>Once you’ve successfully completed your menu and pricing details, you will see a message that says “You are all set with Toast, now complete your setup with Uber Eats.” Follow the instructions accordingly to log in to your Uber Eats business account, or create a new Uber Eats business account. </li><li>You will need to complete the final step. Connect your Uber Eats account to your Toast account. </li><li>Receive email confirmation from Uber Eats when you're all set and ready to start taking orders.</li></ol>
+<p><br/>Check out the image below to learn more about the time it takes for each setup step, who to contact for support, and who is responsible for each setup step. </p>
+<div>              </div>
+<div style="overflow-x: auto;">
+<table border="1" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="text-align: center;vertical-align: middle;"><img alt="download.png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000048NoH" style="width: 50px;height: 49.9805px;"/><div class="image-description">📷 Image: download.png</div></td><td colspan="1" rowspan="1" style="vertical-align: middle;background-color: #fce8e5;"><span style="font-size: 16px;"><span style="color: #ffffff;"><b>Sign up</b></span></span></td><td colspan="1" rowspan="1" style="vertical-align: middle;background-color: #ffa788;"><span style="font-size: 16px;"><span style="color: #ffffff;"><b>Complete checklist</b></span></span></td><td colspan="1" rowspan="1" style="vertical-align: middle;background-color: #ff4c00;"><span style="font-size: 16px;"><span style="color: #ffffff;"><b>Complete menu and pricing details</b></span></span></td><td colspan="1" rowspan="1" style="vertical-align: middle;background-color: #dd3b11;"><span style="font-size: 16px;"><span style="color: #ffffff;"><b>Receive Toast confirmation</b></span></span></td><td colspan="1" rowspan="1" style="vertical-align: middle;background-color: #c12700;"><span style="font-size: 16px;"><span style="color: #ffffff;"><b>Receive Partner Confirmation</b></span></span></td></tr><tr><td colspan="1" rowspan="1"><span style="color: #ff4c00;"><b>Process</b></span></td><td colspan="1" rowspan="1" style="vertical-align: top;"><b><i>Sign up </i></b>for a third-party integration via <a href="https://www.toasttab.com/customers/shop/product/01t4W00000BUU1iQAH" target="_blank">Toast Shop</a>. Note that this step is only needed if the integration is not sold to you by your sales rep). </td><td colspan="1" rowspan="1" style="vertical-align: top;">The integration will be added <b><i>automatically</i></b> to your Toast back-end. You will be prompted to start the onboarding process for each integration. </td><td colspan="1" rowspan="1" style="vertical-align: top;">When you begin the <b><i>onboarding process</i></b>, you will be prompted to answer questions to set up your menu, determine to price, and sign the Uber Eats contract (if you do not have an existing contract). This process is quick to complete from your end. </td><td colspan="1" rowspan="1" style="vertical-align: top;">You’ll see a message that says “You are all set with Toast, now complete your setup with Uber Eats.” </td><td colspan="1" rowspan="1" style="vertical-align: top;">You will receive a final <b><i>email from the partner</i></b> when you're all set with the integration and can start taking orders as well as after your first order. </td></tr><tr><td colspan="1" rowspan="1"><span style="color: #ff4c00;"><b>Time Taken</b></span></td><td colspan="1" rowspan="1" style="text-align: center;">3-5 mins</td><td colspan="1" rowspan="1" style="text-align: center;">N/A</td><td colspan="1" rowspan="1" style="text-align: center;">3-5 mins</td><td colspan="1" rowspan="1" style="text-align: center;">Instant</td><td colspan="1" rowspan="1" style="text-align: center;">3-5 min self-activation process</td></tr><tr><td colspan="1" rowspan="1" style="text-align: center;"><span style="color: #ff4c00;"><b>Responsibility</b></span></td><td colspan="1" rowspan="1" style="text-align: center;">Restaurant/You</td><td colspan="1" rowspan="1" style="text-align: center;">Restaurant/You</td><td colspan="1" rowspan="1" style="text-align: center;">Restaurant/You</td><td colspan="1" rowspan="1" style="text-align: center;">Restaurant/You</td><td colspan="1" rowspan="1" style="text-align: center;">Uber Eats</td></tr><tr><td colspan="1" rowspan="1"><span style="color: #ff4c00;"><b>Support Contact</b></span></td><td colspan="1" rowspan="1" style="vertical-align: middle;text-align: center;"><a href="https://central.toasttab.com/s/contact-support" target="_blank">Submit a Customer Care Ticket</a></td><td colspan="1" rowspan="1" style="vertical-align: middle;text-align: center;"><a href="https://central.toasttab.com/s/contact-support" target="_blank">Submit a Customer Care Ticket</a></td><td colspan="1" rowspan="1" style="vertical-align: middle;text-align: center;"><a href="https://central.toasttab.com/s/contact-support" target="_blank">Submit a Customer Care Ticket</a></td><td colspan="1" rowspan="1" style="vertical-align: middle;text-align: center;"><a href="https://central.toasttab.com/s/contact-support" target="_blank">Submit a Customer Care Ticket</a></td><td colspan="1" rowspan="1" style="vertical-align: top;"><a href="https://help.uber.com/en/merchants-and-restaurants" target="_blank">Uber Eats website</a> or <a href="mailto:restaurants@uber.com" target="_blank">restaurants@uber.com</a><br/><br/><b>Note: </b>Toast support is not able to help with partner integration questions once the process is complete from Toast's end (the previous step). </td></tr><tr><td colspan="1" rowspan="1"><span style="color: #ff4c00;"><b>Toast Central Resources</b></span></td><td colspan="1" rowspan="1" style="text-align: center;">Sign up via Toast Shop</td><td colspan="1" rowspan="1" style="text-align: center;">This Toast Central article</td><td colspan="1" rowspan="1" style="text-align: center;">This Toast Central article</td><td colspan="1" rowspan="1" style="text-align: center;">- </td><td colspan="1" rowspan="1">Toast sends your account information to Uber Eats for them to activate. <br/><br/>Additionally, check out <a href="https://central.toasttab.com/s/article/Get-Help-With-DoorDash-Grubhub-and-Uber-Eats-Setup" target="_blank" title="Get Help With DoorDash, Grubhub, and Uber Eats Setup">this article</a>. </td></tr></tbody></table>
+</div>
+<p><br/><br/> </p>
+<h2><strong><a id="Adding_the_integration" name="Adding_the_integration"><span style="color: #ff4c00;"><span style="font-size: 20px;"><b>Add the Uber Eats Integration</b></span></span></a></strong></h2>
+<p>You can connect your Toast POS to Uber Eats in a few steps:</p>
+<ol><li>In Toast Shop, select <b><i>Learn More</i></b> next to the Uber Eats icon. Complete the purchase process by adding the integration to your cart, and then proceed to check out. </li><li>A confirmation page will appear. Select <b><i>Confirm Selections </i></b>to add the integration.<br/><br/><img alt="confirmation page for Uber Eats integration" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NHHj" style="width: 425px;height: 315px;"/><div class="image-description">📷 Image: confirmation page for Uber Eats integration</div><br/> </li><li>A new page will outline the Terms and Conditions. Make sure to read through it, then check off <b><i>I accept the terms and conditions</i></b> and select <b><i>Submit</i></b>.</li><li>From here, you will be taken to the setup flow directly in Toast’s back-end. You can select your menus to be used with Uber Eats, increase prices if you would like, and be prompted to sign the Uber Eats contract if you are a new customer.
+<ol><li>If you encounter an error page, make sure you have permissions <strong>8.4 Manage Integrations</strong> and<strong> 8.5 Toast Shop Purchases</strong> enabled on your account as these are needed to access the steps in the setup checklist.<br/><br/><img alt="Toast backend homepage" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NHHl"/><div class="image-description">📷 Image: Toast backend homepage</div></li></ol>
+</li><li>Set up your Uber Eats integration.<br/><br/><img alt="Let's set up your Uber Eats integration workflow step" height="463" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000D3Wgc" width="738"/><div class="image-description">📷 Image: Let's set up your Uber Eats integration workflow step</div></li><li>You can select or set up menus and adjust pricing from the setup workflow.<br/><br/><img alt="image (71).png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV000006c5Kz" style="width: 733.993px;height: 458.993px;"/><div class="image-description">📷 Image: image (71).png</div><br/><br/><img alt="image (72).png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV000006bz4I" style="width: 733.993px;height: 458.993px;"/><div class="image-description">📷 Image: image (72).png</div></li><li>Next, the setup workflow will guide you to add your Uber Eats account. You will see a message stating “You are all set with Toast, now complete your setup with Uber Eats.” 
+<ol><li>If you do not have an Uber Eats account, select <strong><em>Create an Uber Eats account</em></strong>, and you will be taken to the Uber Eats site to create your account.</li><li>Once your new account has been created, you can select <em><strong>Yes, I have an Uber Eats account</strong></em>, then<em><strong> Continue</strong></em>.<br/><br/><img alt="You are all set with Toast... onboarding step" height="462" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000D3YaM" width="736"/><div class="image-description">📷 Image: You are all set with Toast... onboarding step</div> <br/><br/></li></ol>
+</li><li>You'll be taken to Uber Eats's portal with a page that says <strong>Link your Point of Sale system with Uber</strong>. Select <em><strong>Login</strong></em>.</li><li>Enter the email you used to sign your contract with Uber Eats / Uber Eats Manager, and then enter the code that was sent to your email.</li><li>After logging in, verify that your selected Toast store matches the selected Uber Eats store. If it is not correct, use the drop down menu to select the correct one, and then select <em><strong>Next</strong></em> once your selections are correct.</li><li>At the top of the <strong>Select launch date </strong>screen, you will see if your menu is available or not.
+<ol><li>If the menu you selected from your Toast Web dashboard is available, you can choose when to launch your store. Choose <em><strong>Launch the store now</strong></em> if you want to<br/>immediately start receiving orders from Uber Eats, or <em><strong>Select a custom date</strong></em> if you want your location to go live on a future date.</li><li>Sometimes, your menu may take a little longer to become available. If this is the case, you can still select how you want to proceed. Choose <em><strong>Automatically launch store</strong></em> to immediately start<br/>receiving orders when your menu does become available, or <em><strong>Select a custom date</strong></em> if you want your location to go live on a specific future date.</li></ol>
+</li><li>Select <em><strong>Finish</strong></em> to complete your setup.</li><li>You will see a message stating you've completed Uber Eats setup!<br/><br/><img alt="You're all set! page" height="461" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000D3GvC" width="734"/><div class="image-description">📷 Image: You're all set! page</div> <br/><br/></li><li>You'll receive an email from the Toast Team that your Toast setup is complete.<br/><br/><img alt="Email from Toast confirming Uber Eats setup" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000D3IsA"/><div class="image-description">📷 Image: Email from Toast confirming Uber Eats setup</div> <br/><br/></li><li>Once your integration setup is complete and you've received your first order, the landing page will be updated below. <br/><br/><img alt="image (76).png" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV000006c0tD" style="width: 725.99px;height: 454.983px;"/><div class="image-description">📷 Image: image (76).png</div><br/> </li></ol>
+<p><br/> </p>
+<h2><strong><a id="Menu_dining_options_settings" name="Menu_dining_options_settings"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Menu, Dining Options &amp; Settings for Uber Eats</span></span></b></a></strong></h2>
+<h3><a id="Menu" name="Menu"><span style="color: #ff4c00;"><span style="font-size: 18px;">Menu for Uber Eats</span></span></a></h3>
+<p>Uber Eats can pull your menu directly from Toast. To allow Uber Eats to display a menu, make sure the <a href="https://central.toasttab.com/s/article/How-to-Manage-your-Menu-Visibility-Settings" target="_blank">visibility for the menu</a> is set to <i><b>Online Orders: Partners</b></i>. A Toast menu specialist will ensure that your menu is configured correctly so Uber Eats can retrieve it. </p>
+<div style="margin-left: 40px;"><br/><img alt="Visibility of menus online setting" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NHHw" style="width: 329px;height: 280px;"/><div class="image-description">📷 Image: Visibility of menus online setting</div><br/> </div>
+<p><span style="color: #ff4c00;">Note:</span> If you use choose to integrate with multiple third-party online ordering partners, you can use the menu builder to control which menus are shared with each specific partner, as shown below. To learn more, check out this Toast Central article: <a href="https://central.toasttab.com/s/article/Setting-Ordering-Visibility-in-the-Menu-Builder" target="_blank">Set Menu Visibility in the Menu Builder</a>.</p>
+<div style="margin-left: 40px;"><br/><img alt="online ordering partners setting" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NztM"/><div class="image-description">📷 Image: online ordering partners setting</div><br/> </div>
+<p>If you are already an Uber Eats customer, when switching to the Toast integration, you will lose the ability to add items/categories to your menus through the Uber Eats portal. You will need to edit your menu on Toast's back-end so that Uber Eats captures these updates in real-time. </p>
+<p><br/>The Uber Eats-Toast integration DOES currently sync menu item photos. However, photos for menus, groups, and modifiers are not supported currently. </p>
+<div style="margin-left: 40px;">
+<p><span style="color: #ff4c00;">Note:</span><b> </b>The following image specifications are needed for the sync to work:</p>
+<ul><li>Hosted on a secure connection (SSL)</li><li>File size must be less than 10MB</li><li>Image must be in JPEG, PNG, or GIF format</li><li>Both width and height must be between 320px and 6000px</li></ul>
+</div>
+<p><br/> </p>
+<h3><a id="price_increases" name="price_increases"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">Uber Eats Menu Price Increases</span></span></h3>
+<p>If you need to re-adjust your third-party ordering menu prices after onboarding, you can do this in Toast Web by navigating to <em><strong>Third party ordering</strong> &gt; <strong>Uber Eats</strong> &gt; <strong>Increase menu price</strong>.</em><br/><br/><img alt="Uber Eats 'Increase menu prices' page" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV000005pman" style="width: 489px;height: 768px;"/><div class="image-description">📷 Image: Uber Eats 'Increase menu prices' page</div><br/><br/><span style="color: #ff4c00;">Note:</span> This pricing configuration will apply price increases on top of the base price selected on your menu, and price increases do not apply to modifiers.<br/><br/><br/> </p>
+<h3><a id="toggle" name="toggle"></a><span style="box-sizing: border-box;font-size: 18px;"><span style="box-sizing: border-box;color: #ff4c00;">Manage Availability Through the Snooze Feature and the On/Off Function</span></span></h3>
+<p style="box-sizing: border-box;margin: 0px;padding: 0px;color: #181818;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';font-size: 14px;white-space: normal;background-color: #ffffff;"><span style="font-size: 13px;">Please reference the following article for instructions on this feature: </span><a href="https://central.toasttab.com/s/article/Managing-Third-Party-Availability-Through-the-Snooze-Feature-and-the-On-Off-Function" target="_blank">Manage Third-Party Availability Through the Snooze Feature and the On/Off Function</a>.</p>
+<p><br/><br/> </p>
+<h3><a id="Dining_options" name="Dining_options"><span style="color: #ff4c00;"><span style="font-size: 18px;">Dining Options for Uber Eats</span></span></a></h3>
+<p><span style="font-size: 13px;">For Uber Eats orders to flow into Toast, you will need two Uber Eats specific dining options set up. <span style="color: #ff4c00;"><b><i>Toast will take care of your dining options during the initial setup and create one dining option for takeout and one for delivery. </i></b></span>We recommend ensuring that the following dining options exist before taking orders from Uber Eats:</span></p>
+<ul><li style="font-size: 13px;"><span style="font-size: 13px;">Uber Eats Takeout with the behavior set as Take Out</span></li><li style="font-size: 13px;"><span style="font-size: 13px;">Uber Eats Delivery with the behavior set as Delivery</span></li></ul>
+<p> </p>
+<div style="margin-left: 40px;"><img alt="Dining options for orders" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000009NHHy" style="width: 603px;height: 252px;"/><div class="image-description">📷 Image: Dining options for orders</div></div>
+<div style="margin-left: 40px;"> </div>
+<p><span style="color: #ff4c00;">Note: </span>These dining options will appear greyed out as they are not editable and cannot be deleted. <br/><br/>Even if you have an existing <a href="https://central.toasttab.com/s/article/Dining-Options-1492794310377" target="_blank">dining option</a> labeled "Uber," a new one will still be created. Uber Eats will use the <b><i>Delivery</i></b> option for orders delivered to the guest and the <b><i>Takeout</i></b> option for pickup orders. If you do not offer pickup orders through Uber Eats, the dining option for pickup will not be used. You cannot use self-delivery for Uber Eats orders.<br/><br/>These dining options will allow you to accurately report the number of orders and revenue generated by each Uber Eats order method. </p>
+<p><br/><br/> </p>
+<h3><a id="alcohol_labeling" name="alcohol_labeling"></a><span style="font-size: 18px;"><span style="color: #ff4c00;">Alcohol Labeling for Uber Eats  </span></span></h3>
+<p>If you are an Uber Eats integration customer, you can now mark items as containing alcohol directly in your Toast menu.  This will allow you to leverage labeled alcohol menu items from any of your <em><strong>Visible to: Online ordering: Partners</strong></em> menus. <br/><br/>Once your location is live on the Uber Eats integration and Uber Eats has approved you to sell alcohol on the Uber Eats merchant platform, they will use the labeling assigned in <em><strong>Visible to: Online ordering: Partners</strong></em> menus. Visit <a href="https://central.toasttab.com/s/article/alcohol-labeling" target="_blank">Labeling Menu Items as Alcoholic</a> for step-by-step directions to label alcoholic menu items. <br/><br/>After you have labeled the items containing alcohol, those items will be compliant and available for guests to purchase on Uber Eats if the menu is visible to partners.  For more information on menu visibility, see the article <a href="https://central.toasttab.com/s/article/How-to-Manage-your-Menu-Visibility-Settings" target="_blank">How to Manage Your Visibility Settings</a>. </p>
+<p><br/><br/> </p>
+<h3><a id="Online_Ordering_Schedule" name="Online_Ordering_Schedule"><span style="color: #ff4c00;"><span style="font-size: 18px;">Online Ordering Schedule for Uber Eats</span></span></a></h3>
+<p>Ensure that the hours you would like to use in Uber Eats are configured using your Online Ordering Schedule for Takeout. If your restaurant is part of a restaurant group, your Online Ordering Schedule must be set for each location individually. The Uber Eats Marketplace will also reflect any Schedule Overrides. <br/> </p>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #e7eaf6;">
+<p>Learn how to best manage your incoming Uber Eats orders with the <a href="https://central.toasttab.com/s/article/Managing-Off-Premise-Orders-with-Orders-Hub" target="_blank">Orders Hub</a>! </p>
+</td></tr></tbody></table>
+<p><br/><br/> </p>
+<h3><a id="Payment_type" name="Payment_type"><span style="color: #ff4c00;"><span style="font-size: 18px;">Payment Type for Uber Eats</span></span></a></h3>
+<p>For orders to flow successfully from Uber Eats into Toast, a Uber Eats <a href="https://central.toasttab.com/s/article/Setting-Up-Other-Payment-Options" target="_blank">Other Payment Option</a> needs to exist in your Toast back-end. <b><i><span style="color: #ff4c00;">Toast will create your payment type during the initial setup</span></i></b>. We recommend ensuring this payment option exists before taking orders.  All Uber Eats orders will fail if this payment option is not configured.</p>
+<p> </p>
+<ol><li>Confirm <strong>Other Payment Option</strong> labeled "Uber Eats" exists
+<ol><li>This is auto-generated when you purchase the integration, but we recommend that you confirm that it exists.</li></ol>
+</li><li>Confirm that two dining options exist: Uber Eats - Takeout with Behavior Takeout and Uber Eats - Delivery with Behavior Delivery </li></ol>
+<p><br/></p>
+<p> </p>
+<h3><span style="color: #ff4c00;font-size: 18px;"><a id="order_ready" target="_blank"></a>Order Ready</span></h3>
+<p>Uber Eats orders are included with the configuration you choose that automatically or manually marks orders as ready. If you have the following toggle <em><strong>On</strong></em>, Uber Eats orders will automatically be marked as <strong>Order Ready</strong> once fulfilled by your kitchen. If you have the toggle <em><strong>Off</strong></em>, you'll need to mark the Uber Eats orders that populate in your POS's <strong>Orders Hub - Active</strong> tab as <em><strong>Order Ready</strong></em> when appropriate, which deems them ready for pickup by your guest or the delivery driver. You can find this setting by navigating in Toast Web to <strong><em>Takeout &amp; delivery </em></strong>&gt;<strong><em> Orders Hub </em></strong>&gt;<strong><em> Kitchen Display System (KDS)</em></strong>.</p>
+<p> </p>
+<p><img alt="Orders Hub &gt; KDS Order Ready toggle" height="278" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CEEz&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000HbmtV" width="881"/><div class="image-description">📷 Image: Orders Hub &gt; KDS Order Ready toggle</div></p>
+<p> </p>
+<p></p>
+<p> </p>
+<h3><a id="revenue" name="revenue"></a> <span style="font-size: 18px;"><span style="color: #ff4c00;">Revenue Centers for Uber Eats</span></span></h3>
+<p>Uber Eats orders can be assigned to a specific Revenue Center automatically.  A Revenue Center will need to be created with one of the following accepted values:</p>
+<ul><li>Uber Eats</li><li>Uber</li><li>Uber Eats</li><li>Eats</li></ul>
+<p>Once the revenue center is created, Uber Eats will automatically link its orders to that Revenue Center, so there is no need to notify Uber Eats. You will not have to apply the revenue center to a table, service area, or device. <br/><br/>If there is no Revenue Center with the names above, no Revenue Center will be assigned to Uber Eats orders.  At this time, there is no customization supported. For more information on Revenue Centers, visit <a href="https://central.toasttab.com/s/article/Creating-and-Assigning-Revenue-Centers" target="_blank">Creating and Assigning Revenue Centers</a>.</p>
+<p><br/><br/> </p>
+<h3><a id="mpf_tax" name="mpf_tax"></a><span style="font-size: 18px;"><span style="color: #ff4c00;">Marketplace Facilitator Tax (MPF Tax) for Uber Eats</span></span></h3>
+<p>What is Marketplace Facilitator Tax?  Uber Eats collects tax from the guest and remits it to the state without the restaurant ever seeing the tax money.  Please see this helpful Uber Eats article <a href="https://merchants.ubereats.com/us/en/resources/learning-center/marketplace-facilitator/" target="_blank">here</a>, which lists the states Uber Eats collects and remits sales taxes due to Marketplace Facilitator laws. Additional information can also be found in this Toast Central article on <a href="https://central.toasttab.com/s/article/Understanding-Marketplace-Facilitator-Laws-How-They-Affect-Your-Restaurant" target="_blank">Understanding Marketplace Facilitator Laws &amp; How They Affect Your Restaurant.</a></p>
+<p><br/><br/> </p>
+<h2><strong><a id="FAQ" name="FAQ"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Frequently Asked Questions about Uber Eats Integration</span></span></b></a></strong></h2>
+<h3><span style="color: #ff4c00;">What is the contact information for Uber Eats?</span></h3>
+<p style="margin-left: 40px;"><a href="mailto:restaurants@uber.com" target="_self">restaurants@uber.com</a> or 833-ASK-EATS (833-275-3287)<br/> </p>
+<h3><span style="color: #ff4c00;">I'm part of a restaurant group, do I have to set up the integration separately for each location?</span></h3>
+<p style="margin-left: 40px;">If you are part of a restaurant group, Yes, you will need to follow the same steps individually for each restaurant you would like to add the Uber Eats-Toast integration to.<br/> </p>
+<h3><span style="color: #ff4c00;">I didn't finish setting up the integration and the page timed out. What should I do?</span></h3>
+<p style="margin-left: 40px;">If you didn't finish setting up the integration, you can still access the setup steps in Toast Web after logging in.  A checklist at the bottom right of your screen will appear, containing a line item for the integration setup. <br/> </p>
+<h3><span style="color: #ff4c00;">When will Uber Eats contact me about my integration?</span></h3>
+<p style="margin-left: 40px;">Once you complete your checklist, the Toast Third Party Setup Specialist will send you an email with the next steps on how to complete the integration.  For existing Uber Eats merchants, these instructions are called the <a href="https://docs.google.com/presentation/d/19bszDUN_xz-g87xtOI2q6t5q8ngAWUNFWYt5wtq1rW4/edit#slide=id.ge3efecc3e5_0_83" target="_blank">Merchant Bridge Setup Steps</a> and are required for the integration to work.  New Uber Eats restaurants will not need to go through the Merchant Bridge Setup Steps.  Uber Eats will activate the restaurant, and no further action is needed. <br/><br/>The Merchant Bridge Setup is self-service, and the customer activates the integration using their Uber Eats Manager login credentials. <br/> </p>
+<h3><span style="color: #ff4c00;">How long does it take to go live on the Uber Eats - Toast integration?</span></h3>
+<p style="margin-left: 40px;">If you’ve set up your menus and pricing correctly, your integration will go live once you receive confirmation from Uber Eats after logging in or creating a new account.<br/> </p>
+<h3><span style="color: #ff4c00;">It has been more than two weeks, and my restaurant's integration activation is not live.  How do I fix this?</span></h3>
+<p style="margin-left: 40px;">This may be because your Uber Eats activation was not completed in full. Review the Merchant Bridge Setup steps and make sure you have filled out a contract.  If you need additional help, contact Uber Eats: restaurants@uber.com or 833-ASK-EATS (833-275-3287).<br/> </p>
+<h3><span style="color: #ff6600;">What are the pricing and options available to add 3PO (3rd Party Ordering) integrations?</span></h3>
+<p style="margin-left: 40px;">3PO integrations can be added individually or as a bundle.  They can be added through Toast Shop. <br/> </p>
+<h3><span style="color: #ff4c00;">There was a delay in my restaurant's integration activation; what happened?</span></h3>
+<p style="margin-left: 40px;">Toast will make sure to send an initial email for setup. We will also send another email as confirmation that the setup is complete. Please follow the instructions in this confirmation email from Toast and click the Uber Eats link to sign up and activate your account.</p>
+<p style="margin-left: 40px;"><span style="color: #ff4c00;">Note: </span>These emails will be sent to the email address linked to the Toast account. If you have not received any emails from Toast, please confirm the email address linked to the account with your team, Sales Rep, or Toast Customer Care. All onboarding steps must be completed to trigger the Toast team’s review and confirmation email. </p>
+<p style="margin-left: 40px;">If you have received a Toast confirmation email and completed the next step to click the link provided and activate your Uber Eats account, but your integration is not yet set up, please reach out to Uber Eats at <a href="mailto:restaurants@uber.com" target="_blank">restaurants@uber.com</a><br/> </p>
+<h3><span style="color: #ff4c00;">Can I see where my restaurant is in the Uber Eats onboarding process?</span></h3>
+<p style="margin-left: 40px;">No, you will not be able to see an integration status in the Toast platform at this time.  Review your email for updates from Toast or Uber Eats.<br/> </p>
+<h3><span style="color: #ff4c00;">Can I test the integration before going live with the Toast POS?</span></h3>
+<p style="margin-left: 40px;">No. Orders will need to flow directly into an operational POS.  Orders sent to a non-operation POS will fail.<br/> </p>
+<h3><span style="color: #ff4c00;">I don't have an Uber Eats account. Can I set up an account in tandem with the integration?</span></h3>
+<p style="margin-left: 40px;">Toast recommends that customers set up their Uber Eats account before completing the integration checklist.  Every location using the integration requires a corresponding Uber Eats account as per the last item on the checklist.<br/><br/>If you do not have an Uber Eats account before completing the integration checklist, the last step on the checklist will direct you to the Uber Eats account setup page to begin the account creation process on the Uber Eats platform.  Integrations may be delayed as both a Toast and Uber Eats account are required to integrate. <br/> </p>
+<h3><span style="color: #ff4c00;">Can I link multiple Uber Eats accounts to a singular Toast account (ex. a food hall or ghost a kitchen) or multiple Toast accounts to a singular Uber Eats account?</span></h3>
+<div style="margin-left: 40px;">No, this is a one-to-one integration.  Only one Toast account can be integrated with one Uber Eats account. If you manage multiple restaurant locations, ensure each Toast account is linked to a unique Uber Eats account. This one-to-one integration is mandatory to maintain proper functionality across all locations.<br/> </div>
+<h3><span style="color: #ff4c00;">When a guest places an order in Uber Eats, and this order flows into Toast, what information displays on the POS?</span></h3>
+<p style="margin-left: 40px;">The POS displays an itemized breakdown of the order, the guest's first name, and last initial, and a specific Uber Eats order number will appear in the Tab Name. <br/> </p>
+<h3>  <span style="color: #ff4c00;">How does Uber Eats calculate prep times and quote times?</span></h3>
+<p style="margin-left: 40px;">Uber Eats does not use your Online Ordering prep times or quote time strategies from Toast Web for driver pickup times. If you have questions about how Uber Eats generates these times, please contact Uber Eats support. <br/> </p>
+<h3><span style="color: #ff4c00;">Can I configure holidays or special hours?</span></h3>
+<p style="margin-left: 40px;">Yes. You can configure holiday or special hours as a <a href="https://central.toasttab.com/s/article/Getting-Started-Online-Ordering#hours" target="_blank">Schedule Override</a> in Toast's Online Ordering Schedule, and the schedule overrides will display on the Uber Eats platform. <br/> </p>
+<h3><span style="color: #ff4c00;">Who do I contact for help once my restaurant is live with the Uber Eats-Toast integration?</span></h3>
+<p style="margin-left: 40px;">Reach out to Uber Eats at <a href="mailto:restaurants@uber.com" target="_self">restaurants@uber.com</a> or at 833-ASK-EATS (833-275-3287). Uber Eats should be the first point of contact for integration issues. <br/> </p>
+<h3><span style="color: #ff4c00;">When following the steps for setup, the menu I would like to select for Uber Eats does not appear. What should I do?</span></h3>
+<p style="margin-left: 40px;">Make sure the <a href="https://central.toasttab.com/s/article/How-to-Manage-your-Menu-Visibility-Settings" target="_blank">visibility</a> settings are correct, or if you don't have a menu you would like to use, make sure to create it, and then come back to this step to select a menu. This is an important step that needs to be completed for setup. <br/> </p>
+<h3>  <span style="color: #ff4c00;">I only use the Uber Eats-Toast integration for delivery orders and not pick up. I see two dining options were created when the integration was set up. Does this mean I will now start seeing pickup orders as a result?</span></h3>
+<p style="margin-left: 40px;">If your restaurant doesn't offer pickup orders, the pickup dining option will not be used as a result, and you can continue not to offer the option for pickup through Uber Eats. <br/> </p>
+<h3> <span style="color: #ff4c00;">What happens if I update my menu?</span></h3>
+<p style="margin-left: 40px;">If you are a current Uber Eats customer switching to the Toast direct integration, you lose the ability to add items/categories to your menus via the Uber Eats Manager. You will need to update your menu in Toast's back-end. Edits will be captured within minutes. </p>
+<p> </p>
+<h3><span style="color: #ff4c00;">The Uber Eats orders aren't appearing in my kitchen. What should I do?</span></h3>
+<p style="margin-left: 40px;">If Uber Eats orders are not coming through to your kitchen, your auto-firing setup may be incorrect. Check your order <a href="https://central.toasttab.com/s/article/How-do-I-ensure-scheduled-orders-and-online-orders-fire-automatically-to-the-kitchen-1492811100407" target="_blank">auto-firing</a> settings and <a href="https://central.toasttab.com/s/article/Why-aren-t-tickets-showing-up-on-my-Kitchen-Display-Screen-KDS" target="_blank">ticket display options on your KDS</a> (Kitchen Display System). <br/> </p>
+<h3><span style="color: #ff4c00;">The menu displayed on the Uber Eats app is not correct. Who do I contact? </span></h3>
+<p style="margin-left: 40px;">Reach out to Uber Eats at restaurants@uber.com or at 833-ASK-EATS (833-275-3287). Uber Eats should be the first point of contact for integration issues. <br/> </p>
+<h3><span style="color: #ff4c00;">What happens when I 86 an item? </span></h3>
+<p style="margin-left: 40px;">If an item is 86'd in Toast, the Uber Eats marketplace will reflect the update in real-time. <br/> </p>
+<h3><span style="color: #ff4c00;">Do the photos I set up in Toast's back-end also show in the Uber Eats app?</span></h3>
+<p style="margin-left: 40px;">Yes, they do! Item photos are currently supported by the Uber Eats-Toast integration. Make sure that any item images or photos are added to all of your menus if you are using separate menus for on-premise dining and third party ordering integrations, like Uber Eats. <br/> </p>
+<h3> <span style="color: #ff4c00;">Are there any limitations for my menu?</span></h3>
+<p style="margin-left: 40px;">The Uber Eats integration doesn't currently support pre-modifiers and sequence pricing. If these are configured in your Toast menu, Uber Eats will not be able to successfully pull your menu from Toast. <br/><br/>Additionally, Uber Eats does not support overnight hours configured on a menu's <strong>Availability</strong>. For example, if a menu is configured to be available from 10 p.m. - 2 a.m., Uber Eats will not be able to sync. The workaround is to split the menu into two separate menus: One would cover the hours before midnight (10 p.m. to 11:59 p.m.), and the second would cover the hours after midnight (12 a.m. - 2 a.m.).<br/><br/>Lastly, Uber Eats does not support menus that have an <strong>Availability</strong> for less than 60 minutes. For example, a menu cannot have <strong>Availability</strong> configured where it can only be ordered from a time frame such as 11 a.m. to 11:30 a.m. All menus must be available for at least one hour.<br/> </p>
+<h3><span style="color: #ff4c00;">What happens to my guests' tips?</span></h3>
+<p style="margin-left: 40px;">Guest tips are paid directly to the driver. Tip distribution is managed by Uber Eats. <br/> </p>
+<h3><span style="color: #ff4c00;">Uber Eats drivers aren't showing up in a timely manner. Who do I contact?</span></h3>
+<p style="margin-left: 40px;">Reach out to Uber Eats at <a href="mailto:restaurants@uber.com" target="_self">restaurants@uber.com</a> or at 833-ASK-EATS (833-275-3287). Uber Eats should be the first point of contact for integration issues. <br/> </p>
+<h3><span style="color: #ff4c00;">How do I set up a Revenue Center for Uber Eats?</span></h3>
+<p style="margin-left: 40px;">If you would like to report on Uber Eats revenue or sales, you can create a Revenue Center called Uber Eats. All orders coming in through the Uber Eats integration will then automatically map to that Revenue Center. To learn how to create Revenue Centers, check out <a href="https://central.toasttab.com/s/article/Creating-and-Assigning-Revenue-Centers" target="_blank">this article</a>. <br/> </p>
+<h3><span style="color: #ff4c00;">I am not receiving orders through my Revenue Center, what should I do?</span></h3>
+<p style="margin-left: 40px;">If you are not receiving orders through your Revenue Center, make sure you have a Revenue Center created with one of the acceptable values listed here.  Other troubleshooting steps in <a href="https://central.toasttab.com/s/article/Creating-and-Assigning-Revenue-Centers" target="_blank">Creating and Assigning Revenue Centers</a>.<br/> </p>
+<h3><span style="color: #ff4c00;">Do I need to alert Uber Eats when adding a Revenue Center?</span></h3>
+<p style="margin-left: 40px;">No, once created, Uber Eats will take care of the rest. <br/> </p>
+<h3><span style="color: #ff4c00;">Can I reassign orders to a different Revenue Center?</span></h3>
+<p style="margin-left: 40px;">Yes, this can be done by following the steps in Creating and Assigning Revenue Centers. <br/> </p>
+<h3><span style="color: #ff4c00;">Can I have different menu pricing for Uber Eats vs. the Toast POS menu?</span></h3>
+<p style="margin-left: 40px;">Yes, you can, as long as you maintain a menu that is specific to third party ordering integrations. Menu-specific pricing allows a burger to cost $10 on the Toast POS and $12 on Uber Eats. To change the price settings on a menu, check out <a href="https://central.toasttab.com/s/article/Building-Happy-Hour-Menus-w-Menu-Specific-Pricing-1493004445781" target="_blank">this article</a>. <br/> </p>
+<h3><span style="color: #ff4c00;">Can I use the Uber Eats integration in a ghost kitchen?</span></h3>
+<p style="margin-left: 40px;">Yes, as long as the ghost kitchen on the Uber Eats marketplace maps to one unique location setup in Toast. <br/> </p>
+<h3><span style="color: #ff4c00;">Will orders placed through Postmates also flow into Toast?</span></h3>
+<p style="margin-left: 40px;">Yes, they will. However, they will only flow if you were already receiving Postmates orders on your Uber Eats tablet before setting up your direct integration with Toast. For additional questions, please reach out to Uber Eats support at restaurants@uber.com or at 833-ASK-EATS (833-275-3287).<br/> </p>
+<h3><span style="color: #ff4c00;">Why are Uber Eats delivery orders showing in Delivery Mode?</span></h3>
+<p style="margin-left: 40px;">Any Uber Eats order with the dining option behavior set as <i><b>Delivery</b></i> will show in Delivery Mode if you have delivery with your own drivers or Toast Delivery Services enabled. Uber Eats delivery orders will automatically clear out of <b><i>unassigned </i></b>status at the end of each day. Creating a "dummy driver" employee (with the Driver job and permissions) will allow your restaurant to assign those orders to them in order to clear them from Delivery Mode on the POS.<br/> </p>
+<h3><span style="color: #ff4c00;">What should I do if I want to stop using the Uber Eats Integration?</span></h3>
+<p style="margin-left: 40px;">Remove the integration using the steps outlined <a href="https://central.toasttab.com/s/article/Adding-or-Removing-an-Integration-with-Toast-Partner-Connect" target="_blank">here</a>. However, you will still be charged the monthly fee, so contact Toast Customer Care to cancel your Uber Eats subscription.<br/> </p>
+<h3><span style="color: #ff4c00;">Does my Uber Eats integration respect manual approval or approval rules in Online Ordering?</span></h3>
+<p style="margin-left: 40px;">No, all Uber Eats orders are sent directly to the kitchen. <br/> </p>
+<h3><span style="color: #ff4c00;">My orders are failing or I am having issues with my integration orders.  What should I do?</span></h3>
+<div style="margin-left: 40px;">First, confirm that the Merchant Bridge has been completed successfully.  If the Merchant Bridge is filled out and you are still having issues with the Uber Eats integration, check your Dining Options to make sure you have two options with the Uber Eats name:</div>
+<ul><li style="margin-left: 40px;">Uber Eats - Take Out</li><li style="margin-left: 40px;">Uber Eats - Delivery</li></ul>
+<p style="margin-left: 40px;"> </p>
+<ul><li><strong>Account Not Set Up Error:</strong> Verify the integration checklist in Toast and ensure dining options are properly configured. Ensure the Uber Eats session is refreshed by logging out and in again. Contact Uber Eats Support if issues persist.</li><li><strong>Menu Not Appearing:</strong> Ensure the <strong>Enable POS </strong>option is active and all menu details align with Uber Eats requirements. Finalize the setup by selecting <em><strong>Go Live</strong></em> in the integration portal.</li><li>Always ensure configurations between Toast and Uber Eats match to avoid errors.</li></ul>
+<p style="margin-left: 40px;">If you continue to have issues, contact the Uber Eats support team. <br/> </p>
+<h3><span style="color: #ff4c00;">Can I use a virtual concept or ghost kitchen with the Toast direct integrations?</span></h3>
+<p style="margin-left: 40px;">As of now, you cannot use a virtual concept with the Uber Eats direct integration.<br/> </p>
+<h3><span style="color: #ff4c00;">How do I switch from a middleware provider (ex. Chowly) to the Toast direct integration?</span></h3>
+<p style="padding-left: 40px;">If a location previously had a middleware provider or previous POS integration on their Uber Eats account, they must reach out to Uber Eats to have the middleware disabled and the aggregator's menus disabled. This does not happen automatically when the integration is configured through the merchant bridge.</p>
+<p style="padding-left: 40px;"> </p>
+<p style="padding-left: 40px;">To request this from Uber Eats's Team, you will want to use the following template to get assistance:</p>
+<p style="padding-left: 40px;"><em>We have recently switched from the [middleware name] to the direct Toast/Uber Eats integration. Please disable the [middleware] integration and ensure that the only menus visible to guests are the ones from Toast.</em></p>
+<p style="padding-left: 40px;"> </p>
+<p style="padding-left: 40px;">If you are having trouble getting this resolved with Uber Eats's Team, please start a chat in Toast Now or call Customer Care and request the Integrations team. We will take the necessary steps to change you from middleware to the direct integration with Uber Eats.</p>
+<p style="padding-left: 40px;"> </p>
+<p style="padding-left: 40px;">If these steps are not taken when the Merchant Bridge is completed, the location can end up with canceled/missed orders.</p>
+<p style="padding-left: 40px;"> </p>
+<h3><span style="color: #ff4c00;">Should I contact Uber Eats or Toast for post onboarding questions and issues?</span></h3>
+<p style="margin-left: 40px;">For driver/order-related issues (e.g., refunds delivery, timing, open/close time), please contact Uber Eats customer support. <br/> </p>
+<h3><span style="color: #ff4c00;">I am not receiving orders through my Uber Eats Revenue Center. What should I do?</span></h3>
+<p style="margin-left: 40px;">Make sure Revenue Centers are created for Uber Eats with one of the acceptable values:  </p>
+<ul><li style="margin-left: 40px;">Uber Eats</li><li style="margin-left: 40px;">Uber</li><li style="margin-left: 40px;">UberEats</li><li style="margin-left: 40px;">Eats</li></ul>
+<p style="margin-left: 40px;">Other troubleshooting steps can be found here: <a href="https://central.toasttab.com/s/article/Creating-and-Assigning-Revenue-Centers" target="_blank">Creating and Assigning Revenue Center</a>.</p>
+<p> </p>
+<h3><span style="color: #ff4c00;">Can I reassign orders to a different Revenue Center?</span></h3>
+<p style="margin-left: 40px;">Yes.  Follow the steps in <a href="https://central.toasttab.com/s/article/Creating-and-Assigning-Revenue-Centers" target="_blank">Creating and Assigning Revenue Centers</a>.</p>
+<p> </p>
+<h3><span style="color: #ff4c00;">What should I do if a guest cancels their order?</span></h3>
+<p style="padding-left: 40px;">Contact Uber Eats Support at <a href="mailto:restaurants@uber.com" target="_self">restaurants@uber.com</a> or 833-ASK-EATS (833-275-3287) for assistance with guest order cancellations.</p>
+<p> </p>
+<h3><span style="color: #ff4c00;">Can I use self-delivery for my restaurant's Uber Eats orders?</span></h3>
+<p style="padding-left: 40px;">No. Currently, self-delivery is not available with the Uber Eats direct integration.</p>
+<p> </p>
+<h3><span style="color: #ff4c00;">How does Uber Eats direct integration of orders appear on my KDS and print receipts?</span></h3>
+<p style="padding-left: 40px;">If you're new to Uber Eats direct integration, here's a quick guide on how orders are processed and printed with Toast:</p>
+<p style="padding-left: 40px;"> </p>
+<p style="padding-left: 40px;"><strong>Receipt Printing &amp; Order Firing</strong></p>
+<ul><li style="list-style-type: none;">
+<ul><li style="list-style-type: none;">
+<ul><li><strong>Automatic Printing:</strong> For all Uber Eats direct integration orders, receipts will automatically print the moment the order is placed and fires to your kitchen.</li><li><strong>Immediate KDS Firing:</strong> All Uber Eats direct integration orders will appear on your KDS as ASAP.</li><li><strong>For ASAP orders: </strong>They'll fire to your kitchen as soon as the customer places them.</li><li><strong>For scheduled future orders:</strong> Uber Eats automatically calculates the optimal time for your restaurant to start preparing the food based on the customer's chosen delivery or pickup time. These will also show as ASAP on your KDS.</li></ul>
+</li></ul>
+</li></ul>
+<p style="padding-left: 40px;"><strong>KDS Display</strong></p>
+<ul><li style="list-style-type: none;">
+<ul><li style="list-style-type: none;">
+<ul><li>Your KDS will display a timer for all Uber Eats direct integration orders, showing you how much time has passed since the order was fired.</li><li>The KDS <strong>will not </strong>show the order's due time.</li></ul>
+</li></ul>
+</li></ul>
+<p> </p>
+<h3><span style="color: #ff4c00;">How do I set up Uber Eats revenue centers for reporting?</span></h3>
+<p style="padding-left: 40px;">To get detailed reporting for your Uber Eats orders, you'll need to create a revenue center in Toast Web using one of the following names, exactly as they appear here:</p>
+<ul><li style="list-style-type: none;">
+<ul><li style="list-style-type: none;">
+<ul><li>Uber Eats</li><li>Uber</li><li>UberEats</li><li>Eats</li></ul>
+</li></ul>
+</li></ul>
+<p style="padding-left: 40px;">Once you create the revenue center with one of these names, Uber Eats orders will automatically be assigned to it. You do not need to assign the revenue center to a specific table, service area, or device.</p>
+<p style="padding-left: 40px;"> </p>
+<p style="padding-left: 40px;"><span style="color: #ff4c00;">Note:</span></p>
+<ul><li style="list-style-type: none;">
+<ul><li style="list-style-type: none;">
+<ul><li>Custom revenue center names are not supported for Uber Eats. If you use a name other than the ones listed above, your orders will not be assigned to a revenue center.</li><li>Once you've created and assigned a revenue center for Uber Eats, do not edit or archive it. Doing so will cause your future orders to fail.</li></ul>
+</li></ul>
+</li></ul>
+<p><br/><br/> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

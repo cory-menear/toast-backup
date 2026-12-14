@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Set Up Order Auto-Firing - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/How-do-I-ensure-scheduled-orders-and-online-orders-fire-automatically-to-the-kitchen-1492811100407" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to configure orders so they automatically fire to the kitchen."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/How-do-I-ensure-scheduled-orders-and-online-orders-fire-automatically-to-the-kitchen-1492811100407 English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Order-Management All-POS---Location-Operations-Order-Management-Item-Routing---Prep-Stations User-Guide online-orders auto-firing Toast-Web restaurant POS multiple configuration Use-rules trigger-amount thresholds Enforcement-behavior wired-connection
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Set Up Order Auto-Firing</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to configure orders so they automatically fire to the kitchen.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p>To receive online orders you will need to enable order auto-firing on <b>ONLY ONE</b> device at your restaurant location. Order auto-firing is a configuration within Toast POS that manages scheduled and online orders to automatically fire to the kitchen when ready. Order auto-firing must be enabled for your restaurant to receive online orders.<br/><br/>If auto-firing is set up on multiple devices, you'll experience orders double-printing. Check out our <a href="https://central.toasttab.com/s/article/Double-Printing" target="_blank">Troubleshoot Double Printing </a> article.<br/><br/>If you're experiencing issues with your auto-fire device, check out <a href="https://central.toasttab.com/s/article/Troubleshooting-your-Autofire-Device" target="_blank">Troubleshoot Your Autofire Device</a>.<br/> </p>
+<p><span style="font-size: 18px;"><a id="in_this_article" name="in_this_article"><span style="color: #ff4c00;">In this Article:</span></a></span></p>
+<ul><li><a href="#device_configuration">Device Configuration for Auto-Firing</a></li><li><a href="#Enabling_Order_Auto-Firing_In_Toasts_Back-end">Enable Order Auto-Firing in Toast Web</a></li><li><a href="#using_thresholds_and_minimums">Thresholds and Minimums</a></li></ul>
+<p> </p>
+<h2><span style="font-size: 20px;"><a id="device_configuration" name="device_configuration"><span style="color: #ff4c00;"><b>Device Configuration for Auto-Firing</b></span></a></span></h2>
+<ol><li>From the main menu of the Toast app on your device, select <strong><em>Setup </em></strong>&gt; <b><i>Device Setup<strong><em>.</em></strong></i></b></li><li>Locate and select the <i><b>Order Auto Firing</b></i> option.</li><li>Select <i><b>Assign </b></i>then select <b><i>Save</i></b>.</li></ol>
+<p> </p>
+<div style="margin-left: 40px;"><img alt="Assign Auto-Firing Device Screen" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDx6&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008N4vY" style="width: 430px;height: 377px;"/><div class="image-description">📷 Image: Assign Auto-Firing Device Screen</div></div>
+<div style="margin-left: 40px;"> </div>
+<div id="" style="left: 60px;top: 990px;"><a href="#in_this_article">Back to top</a><br/> </div>
+<h2 style="left: 60px;top: 990px;"><span style="font-size: 20px;"><a id="Enabling_Order_Auto-Firing_In_Toasts_Back-end" name="Enabling_Order_Auto-Firing_In_Toasts_Back-end"><span style="color: #ff4c00;"><b>Enable Order Auto-Firing in Toast Web</b></span></a></span></h2>
+<ol><li>In <a href="http://www.toasttab.com/login" target="_blank">Toast Web</a>, navigate to <strong><em>Takeout &amp; delivery </em></strong>&gt; <strong><em>Availability</em></strong> &gt; <b><i>Online Ordering<strong><em>.</em></strong></i></b></li><li>Scroll down to the <strong>Approval </strong>section, and find the <strong>Approval Mode </strong>setting. If <b><i>Send orders directly to kitchen </i></b>or <b><i>Use rules</i></b> is selected as your approval method for online orders, you'll then see the option to select an auto-firing device.
+<ul><li><strong>Send orders directly to kitchen</strong> pushes all incoming orders directly to the kitchen when they are ready to be prepared.</li><li>Note that when <strong>Use rules</strong> is selected, order approval through Pending Orders mode is required or orders will automatically be rejected.</li></ul>
+</li><li>Select <strong><em>Change device</em></strong> (or <b><i>Updat</i></b><em><strong>e</strong></em>)<b> </b>to continue.<br/><br/><img alt="Update button on Auto-Firing Device" height="251" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CDx6&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000N3hMZ" width="577"/><div class="image-description">📷 Image: Update button on Auto-Firing Device</div> <br/> </li><li>Toast will recommend a configured POS device to auto-fire. Select <i><b>Update</b></i> to continue or choose another device from the list if desired.<span style="color: #ff4c00;"> Note:</span> Choosing a device other than the recommended device may cause issues with online orders auto-firing. The recommend device is prompted based on the device that has the best wired connection for online orders to enter the system.</li><li>Your selected device will appear next to<strong> Current Selection. </strong><b><i>Save</i></b> and <b><i>publish</i></b> to finalize your changes.</li></ol>
+<div style="left: 60px;top: 990px;"> </div>
+<p style="left: 60px;top: 990px;">Only one auto-firing device is recommended since having two devices causes issues because it can lead to multiple tickets being printed for the same order.<br/><br/>It is best practice to select a device that will be kept on when the restaurant is operational. The autofire device may be selected from Toast Web or on the device itself under <strong>Device Setup</strong>. When a new autofire device is selected, Toast Web will update with that information automatically.<br/><br/>You can view which device is selected as their autofire device from the <strong>Approval section</strong> on the Online Ordering page in Toast Web.<br/><br/>If you select a second auto-firing device, the following message will be given: <em>You currently have 2 devices set to auto-fire instead of the single recommended device. This causes duplicate tickets to print.</em></p>
+<p style="left: 60px;top: 990px;"> </p>
+<p style="left: 60px;top: 990px;"><strong>If you choose another device, we will unassign all the other devices in the restaurant to be auto-fire devices.</strong></p>
+<div style="left: 60px;top: 990px;"><br/><a href="#in_this_article">Back to top</a><br/> </div>
+<div style="left: 60px;top: 990px;">
+<h2><a id="using_thresholds_and_minimums" name="using_thresholds_and_minimums"><span style="color: #ff4c00;"><span style="font-size: 20px;"><b>Thresholds and Minimums for Auto-Firing</b></span></span></a></h2>
+<p>When <b><i>Use rules</i></b> is selected as the <strong>Approval Mode</strong>, thresholds and minimums can be set to determine if the order will be manually selected or automatically rejected.<br/><br/>The use of <b>Approval Rules</b> also requires order auto-firing to be configured on one Toast device. </p>
+<ol><li>Navigate to <strong><em>Takeout &amp; delivery </em></strong>&gt; <strong><em>Availability</em></strong> &gt; <b><i>Online Ordering<strong><em>.</em></strong></i></b></li><li>Scroll down to the <strong>Approval </strong>section, and select <strong><em>Use rules</em></strong> for the <strong>Approval Mode </strong>setting. This setting uses preset rules to determine if the order should be sent directly to the kitchen and requires order approval through the Pending Orders Mode or they will be automatically rejected. </li><li>Once <b>Use rules</b> is selected, the <strong>Approval Rules</strong> section will appear. Here you can select the checkbox for each rule you wish to enable:<br/><ul><li><b>Cash Threshold: </b>Online cash orders over the specified trigger amount can be set to require manual approval or set to be automatically rejected.</li><li><b>Credit Minimum:</b> Online credit orders under the specified trigger amount can be set to require manual approval or set to be automatically rejected.</li><li><b>Delivery Minimum:</b> Used to automatically prevent any online delivery orders from being placed unless they reach a minimum total.</li><li><b>Total Amount:</b> This can be used for orders whose post-tax total are at or above this specific amount.</li></ul>
+</li><li>For each rule you enable, select your desired <i style="font-weight: bold;">Enforcement</i> behavior:<b><i><strong><em> </em></strong></i></b><strong>Approval Needed </strong>or <strong>Reject</strong>.</li><li>For each rule you enable, enter the <strong><em>Trigger Amount</em></strong>. </li><li><strong><em>Save</em></strong> and <strong><em>publish</em></strong> your changes.</li></ol>
+<div><br/><a href="#in_this_article">Back to top</a><br/> </div>
+</div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

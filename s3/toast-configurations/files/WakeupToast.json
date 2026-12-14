@@ -1,0 +1,22 @@
+{
+  "ampte-toast-interactive-message-bot": {
+    "BOT_ID": "3VV0WWLBCM",
+    "BOT_ALIAS_ID": "P70TA1XEV4",
+    "LOCALE_ID": "en_US"
+  },
+  "ampte-toast-interactive-message-q-bot": {
+    "BOT_ID": "FWTDGXN766",
+    "BOT_ALIAS_ID": "QN8ILZVEIO",
+    "LOCALE_ID": "en_US"
+  },
+  "ampte-toast-interactive-voice-bot": {
+    "BOT_ID": "ZBV1BLIUAY",
+    "BOT_ALIAS_ID": "ZSVYHT6M6X",
+    "LOCALE_ID": "en_US"
+  },
+  "TSB-VoiceAI": {
+    "BOT_ID": "OED8DMCEW3",
+    "BOT_ALIAS_ID": "1EZBUJUOBW",
+    "LOCALE_ID": "en_US"
+  }
+}

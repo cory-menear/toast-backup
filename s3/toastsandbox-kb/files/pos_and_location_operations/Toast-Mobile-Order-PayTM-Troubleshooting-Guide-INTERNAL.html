@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Toast Mobile Order &amp; Pay® Troubleshooting Guide - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Toast-Mobile-Order-PayTM-Troubleshooting-Guide-INTERNAL" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Toast Mobile Order &amp; Pay® Customer Success FAQ Troubleshooting Guide"/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Toast-Mobile-Order-PayTM-Troubleshooting-Guide-INTERNAL English en_US United-States POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Payments All-POS---Location-Operations-Payments-Cash-Management All-POS---Location-Operations-Payments-Close-Out All-POS---Location-Operations-Payments-Credit-Card-Processing All-POS---Location-Operations-Payments-Discounts---Voids All-POS---Location-Operations-Payments-Gratuity All-POS---Location-Operations-Payments-Payment-Integrations All-POS---Location-Operations-Payments-Payment-Methods All-POS---Location-Operations-Payments-PCI-Compliance All-POS---Location-Operations-Payments-Refunds All-POS---Location-Operations-Payments-Tips---Service-Charges All-POS---Location-Operations-Payments-Toast-Mobile-Order---Pay All-POS---Location-Operations-Payments-Transactions---Checks Troubleshooting User-Guide Toast-Mobile Pay codes menus ability cart dining-option special-characters prep-stations service-area auto-firing-tablet credit-card closed-transaction bunch-of-modifiers adjustments restaurants
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Toast Mobile Order &amp; Pay® Troubleshooting Guide</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Toast Mobile Order &amp; Pay® Customer Success FAQ Troubleshooting Guide
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="Top" target="_blank"><span style="color: #ff4c00;font-size: 18px;">In this Article:</span></a></p>
+<ul><li><a href="#TechnicalTroubleshooting" target="_self">Technical Troubleshooting - Toast Mobile Order &amp; Pay®</a>
+<ul><li><a href="#CXImnotsure" target="_self">I'm not sure how to do tips for Toast Mobile Order &amp; Pay®. Can you help me?</a></li><li><a href="#CXIcan" target="_self">I can see my menu, but an error occurs when trying to add the item to the cart - what should I check?</a></li><li><a href="#CXHowdoImakemenu">How do I make menus available for Toast Mobile Order &amp; Pay®?/ Why can't I see my menus when I use the QR code?</a></li><li><a href="#CXWillwehave" target="_self">Will we have the ability to go into the guest's order to make adjustments such as a discount or a coupon on our terminals or handhelds?</a></li><li><a href="#CXIsthereanyway" target="_self">Is there any way to change routing on individual items based on table numbers? For example, if I wanted a beer to route to one bar if you are at table 40 and another bar if you are at table 20?</a></li></ul>
+</li></ul>
+<ul><li style="list-style-type: none;">
+<ul><li><a href="#CXHowdo" target="_self">How do you change the default tip percentage?</a></li><li><a href="#CXIsitpossible" target="_self">Is it possible to set a default revenue center as well? As of now, all orders are coming in as no revenue center. How do I find out what percentage of sales are made on Toast Mobile Order &amp; Pay®?</a></li><li><a href="#CXWheredoI" target="_self">Where do I go to see all the checks that have been submitted?</a></li><li><a href="#CXHavingthe" target="_self">Having the server suggest other items does allow for the opportunity to upsell. Will there be ways to connect recommended items with each other without creating a bunch of modifiers?</a></li><li><a href="#CXMyToastMobile" target="_self">My Toast Mobile Order &amp; Pay® tickets are not printing</a></li></ul>
+</li></ul>
+<ul><li><a href="#FeatureQuestions" target="_self">Feature Questions - Toast Mobile Order &amp; Pay®</a>
+<ul><li><a href="#CXCanweuse" target="_self">Can we use the spotlight feature with Toast Mobile Order &amp; Pay®?</a></li><li><a href="#CXCanyouactivate" target="_self">Can you activate the ability to use promo codes while using the Toast Mobile Order &amp; Pay®?</a></li><li><a href="#CXWearehoping" target="_self">We are hoping to be able to send an SMS when the Toast Mobile Order &amp; Pay® order is fulfilled. Is this possible now?</a></li><li><a href="#CXWhatisthe" target="_self">Can guests start a tab for Toast Mobile Order &amp; Pay?</a></li><li><a href="#CXCanwedisable" target="_self">Can we disable specific QR codes? We need the ability to cut off tables, i.e., when they overconsume alcohol</a></li><li><a href="#CXIsitpossible" target="_self">Is it possible to automatically add a service fee to the tables in the service area?</a></li><li><a href="#CXArewe" target="_self">Are we able to have a special request box with Toast Mobile Order &amp; Pay®?</a></li><li><a href="#CXIsthereaway" target="_self">Is there a way to have the menu group descriptions appear somewhere on the Online Ordering and Toast Mobile Order &amp; Pay® websites?</a></li></ul>
+</li><li><a href="#Scenarios" target="_self">Scenarios - Toast Mobile Order &amp; Pay®</a>
+<ul><li><a href="#CXAreweable" target="_self">Are we able to make the menu view-only? I don't think we're quite ready to introduce ordering at the table, but might be interested in just having the menu viewable digitally</a></li><li><a href="#table-name-containing-special-characters" target="_self" title='CX: I assigned a QR code to a table that has a special character on its name. When I tested the QR code that was generated, it brought me to a "Server Error" page. What should I do to fix this?'>I assigned a QR code to a table that has a special character on its name. When I tested the QR code that was generated, it brought me to a "Server Error" page. What should I do to fix this?</a></li><li><a href="#CXIvegone" target="_self">I've gone in to update the logo in the account, but cannot seem to get the signage link to update with that new logo - can you please help?</a></li><li><a href="#error-problem-setting-up-a-party-please-try-again" target="_self">How do I fix this error message on Toast Mobile Order and Pay® - “Error: "We encountered a problem setting up your party. Please try again."?</a></li></ul>
+</li><li><a href="#OnboardingTroubleshooting" target="_self">Onboarding Troubleshooting - Toast Mobile Order &amp; Pay®</a>
+<ul><li><a href="#CXHowdoI" target="_self">How do I get a new QR code for a table I just added?</a></li><li><a href="#CXWhatisthe" target="_self">What is the credit card rate for Toast Mobile Order &amp; Pay®?</a></li><li><a href="#CXCanwe" target="_self">Can we accept Amex with Toast Mobile Order &amp; Pay®?</a></li><li><a href="#CXCanwe" target="_self">Can we accept Apple Pay on Toast Mobile Order &amp; Pay®?</a></li><li><a href="#CX-My-QR-code-stopped-working" target="_self">My QR code stopped working</a></li></ul>
+</li></ul>
+<p> </p>
+<h2><span style="font-size: 20px;"><a id="TechnicalTroubleshooting" name="TechnicalTroubleshooting"><span style="color: #ff4c00;"><strong>Technical Troubleshooting - Toast Mobile Order &amp; Pay®</strong></span></a></span></h2>
+<h3><a id="CXImnotsure" name="CXImnotsure"><span style="color: #ff4c00;">I'm not sure how to do tips for Toast Mobile Order &amp; Pay®. Can you help me?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">There are two ways to handle tips with Toast Mobile Order &amp; Pay®.</span><br/> </p>
+<ol><li style="list-style-type: none;">
+<ol><li><span style="color: #181818;">Tip pooling: Using a "Virtual server" assigned to an Auto Fire Device</span></li><li><span style="color: #181818;">Server Assignments at the start of each shift from the POS terminal</span></li></ol>
+</li></ol>
+<p style="padding-left: 40px;"><br/><span style="color: #181818;">Find more information about these options in </span><a href="https://central.toasttab.com/s/article/Setting-Up-Toast-Mobile-Order-and-Pay#set_up_toast_mobile_order_and_pay:~:text=steps%20listed%20below.-,Set%20Up%20Toast%20Mobile%20Order%20%26%20Pay%C2%AE,-In%20Toast%20Web" target="_blank" title="Set Up Toast Mobile Order &amp; Pay®">Set Up Toast Mobile Order &amp; Pay®.</a></p>
+<p style="padding-left: 40px;"> </p>
+<h3><a id="CXIcan" name="CXIcan"><span style="color: #ff4c00;">I can see my menu, but an error occurs when trying to add the item to the cart - what should I check?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Make sure you have a dining option with the dining behavior of </span><span style="color: #181818;text-decoration: underline;">Dine-In</span><span style="color: #181818;"> set up. This is required to make Toast Mobile Order &amp; Pay®</span><span style="color: #181818;"> work. Learn more about dining options in </span><a href="https://central.toasttab.com/s/article/Dining-Options-1492794310377#How:~:text=Unarchive%20Dining%20Options-,Configure%20Custom%20Dining%20Options,-Toast%20provides%20you" target="_blank">Configuring Custom Dining Options.</a><span style="color: #181818;"> </span></p>
+<p> </p>
+<h3><a id="CXHowdoImakemenu" name="CXHowdoImakemenu"><span style="color: #ff4c00;">How do I make menus available for Toast Mobile Order &amp; Pay®? Why can't I see my menus when I use the QR code?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">In order for the menu information to be visible on O&amp;P, make sure that the visibility is checked off for "Order &amp; Pay" (or "Kiosk and Order &amp; Pay" if you have</span><span style="color: #181818;"> both a Kiosk and Toast Mobile Order &amp; Pay®</span><span style="color: #181818;"> subscription).</span></p>
+<ol><li style="list-style-type: none;">
+<ol><li><span style="color: #181818;">To set this up, navigate to <em><strong>Advanced Properties</strong></em>, and select <em><strong>Visibility</strong></em> in the <strong>Show/Hide bar</strong> at the top of the page. Navigate to the Menu you'd like to make available for Order &amp; Pay, and make sure that it is checked off for "Order &amp; Pay"/"Kiosk and Order &amp; Pay". This toggle can be used to turn on or off more specific menu information you need available for Order &amp; Pay, not just entire menus (a.k.a. Menu Groups or Menu Items).</span></li><li><span style="color: #181818;">Make sure to <em><strong>save</strong></em> and <em><strong>publish</strong></em> your changes.</span></li></ol>
+</li></ol>
+<p style="padding-left: 40px;"> </p>
+<p style="padding-left: 40px;"><span style="color: #181818;">Check out </span><a href="https://central.toasttab.com/s/article/Setting-Up-Toast-Mobile-Order-and-Pay#Adjusting_Menu_Visibility_for_Order_and_Pay:~:text=Back%20to%20top-,Adjust%20Menu%20Visibility%20for%20Toast%20Mobile%20Order%20%26%20Pay%C2%AE,-You%20can%20decide" target="_blank" title="Adjust Menu Visibility for Toast Mobile Order &amp; Pay®">Adjust Menu Visibility for Toast Mobile Order &amp; Pay®</a><span style="color: #181818;"> to learn more.</span></p>
+<p> </p>
+<h3><a id="CXWillwehave" name="CXWillwehave"><span style="color: #ff4c00;">Will we have the ability to go into the guest's order to make adjustments such as a discount or a coupon on our terminals or handhelds?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">This depends on how the restaurant is configured:</span></p>
+<ul><li style="list-style-type: none;">
+<ul><li><span style="color: #181818;">If tabs are not enabled, and an order is closed by the guest, it becomes a closed transaction on the POS. Servers may reopen the check and make adjustments such as comping items, voiding the payment, and adjusting the credit card amount, just like any other closed transaction.</span></li><li><span style="color: #181818;">If tabs are enabled, a server can update an open tab at any time. However, if the guest closes their tab and needs to make updates after the fact, the servers may reopen the check and make adjustments.</span></li></ul>
+</li></ul>
+<p> </p>
+<h3><a id="CXIsthereanyway" name="CXIsthereanyway"><span style="color: #ff4c00;">Is there any way to change routing on individual items based on table numbers? For example, if I wanted a beer to route to one bar if you are at table 40 and another bar if you are at table 20?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Yes! You can check out how this can be set up in </span><a href="https://central.toasttab.com/s/article/Printer-Routing-by-Service-Area-for-Toast-Mobile-Order-Pay" target="_blank" title="Configure Toast Mobile Order &amp; Pay® Printer Routing">Configure Toast Mobile Order &amp; Pay® Printer Routing.</a></p>
+<h3><a id="CXWhenIscantheQR" name="CXWhenIscantheQR"><span style="color: #ff4c00;"></span></a></h3>
+<h3><a id="CXHowdo" name="CXHowdo"><span style="color: #ff4c00;">How do you change the default tip percentage?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Learn how to change default tip percentages here, </span><a href="https://central.toasttab.com/s/article/Setting-Up-Troubleshooting-Tip-Options-for-Online-Ordering" target="_blank">Set Up Tip Options.</a></p>
+<p> </p>
+<h3><a id="CXIsitpossible" name="CXIsitpossible"><span style="color: #ff4c00;">Is it possible to set a default revenue center as well? As of now, all orders are coming in as no revenue center. How do I find out what percentage of sales are made on Toast Mobile Order &amp; Pay®?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">The best way to identify sales from Toast Mobile Order &amp;Pay® is to filter the Sales Summary by Source:</span><span style="color: #181818;"><em> Order &amp; Pay</em></span><span style="color: #181818;">, and Dining Option: </span><span style="color: #181818;"><em>Dine-in </em></span><span style="color: #181818;">(as well as the dates/times/employees needed for the report.</span></p>
+<p> </p>
+<h3><a id="CXWheredoI" name="CXWheredoI"><span style="color: #ff4c00;">Where do I go to see all the checks that have been submitted?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Visit the <strong>Previous Checks</strong></span><span style="color: #181818;"> view of the POS from quick order mode or the table layout. Select the three dots in the top right corner and choose "</span><span style="color: #181818;"><em>Show all checks</em></span><span style="color: #181818;">". By default, for many users, only the checks they created are shown.</span></p>
+<p style="padding-left: 40px;"><span style="color: #181818;">If tabs are enabled, servers will see separate guest payments as separate checks rather than one combined tab.</span></p>
+<p><span style="color: #181818;">​​​​​​​</span></p>
+<h3><a id="CXHavingthe" name="CXHavingthe"><span style="color: #ff4c00;">Having the server suggest other items does allow for the opportunity to upsell. Will there be ways to connect recommended items with each other without creating a bunch of modifiers?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Upsell items are not currently available for Toast Mobile Order &amp; Pay®</span><span style="color: #181818;">, but the team is working hard on creating a feature coming soon! In the meantime, suggest creating a new menu or menu group called "Suggested items" to highlight the items you'd like guests to see, or creating upsell modifiers for guests to choose after selecting an item.</span></p>
+<p><span style="color: #181818;">​​​​​​​</span><span style="color: #181818;"></span></p>
+<h3><a id="CXMyToastMobile" name="CXMyToastMobile"><span style="color: #ff4c00;">My Toast Mobile Order &amp; Pay® tickets are not printing</span></a></h3>
+<ul><li><span style="color: #181818;">Make sure that there is only one device set to auto-firing. Check out</span><span style="color: #181818;"> </span><a href="https://central.toasttab.com/s/article/Setting-Up-Toast-Mobile-Order-and-Pay#:~:text=Set%20Up%20an%20Auto%2DFiring%20Device%20for%20Toast%20Mobile%20Order%20%26%20Pay%C2%AE" target="_blank">Set Up an Auto-Firing Device for Toast Mobile Order &amp; Pay®</a><span style="color: #181818;"> for more information.</span></li><li><span style="color: #181818;">Make sure to check the prep stations associated with the auto-firing tablet.</span>
+<ul><li><span style="color: #181818;">Prep Stations that print Order &amp; Pay tickets SHOULD NOT BE LISTED AS NON-PRINTING PREP STATIONS.</span>
+<ul><li><span style="color: #181818;">You can adjust the non printing prep stations in the device setup on the auto-firing tablet.</span></li></ul>
+</li></ul>
+</li><li><span style="color: #181818;">If locations need to print by area, review </span><a href="https://central.toasttab.com/s/article/Printer-Routing-by-Service-Area-for-Toast-Mobile-Order-Pay" target="_blank" title="Configure Toast Mobile Order &amp; Pay® Printer Routing">Configure Toast Mobile Order &amp; Pay® Printer Routing</a><span style="color: #181818;"> for more information on how to set this up.</span></li></ul>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><span style="font-size: 20px;"><a id="FeatureQuestions" name="FeatureQuestions"><span style="color: #ff4c00;"><strong>Feature Questions - Toast Mobile Order &amp; Pay®</strong></span></a></span></h2>
+<h3><a id="CXCanweuse" name="CXCanweuse"><span style="color: #ff4c00;">Can we use the spotlight feature with Toast Mobile Order &amp; Pay®?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Not at this time.</span></p>
+<p><span style="color: #181818;">​​​​​​​</span></p>
+<h3><a id="CXCanyouactivate" name="CXCanyouactivate"><span style="color: #ff4c00;">Can you activate the ability to use promo codes while using the Toast Mobile Order &amp; Pay®?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Yes! Check out</span><span style="color: #181818;"> </span><a href="https://central.toasttab.com/s/article/Setting-Up-Toast-Mobile-Order-and-Pay#Item_level_discounts:~:text=Item%2DLevel%20Discounts" target="_blank">Item-Level Discounts</a> for more information.</p>
+<p><span style="color: #181818;">​​​​​​</span><span style="color: #181818;"></span></p>
+<h3><a id="CXWearehoping" name="CXWearehoping"><span style="color: #ff4c00;">We are hoping to be able to send an SMS when the Toast Mobile Order &amp; Pay® order is fulfilled. Is this possible now?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Yes, check out </span><a href="https://central.toasttab.com/s/article/Toast-Mobile-Order-Pay-Text-Fulfillment" target="_blank">Toast Mobile Order &amp; Pay® Text Fulfillment</a> to learn more.</p>
+<p> </p>
+<h3><a id="CXWhatisthe" name="CXWhatisthe"><span style="color: #ff4c00;">Can guests start a tab for Toast Mobile Order &amp; Pay®?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Yes, check out <a href="https://central.toasttab.com/s/article/Setting-Up-Tabs-Pre-Authorization-for-Toast-Mobile-Order-Pay" target="_blank" title="Set Up Tabs &amp; Pre-Authorization for Toast Mobile Order &amp; Pay®">Set Up Tabs &amp; Pre-Authorization for Toast Mobile Order &amp; Pay®</a> to learn how you can enable your guests to start a tab and order rounds without leaving their seats here.</span></p>
+<p> </p>
+<h3><a id="CXCanwedisable" name="CXCanwedisable"><span style="color: #ff4c00;">Can we disable specific QR codes? We need the ability to cut off tables, i.e., when they overconsume alcohol.</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">This is not something that we can do at this point in time. Check back for future updates!</span></p>
+<p><span style="color: #181818;">​​​​​​​</span></p>
+<h3><a id="CXIsitpossible" name="CXIsitpossible"><span style="color: #ff4c00;">Is it possible to automatically add a service fee to the tables in the service area?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Yes, see </span><a href="https://central.toasttab.com/s/article/Mandatory-Gratuity-and-Service-Charges-in-Toast-POS-and-Payroll" target="_blank" title="Get Started With Service Charges and Mandatory Gratuity">Get Started With Service Charges and Mandatory Gratuity</a><span style="color: #181818;"> for more information</span></p>
+<p><span style="color: #181818;">​​​​​​​</span></p>
+<h3><a id="CXArewe" name="CXArewe"><span style="color: #ff4c00;">Are we able to have a special request box with Toast Mobile Order &amp; Pay®?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">That currently isn't available with O&amp;P. Check back for future updates.</span></p>
+<p><span style="color: #181818;">​​​​​​​</span></p>
+<h3><a id="CXIsthereaway" name="CXIsthereaway"><span style="color: #ff4c00;">Is there a way to have the menu group descriptions appear somewhere on the Online Ordering and Toast Mobile Order &amp; Pay® websites?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Not at this moment. The best place to set up descriptions, for now, are on the items themselves.</span></p>
+<p><span style="color: #181818;">​​​​​​​</span></p>
+<p><span style="color: #181818;"></span></p>
+<p> </p>
+<h2><span style="font-size: 20px;"><a id="Scenarios" name="Scenarios"><span style="color: #ff4c00;"><strong>Scenarios - Toast Mobile Order &amp; Pay®</strong></span></a></span><a id="CXInthescenario" name="CXInthescenario"><span style="color: #ff4c00;"></span></a><span style="color: #181818;"></span></h2>
+<h3><span style="color: #181818;">​​</span><a id="CXAreweable" name="CXAreweable"><span style="color: #ff4c00;">Are we able to make the menu view-only? I don't think we're quite ready to introduce ordering at the table, but might be interested in just having the menu viewable digitally.</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Yes! Toast's digital menus feature (previously called Menu &amp; Pay) will work for this. This allows restaurants to provide a QR code which guests can use to both browse the menu and pay for their bill at the end of their meal, while still placing their order through the server. </span></p>
+<p style="padding-left: 40px;"><span style="color: #181818;">Learn how to set up and use the feature in </span><a href="https://central.toasttab.com/s/article/Setting-up-mobile-payments-and-digital-menus" target="_blank">Get Started With Mobile Payments and Digital Menus</a>.</p>
+<p> </p>
+<h3><span style="color: #ff4c00;"><a id="table-name-containing-special-characters" style="color: #ff4c00;" target="_blank">I assigned a QR code to a table that has a special character on its name. When I scanned the generated QR code, it brought me to a "Server Error" page. However, when I accessed the QR code link in Toast Web, it was working fine. What should I do to fix this?</a></span></h3>
+<p style="padding-left: 40px;">This error message appears when a table's name contains a special character such as an ampersand (<em><strong>&amp;</strong></em>). Ensure that your table name does not contain special characters. To resolve this, you must rename your table and re-configure and generate a new QR code. Learn more here: <a href="https://central.toasttab.com/s/article/Setting-Up-Toast-Mobile-Order-and-Pay" target="_blank" title="Get Started With Toast Mobile Order &amp; Pay®">Get Started With Toast Mobile Order &amp; Pay®</a>.</p>
+<p> </p>
+<h3><a id="error-problem-setting-up-a-party-please-try-again" target="_blank"><span style="color: #ff4c00;">How do I fix this error message on Toast Mobile Order and Pay® - <em>“Error: "We encountered a problem setting up your party. Please try again."?</em></span></a></h3>
+<p style="padding-left: 40px;">To resolve this error message, we recommend that you check to see if you have at least one dining option marked as <strong>Dine in. </strong>To do so, navigate to <strong><em>Kitchen &gt; Dining options &gt; Dining options</em></strong> in Toast Web. Check out the<strong> Configure Custom Dining Options</strong> section of this Toast Central article to learn more, <a href="https://central.toasttab.com/s/article/Dining-Options-1492794310377" target="_blank">Set Up Custom Dining Options</a>.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><a id="OnboardingTroubleshooting" name="OnboardingTroubleshooting"><span style="color: #ff4c00;"><strong>Onboarding Troubleshooting - Toast Mobile Order &amp; Pay®</strong></span></a><a id="CXThecolorsare" name="CXThecolorsare"><span style="color: #ff4c00;"></span></a><span style="color: #181818;"></span><span style="color: #181818;">​​​​​​​</span></h2>
+<h3><a id="CXIvegone" name="CXIvegone"><span style="color: #ff4c00;">I've gone in to update the logo in the account, but cannot seem to get the signage link to update with that new logo - can you please help?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Publishing a menu update is required to get the logo to flow through properly. To do this, </span><strong><span style="color: #181818;"><em>Save</em></span></strong><span style="color: #181818;"> and </span><span style="color: #181818;"><em><strong>Publish</strong> </em></span><span style="color: #181818;">from the Advanced Properties page.</span></p>
+<p><span style="color: #181818;">​​​​​​</span><span style="color: #181818;">​​​​​​​</span></p>
+<p><span style="color: #181818;"></span></p>
+<p> </p>
+<h3><a id="CXHowdoI" name="CXHowdoI"><span style="color: #ff4c00;">How do I get a new QR code for a table I just added?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Visit the Toast Mobile Order &amp; Pay®</span><span style="color: #181818;"> page in the Toast backend. You can use the sign generation tool there to create a new sign! </span><span style="color: #181818;">You will be able to select the service area that it's in and select to only get a sign for that table. Review </span><a href="https://central.toasttab.com/s/article/Setting-Up-Toast-Mobile-Order-and-Pay#:~:text=steps%20listed%20below.-,Set%20Up%20Toast%20Mobile%20Order%20%26%20Pay%C2%AE,-In%20Toast%20Web" target="_blank" title="Set Up Toast Mobile Order &amp; Pay®">Set Up Toast Mobile Order &amp; Pay®</a><span style="color: #181818;"> to learn how to configure QR codes for tables.</span></p>
+<p><span style="color: #181818;">​​​​​​​</span><span style="color: #181818;"></span></p>
+<h3><a id="CXWhatisthe" name="CXWhatisthe"><span style="color: #ff4c00;">What is the credit card rate for Toast Mobile Order &amp; Pay®?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">The keyed in rate is the keyed rate you negotiated with Toast when you signed up.</span></p>
+<p><span style="color: #181818;">​​​​​​​</span></p>
+<h3><a id="CXCanwe" name="CXCanwe"><span style="color: #ff4c00;">Can we accept Amex with Toast Mobile Order &amp; Pay®?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Yes!</span></p>
+<p><span style="color: #181818;">​​​​​​​</span></p>
+<h3><a id="CXCanwe" name="CXCanwe"><span style="color: #ff4c00;">Can we accept Apple Pay on Toast Mobile Order &amp; Pay®?</span></a></h3>
+<p style="padding-left: 40px;"><span style="color: #181818;">Yes!</span></p>
+<p style="padding-left: 40px;"> </p>
+<h3><a id="CX-My-QR-code-stopped-working" target="_blank"><span style="color: #ff4c00;">My QR code stopped working</span></a></h3>
+<p style="padding-left: 40px;">When table modifications occur, QR codes may become disconnected from their original data sources. In such cases, these affected QR codes need to be regenerated to restore their proper functionality and maintain data integrity.</p>
+<p style="padding-left: 40px;"> </p>
+<p><span style="color: #181818;"></span></p>
+<p> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

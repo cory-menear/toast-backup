@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Set Up Your Toast Network - Hardware - Hardware</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Setting-Up-Your-Network-Meraki-Router" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Use this guide to set up your network and ensure your Toast devices connect reliably for fast, stable service."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Setting-Up-Your-Network-Meraki-Router English en_US United-States Canada Ireland United-Kingdom Hardware All All-Hardware All-Hardware-Networking-Equipment All-Hardware-Networking-Equipment-Access-Points All-Hardware-Networking-Equipment-Networking-Cables All-Hardware-Networking-Equipment-Routers All-Hardware-Networking-Equipment-Switches Troubleshooting Toast-devices networking Requirements-Overview routers restaurant connections setup installation Potentially access-points referencing
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    Hardware
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Set Up Your Toast Network</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Use this guide to set up your network and ensure your Toast devices connect reliably for fast, stable service.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="top" name="top"></a><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></p>
+<ul><li><a href="#get_started_toast_networking_and_devices" target="_self">Get Started</a></li><li><a href="#toast_networking_overview" target="_self">Overview</a></li><li><a href="#toast_networking_diagram" target="_self">Networking Diagram</a></li><li><a href="#licensing_and_security_considerations" target="_self">Licensing and Security Considerations</a>
+<ul><li><a href="#security_networking" target="_self">Security for Toast Networking</a></li><li><a href="#licensing_networking" target="_self">Licensing </a></li></ul>
+</li><li><a href="#select_your_router" target="_self">Select Your Router for Next Steps</a></li><li><a href="#additional_resources" target="_self">Additional Resources</a></li></ul>
+<p> </p>
+<h2><span style="color: #ff4c00;"><strong><span style="font-size: 20px;"><a id="get_started_toast_networking_and_devices" target="_blank"></a>Get Started with Toast Networking &amp; Devices</span></strong></span></h2>
+<p>Welcome to the Toast family! Part of getting your space ready to support your business is installing a network for your Toast devices to connect to, for fast, and stable service. </p>
+<p> </p>
+<p>Please refer to the following article if:</p>
+<ul><li>You have already reviewed and are working towards your <a href="https://central.toasttab.com/s/article/Site-Readiness-Guide" target="_self">Site Readiness Requirements.</a></li><li>You have reviewed your Toast Onboarding Package (see <a href="https://central.toasttab.com/s/article/Understanding-Our-Onboarding-Packages" target="_blank">Understand Toast Onboarding Packages</a>) to clarify whether you've purchased an on-site installation (a Toast contractor will be physically coming onsite to your location) or a remote installation (a Toast contractor will be assisting you remotely using video conferencing or a phone call). <span style="color: #ff4c00;">Note: </span>Toast does not provide mounting or cabling services, so the cost is not included in your implementation quote.</li><li>You have a Toast-managed network. This means you’ve purchased your networking hardware from Toast.
+<ul><li>If you plan to be self-managed or work with a third-party network manager, please review our <a href="https://central.toasttab.com/s/article/Toast-Network-Requirements-Overview" target="_blank">Toast Network Requirements Overview</a> and <a href="https://central.toasttab.com/s/article/Toast-Firewall-Allowlist" target="_blank">Toast Firewall Allowlist</a>.<br/> </li></ul>
+</li></ul>
+<p>To avoid cancellation fees and ensure a smooth installation or transfer to Toast POS, please follow this guidance closely. It will be covered during your conversations with your Onboarding Consultant, and they'll make sure to provide you time for questions. </p>
+<p> </p>
+<p></p>
+<h2><br/><strong><span style="color: #ff4c00;"><a id="toast_networking_overview" target="_blank"></a>Toast Networking Overview</span></strong></h2>
+<p><span style="color: #ff4c00;">Note: </span>Restaurants are required to purchase new networking equipment when establishing a new Toast account. This could be a new restaurant opening, an existing restaurant that is new to Toast, or an existing Toast restaurant that is adding a new location.</p>
+<p> </p>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="width: 98.3204%;background-color: #fce8e5;">Toast does not support repurposing, reusing, or transferring network equipment between previous Toast locations.</td></tr></tbody></table>
+<p> </p>
+<p>Before setting up your Toast devices, such as your Toast Flex or Printers, you must set up your networking equipment. If you are a Toast-managed customer, your network is created by installing the equipment you purchased from Toast, for your specific location that’s about to open, to the modem provided separately by your internet service provider (ISP). </p>
+<p> </p>
+<p>Several pieces of equipment comprise a network setup:</p>
+<ul><li>A router that connects to your business’s internet setup. This router will automatically create the Toast subnet (192.168.192.0/24) and allocate IP addresses to connected Toast devices.</li><li>Potentially a switch. Because routers have a limited number of ports,  if you have more than three devices that require a wired connection, you will need a switch to help manage your device connections and cables.  </li><li>Potentially indoor or outdoor wireless access points are needed if you need to support devices outside of the range of your router or require a wireless connection. </li></ul>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><span style="font-size: 20px;"><strong><span style="color: #ff4c00;"><a id="toast_networking_diagram" target="_blank"></a>Toast Networking Diagram</span></strong></span></h2>
+<p>Below is how you should plan out your network device setup in your space: </p>
+<p> </p>
+<p><img alt="Toast networking diagram." height="522" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BsY9&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000HgzGc" width="572"/><div class="image-description">📷 Image: Toast networking diagram.</div></p>
+<p> </p>
+<p>As shown in the above diagram, these devices connect to one another via Ethernet cables in the following order: </p>
+<ul><li>ISP Modem: Connects to the Pronto Router</li><li>Pronto Router: Connects to the Pronto Switch</li><li>Pronto Switch: Connects to the Pronto Access Point</li><li>Toast devices will connect to the Pronto Switch</li></ul>
+<p> </p>
+<p>Here is another example referencing specific equipment:</p>
+<p> </p>
+<p><img alt="Toast Networking diagram." height="558" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000BsY9&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000HgjtO" width="824"/><div class="image-description">📷 Image: Toast Networking diagram.</div></p>
+<p> </p>
+<p> </p>
+<p><span style="font-size: 13px;"></span><strong><span style="color: #ff4c00;font-size: 20px;"></span></strong><span style="color: #ff4c00;font-size: 20px;"><span style="font-size: 13px;"></span></span></p>
+<p> </p>
+<p><strong><span style="color: #ff4c00;font-size: 20px;"><a id="licensing_and_security_considerations" target="_blank"></a>Licensing and Security Considerations for Toast Networking</span></strong></p>
+<h3><span style="font-size: 18px;color: #ff4c00;"><a id="security_networking" target="_blank"></a>Security for Toast Networking</span></h3>
+<p>We recommend only connecting devices purchased from Toast to your  Toast-managed network. All unauthorized hard-wired devices should be connected to a different port on your ISP modem rather than be attached to your Toast-provided router or network switch. For more information, see <a href="https://central.toasttab.com/s/toast-device-and-network-security" target="_blank">Toast Device &amp; Network Security</a>.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><span style="font-size: 18px;color: #ff4c00;"><a id="licensing_networking" target="_blank"></a>Licensing for Toast Networking</span></h2>
+<ul><li><strong>Meraki Routers: </strong>Once a Meraki router has been issued to your restaurant, you're initially granted a three-year Meraki cloud license. After three years, these licenses are renewed yearly, and these annual fees are automatically charged.</li><li><strong>Toast Routers: </strong>Toast Routers do not currently have additional licensing fees. </li></ul>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><strong><span style="font-size: 20px;color: #ff4c00;"><a id="select_your_router" target="_blank"></a>Select Your Router for Next Steps</span></strong></h2>
+<p>The following steps for setup will depend on your router type. Select your router below to continue the installation: </p>
+<p> </p>
+<div style="text-align: center;"><a href="https://central.toasttab.com/s/article/Set-Up-Your-Toast-Router" style="display: inline-block;padding: 11px 24px 13px;font-size: 16px;margin: 0 0.3em 0.3em 0;border-radius: 8px;text-decoration: none;font-weight: 600;color: #ffffff;background-color: #ff4c00;text-align: center;transition: all 0.2s;" target=" _blank"> Toast Router</a><a href="https://central.toasttab.com/s/article/Set-Up-Your-Meraki-Router" style="display: inline-block;padding: 11px 24px 13px;font-size: 16px;margin: 0 0.3em 0.3em 0;border-radius: 8px;text-decoration: none;font-weight: 600;color: #ffffff;background-color: #ff4c00;text-align: center;transition: all 0.2s;" target=" _blank"> Meraki Router</a></div>
+<div style="text-align: center;"> </div>
+<div style="text-align: left;"> </div>
+<h2 style="text-align: left;"><span style="color: #ff4c00;"><strong><a id="additional_resources" target="_blank"></a>Additional Resources</strong></span></h2>
+<div style="text-align: left;">
+<ul><li><a href="https://central.toasttab.com/s/article/Toast-Networking-Glossary" target="_blank">Toast Networking Glossary </a></li></ul>
+<p> </p>
+<p></p>
+</div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

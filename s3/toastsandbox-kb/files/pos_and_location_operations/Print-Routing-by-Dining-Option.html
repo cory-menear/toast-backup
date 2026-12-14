@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Configure Ticket Routing and Filter Tickets on Your KDS Device - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Print-Routing-by-Dining-Option" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to configure separate prep stations for dining options and/or course types."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Print-Routing-by-Dining-Option English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Order-Management All-POS---Location-Operations-Order-Management-Item-Routing---Prep-Stations All-POS---Location-Operations-Order-Management-Order-Fulfillment All-POS---Location-Operations-Order-Management-Order-Modes All-POS---Location-Operations-Order-Management-Order-Ready-Notifications User-Guide dining-options prep stations takeout delivery restaurants desserts ability service-areas online-orders rerouting selections drop-down expediter Toast-app Display-System
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Configure Ticket Routing and Filter Tickets on Your KDS Device</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to configure separate prep stations for dining options and/or course types.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a id="top" name="top"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 18px;">In this Article:</span></span></a></p>
+<ul><li><a href="#overview">Ticket Routing (Item Routing) Overview</a></li><li><a href="#routingbydiningoption">Ticket Routing by Dining Option</a></li><li><a href="#routingbyservicearea">Ticket Routing by Service Area</a></li><li><a href="#filtertickets">Filter Tickets on Your KDS Device</a></li></ul>
+<p> </p>
+<h2><a id="overview" name="overview"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 20px;"><strong>Ticket Routing (Item Routing) Overview</strong></span></span></a></h2>
+<p>In many cases, restaurants have dedicated prep stations for specific dining options (e.g. takeout, delivery, etc.) and courses (e.g. appetizers, desserts, etc.). The ability to route these kitchen tickets to the appropriate station makes for a much more streamlined and efficient back-of-house setup. Check out this article to learn how item routing can be configured for your restaurant.<br/><br/>If you find that your printers are printing more tickets than they should be (for example, if your expo printer is printing all tickets when you only want takeout orders to be printed there), check your item routing settings by following the steps below.<br/> </p>
+<p><br/> </p>
+<h2><a id="routingbydiningoption" name="routingbydiningoption"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 20px;"><strong>Ticket Routing by Dining Option</strong></span></span></a></h2>
+<p>Routing tickets to specific prep stations based on the selected dining option can be helpful if you want to keep kitchen tickets for takeout and other orders separate from those that are prepared for a dine-in experience. For example, you may want to have your expediter KDS device only show your online orders. Or, if orders for specific dining options are prepared at their usual prep stations, but a separate station is dedicated to packaging these kinds of orders, routing by dining option can also be used to route items to <em>both</em> the usual prep station as well as the packaging station. <br/><br/>To learn more about configuring custom dining options, check out this Toast Central article: <a href="https://central.toasttab.com/s/article/Dining-Options-1492794310377" target="_blank">Get Started with Custom Dining Options</a>.<br/><br/>Once you've already assigned menu items to print/appear at a specific prep station, you can then configure an order's dining option to override the menu settings in terms of which prep station(s) the items should route to.<br/><br/>To set this up in <a href="https://www.toasttab.com/login" target="_blank">Toast Web</a>:</p>
+<ol><li> Navigate to <em><strong>Kitchen </strong></em>&gt; <strong><em>Kitchen stations</em></strong> &gt; <strong><em>Item routing</em></strong>.</li><li>Select <strong><em>+ Add</em></strong>.</li><li>Enter a <strong>Rule Name</strong> that describes the routing rule (for example, "Online Order Drinks").</li><li>Ensure that <em><strong>Dining Option</strong></em> is selected from the <strong>Category</strong> drop-down menu. Note that this may be the only option currently available at your location.</li><li>From the <strong>Condition</strong> drop-down menu, choose the dining option that should trigger a ticket to re-route.</li><li>Select the desired <em><strong>Reroute From</strong></em> prep station. This is where the tickets would route to normally, before rerouting rules are applied. Note that only one selection can be made from this drop-down.</li><li>Choose the <em><strong>Reroute To</strong></em> prep station(s). This is the prep station to which tickets will be re-routed if the selected dining option is applied to an order. You <em>do</em> have the option of rerouting a single prep station to multiple prep stations, so multiple selections can be made from this drop-down. You can also select the same station in this list that the ticket is being routed <em>from </em>if you want the item to appear on that particular station in addition to another station.</li><li><em><strong>Save</strong></em> and <em><strong>publish</strong></em> your changes. </li></ol>
+<p><br/><span style="color: #ff4c00;">Note:</span> If you have multiple prep stations, you will need to create a new rule to reroute each one to the dining option-specific prep station.<br/><br/>For example, if you have a <strong>Grill</strong> prep station, a <strong>Desserts</strong> prep station, and a <strong>Drinks</strong> prep station, you'd need to create a separate rule for each ("Online Orders - Grill", "Online Orders - Desserts", and "Online Orders - Drinks", for example). <br/><br/>If you want to print all takeout and delivery orders at one printer, enter a separate rule for each takeout and delivery dining option that is set up at your restaurant. This means you may have multiple rules that send orders from different takeout/delivery dining options to the same printer.</p>
+<p><br/><br/> </p>
+<h2><a id="routingbyservicearea" name="routingbyservicearea"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><span style="font-size: 20px;"><strong>Ticket Routing by Service Area</strong></span></span></a></h2>
+<p>In some scenarios, you may want to use different prep stations for different areas within the restaurant. This is helpful if you want to divert tickets to the closest prep stations to optimize operations or manage a complicated floor layout. <br/><br/>Similar to how menu items can be assigned to a specific prep station, entire orders can be routed to print at specific prep stations based on which <em>service area</em> the order is placed in (learn more about service areas here: <a href="https://central.toasttab.com/s/article/Creating-Service-Areas-and-Table-Setup-1493049150430" target="_blank">Create Service Areas and Table Setup</a>). For example, you may want drink orders taken on your outside patio to go to one bar, while drink orders from your dining room go to another bar inside. <br/><br/>This means that if you have already assigned menu items to print to one prep station, you can select a service area and override the prep stations that orders are assigned to by rerouting them to another. <br/><br/>To set this up in Toast Web:</p>
+<ol><li> Navigate to <em><strong>Kitchen </strong></em>&gt; <strong><em>Kitchen stations</em></strong> &gt; <strong><em>Item routing</em></strong>.</li><li>Select <strong><em>+ Add</em></strong>.</li><li>Enter a <strong>Rule Name</strong> that describes the routing rule (for example, "Online Order Drinks").</li><li>Select <strong><em>Service Area </em></strong>from the <strong>Category</strong> drop-down menu. </li><li>From the <strong>Condition</strong> drop-down menu, choose the service area that you would like to trigger a re-route for.</li><li>Select the desired <em><strong>Reroute From</strong></em> prep station. This is where the tickets would route to normally, before rerouting rules are applied. Note that only one selection can be made from this drop-down.</li><li>Choose the <em><strong>Reroute To</strong></em> prep station(s). This is the prep station to which tickets will be re-routed if the selected service area is applied to an order. You <em>do</em> have the option of rerouting a single prep station to multiple prep stations, so multiple selections can be made from this drop-down. You can also select the same station in this list that the ticket is being routed <em>from </em>if you want the item to appear on that particular station in addition to another station.</li><li><em><strong>Save</strong></em> and <em><strong>publish</strong></em> your changes. </li></ol>
+<p><br/><span style="color: #ff4c00;">Note:</span> If you have multiple prep stations, you will need to create a new rule to reroute each one to the service area-specific prep station.</p>
+<p><br/><br/> </p>
+<h2><span style="font-size: 20px;"><a id="filtertickets" name="filtertickets"><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;"><strong>Filter Tickets on Your KDS Device</strong></span></a></span></h2>
+<p>You can further customize the way you filter kitchen tickets shown on both your prep station and expediter Kitchen Display System (KDS) devices. To do this, you'll filter tickets to specific devices based on dining option or course.<br/><br/>For example, say your restaurant’s kitchen has one KDS designated for Takeout and another KDS for Delivery. Or, say your kitchen has one KDS designated for Entrees and another for Desserts. <br/><br/><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;">Note:</span> This setup is device-specific and must be configured at the individual device level.<br/><br/>This configuration option gives you the ability to apply a filter on the KDS device that will show tickets for a given dining option/course.</p>
+<ol><li>On your device, navigate to <strong><em>Setup </em></strong>&gt; <strong><em>Device Setup</em></strong> from the main menu of the Toast app.</li><li>Scroll down to the <strong>Kitchen Setup </strong>settings and select <em><strong>Ticket Display Options</strong></em>.</li><li>Select the <em><strong>Dining Option(s)</strong></em> or <strong><em>Courses</em></strong> you’d like to display on the device.</li><li>Select <strong><em>Continue</em></strong> to confirm your selections.</li></ol>
+<p><br/><span style="color: #ff4c00;--darkreader-inline-color: #ff5e1a;">Note: </span>If no dining options are selected, ALL options will display on the device.<br/> </p>
+<p></p>
+<div id="" style="left: 60px;top: 1863.4px;"> </div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

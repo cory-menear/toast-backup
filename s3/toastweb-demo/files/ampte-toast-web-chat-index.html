@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Toast Support Chat</title>
+    
+    <!-- Performance Optimization: Prefetch for faster widget loading -->
+    <link rel="dns-prefetch" href="https://toastsandbox-west.my.connect.aws">
+    <link rel="preconnect" href="https://toastsandbox-west.my.connect.aws">
+    <link rel="preload" href="https://toastsandbox-west.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js" as="script">
+    
+    <style>
+      :root {
+        --toast-orange: #FF4C00;
+        --toast-orange-dark: #e64400;
+        --toast-orange-light: #ff6a1a;
+        --toast-bg: #f8f9fa;
+        --toast-card-bg: #ffffff;
+        --toast-text: #2c3e50;
+        --toast-text-light: #6c757d;
+        --toast-border: #e1e4e8;
+        --toast-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        --toast-shadow-hover: 0 4px 16px rgba(0, 0, 0, 0.12);
+      }
+      
+      * {
+        box-sizing: border-box;
+      }
+      
+      body {
+        background-color: var(--toast-bg);
+        color: var(--toast-text);
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        padding: 0;
+        line-height: 1.6;
+      }
+      
+      /* Toast-branded header */
+      .toast-header {
+        background-color: #ffffff;
+        border-bottom: 1px solid var(--toast-border);
+        padding: 16px 24px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+      }
+      
+      .toast-header-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      
+      .toast-logo {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+      }
+      
+      .header-nav {
+        display: flex;
+        gap: 28px;
+        align-items: center;
+      }
+      
+      .nav-link {
+        color: #2c3e50;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 400;
+        transition: color 0.2s;
+      }
+      
+      .nav-link:hover {
+        color: var(--toast-orange);
+      }
+      
+      .login-btn {
+        background: #4a5fc8;
+        color: white;
+        padding: 8px 20px;
+        border-radius: 6px;
+        border: none;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background 0.2s;
+        font-family: inherit;
+      }
+      
+      .login-btn:hover {
+        background: #3d4fb3;
+      }
+      
+      /* Hero section */
+      .hero-section {
+        background: linear-gradient(135deg, #FF4C00 0%, #e64400 100%);
+        padding: 60px 24px 80px;
+        position: relative;
+      }
+      
+      .hero-content {
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      
+      .hero-title {
+        font-size: 48px;
+        font-weight: 400;
+        color: white;
+        margin: 0 0 16px 0;
+        letter-spacing: -0.5px;
+      }
+      
+      .hero-subtitle {
+        font-size: 20px;
+        color: white;
+        margin: 0 0 32px 0;
+        font-weight: 600;
+      }
+      
+      .search-container {
+        display: flex;
+        max-width: 700px;
+        margin: 0 auto;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      
+      .search-input {
+        flex: 1;
+        padding: 16px 24px;
+        border: none;
+        font-size: 15px;
+        font-family: inherit;
+        outline: none;
+      }
+      
+      .search-input::placeholder {
+        color: #999;
+      }
+      
+      .search-btn {
+        background: #4a5fc8;
+        border: none;
+        padding: 0 24px;
+        cursor: pointer;
+        color: white;
+        transition: background 0.2s;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      
+      .search-btn:hover {
+        background: #3d4fb3;
+      }
+      
+      .demo-badge-hero {
+        display: inline-block;
+        background: rgba(255, 255, 255, 0.25);
+        color: white;
+        padding: 6px 16px;
+        border-radius: 16px;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        margin-top: 20px;
+      }
+      
+      /* Main content area */
+      .main-container {
+        max-width: 1200px;
+        margin: -40px auto 0;
+        padding: 0 24px 40px;
+        position: relative;
+        z-index: 1;
+      }
+      
+      /* Card-based sections */
+      .section {
+        background: var(--toast-card-bg);
+        padding: 32px;
+        border-radius: 12px;
+        margin-bottom: 24px;
+        border: 1px solid var(--toast-border);
+        box-shadow: var(--toast-shadow);
+        transition: box-shadow 0.3s ease;
+      }
+      
+      .section:hover {
+        box-shadow: var(--toast-shadow-hover);
+      }
+      
+      .section h2 {
+        font-size: 20px;
+        font-weight: 600;
+        margin-top: 0;
+        margin-bottom: 20px;
+        color: var(--toast-text);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      
+      /* Form styling */
+      .form-group {
+        margin-bottom: 20px;
+      }
+      
+      .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--toast-text);
+      }
+      
+      .form-group input,
+      .form-group select {
+        width: 100%;
+        padding: 12px 16px;
+        border: 1px solid var(--toast-border);
+        border-radius: 8px;
+        background: #ffffff;
+        color: var(--toast-text);
+        font-size: 14px;
+        font-family: inherit;
+        transition: border-color 0.2s, box-shadow 0.2s;
+      }
+      
+      .form-group input:focus,
+      .form-group select:focus {
+        outline: none;
+        border-color: var(--toast-orange);
+        box-shadow: 0 0 0 3px rgba(242, 101, 34, 0.1);
+      }
+      
+      .form-group input:hover,
+      .form-group select:hover {
+        border-color: var(--toast-orange-light);
+      }
+      
+      /* Button styling */
+      .button-group {
+        display: flex;
+        gap: 12px;
+        margin-top: 24px;
+      }
+      
+      button {
+        padding: 12px 24px;
+        border: none;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s;
+        font-family: inherit;
+      }
+      
+      .btn-primary {
+        background-color: var(--toast-orange);
+        color: white;
+        flex: 1;
+        box-shadow: 0 2px 4px rgba(242, 101, 34, 0.2);
+      }
+      
+      .btn-primary:hover {
+        background-color: var(--toast-orange-dark);
+        box-shadow: 0 4px 8px rgba(242, 101, 34, 0.3);
+        transform: translateY(-1px);
+      }
+      
+      .btn-primary:active {
+        transform: translateY(0);
+      }
+      
+      .btn-secondary {
+        background-color: #ffffff;
+        color: var(--toast-text);
+        border: 1px solid var(--toast-border);
+        flex: 1;
+      }
+      
+      .btn-secondary:hover {
+        background-color: var(--toast-bg);
+        border-color: var(--toast-text-light);
+      }
+      
+      /* Current values display */
+      .current-values {
+        background: linear-gradient(135deg, rgba(242, 101, 34, 0.05) 0%, rgba(242, 101, 34, 0.02) 100%);
+        padding: 24px;
+        border-radius: 8px;
+        border: 1px solid rgba(242, 101, 34, 0.2);
+      }
+      
+      .current-values h3 {
+        margin-top: 0;
+        margin-bottom: 16px;
+        font-size: 16px;
+        font-weight: 600;
+        color: var(--toast-text);
+      }
+      
+      .current-values .value-item {
+        display: flex;
+        margin-bottom: 12px;
+        font-size: 14px;
+        padding: 8px 0;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      }
+      
+      .current-values .value-item:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+      }
+      
+      .current-values .value-label {
+        font-weight: 600;
+        width: 140px;
+        color: var(--toast-text-light);
+      }
+      
+      .current-values .value-content {
+        color: var(--toast-text);
+        font-weight: 500;
+      }
+      
+      /* Info box */
+      .info-box {
+        background: linear-gradient(135deg, rgba(33, 150, 243, 0.05) 0%, rgba(33, 150, 243, 0.02) 100%);
+        padding: 20px;
+        border-radius: 8px;
+        border-left: 4px solid #2196F3;
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 20px;
+      }
+      
+      .info-box strong {
+        color: #1976D2;
+        font-weight: 600;
+      }
+      
+      .info-box code {
+        background: rgba(0, 0, 0, 0.05);
+        padding: 3px 8px;
+        border-radius: 4px;
+        font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+        font-size: 13px;
+        color: #d63384;
+      }
+      
+      .info-box ul {
+        margin: 12px 0;
+        padding-left: 24px;
+      }
+      
+      .info-box li {
+        margin: 6px 0;
+      }
+      
+      .info-box a {
+        color: #2196F3;
+        text-decoration: none;
+        font-weight: 500;
+      }
+      
+      .info-box a:hover {
+        text-decoration: underline;
+      }
+      
+      /* Chat widget positioning */
+      #amazon-connect-chat-widget {
+        position: fixed !important;
+        bottom: 20px !important;
+        right: 20px !important;
+        z-index: 999999 !important;
+      }
+      
+      /* Mobile responsive design */
+      @media (max-width: 768px) {
+        .toast-header {
+          padding: 12px 16px;
+        }
+        
+        .toast-header-content {
+          flex-direction: column;
+          gap: 12px;
+          align-items: flex-start;
+        }
+        
+        .header-nav {
+          display: none; /* Hide nav on mobile, would need hamburger menu */
+        }
+        
+        .hero-section {
+          padding: 40px 16px 60px;
+        }
+        
+        .hero-title {
+          font-size: 32px;
+        }
+        
+        .hero-subtitle {
+          font-size: 16px;
+        }
+        
+        .search-container {
+          flex-direction: column;
+          border-radius: 8px;
+        }
+        
+        .search-input {
+          border-bottom: 1px solid #ddd;
+        }
+        
+        .search-btn {
+          padding: 12px;
+        }
+        
+        .main-container {
+          padding: 0 16px 24px;
+          margin-top: -30px;
+        }
+        
+        .section {
+          padding: 20px;
+        }
+        
+        .button-group {
+          flex-direction: column;
+        }
+        
+        .current-values .value-item {
+          flex-direction: column;
+          gap: 4px;
+        }
+        
+        .current-values .value-label {
+          width: 100%;
+        }
+        
+        #amazon-connect-chat-widget iframe {
+          width: 100vw !important;
+          height: 100vh !important;
+          max-width: 100% !important;
+          max-height: 100% !important;
+        }
+        
+        /* Prevent body scroll when chat is active on mobile */
+        body.toast-chat-active {
+          overflow: hidden !important;
+          position: fixed !important;
+          width: 100% !important;
+        }
+      }
+      
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Toast Central header -->
+    <header class="toast-header">
+      <div class="toast-header-content">
+        <a href="#" class="toast-logo">
+          <span style="color: #FF4C00; font-weight: 400; font-size: 28px;">toast</span>
+        </a>
+        <nav class="header-nav">
+          <a href="#" class="nav-link">Help Articles</a>
+          <a href="#" class="nav-link">Training</a>
+          <a href="#" class="nav-link">Community</a>
+          <a href="#" class="nav-link">My Care Cases</a>
+          <a href="#" class="nav-link">System Status</a>
+          <button class="login-btn">Log in</button>
+        </nav>
+      </div>
+    </header>
+    
+    <!-- Orange hero section -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">Welcome to Toast Central</h1>
+        <p class="hero-subtitle">Answers and resources to help you get the most out of Toast</p>
+        <div class="search-container">
+          <input type="text" class="search-input" placeholder="Search Toast Central for your answer">
+          <button class="search-btn">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M9 17A8 8 0 1 0 9 1a8 8 0 0 0 0 16zM18 18l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <span class="demo-badge-hero">DEMO MODE</span>
+      </div>
+    </section>
+    
+    <div class="main-container">
+      <div class="section">
+        <h2>📋 Your Session Information</h2>
+        <p style="color: var(--toast-text-light); font-size: 14px; margin-bottom: 20px;">
+          In production, this information automatically comes from your authenticated session.
+        </p>
+        
+        <div class="current-values" id="currentValues">
+          <h3>Current Session Data:</h3>
+          <div class="value-item">
+            <span class="value-label">First Name:</span>
+            <span class="value-content" id="display-first-name">—</span>
+          </div>
+          <div class="value-item">
+            <span class="value-label">Last Name:</span>
+            <span class="value-content" id="display-last-name">—</span>
+          </div>
+          <div class="value-item">
+            <span class="value-label">Company:</span>
+            <span class="value-content" id="display-company">—</span>
+          </div>
+          <div class="value-item">
+            <span class="value-label">Location:</span>
+            <span class="value-content" id="display-location">—</span>
+          </div>
+          <div class="value-item">
+            <span class="value-label">Language:</span>
+            <span class="value-content" id="display-language">—</span>
+          </div>
+          <div class="value-item">
+            <span class="value-label">Category:</span>
+            <span class="value-content" id="display-category">—</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="section">
+        <h2>⚙️ Customize Demo Session</h2>
+        <p style="color: var(--toast-text-light); font-size: 14px; margin-bottom: 24px;">
+          In production, these values come from your authenticated session. For demo purposes, you can modify them here.
+        </p>
+        <form id="userDataForm">
+          <div class="form-group">
+            <label for="first_name">First Name</label>
+            <input type="text" id="first_name" name="first_name" required placeholder="e.g., John">
+          </div>
+          
+          <div class="form-group">
+            <label for="last_name">Last Name</label>
+            <input type="text" id="last_name" name="last_name" required placeholder="e.g., Doe">
+          </div>
+          
+          <div class="form-group">
+            <label for="company">Company / Restaurant Name</label>
+            <input type="text" id="company" name="company" required placeholder="e.g., Rudy's Country Store and Bar-B-Q">
+          </div>
+          
+          <div class="form-group">
+            <label for="location">Location ID</label>
+            <input type="text" id="location" name="location" required placeholder="e.g., Austin_22">
+          </div>
+          
+          <div class="form-group">
+            <label for="language">Preferred Language</label>
+            <select id="language" name="language">
+              <option value="en_US">English (US)</option>
+              <option value="es_US">Spanish (US)</option>
+              <option value="fr_CA">French (Canada)</option>
+              <option value="pt_BR">Portuguese (Brazil)</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="selected_category">Support Category</label>
+            <select id="selected_category" name="selected_category">
+              <option value="unknown">Let AI determine category</option>
+              <option value="Hardware">Hardware</option>
+              <option value="Payroll">Payroll</option>
+              <option value="Marketing">Marketing</option>
+              <option value="Menu & Items">Menu & Items</option>
+              <option value="POS & Location Operations">POS & Location Operations</option>
+              <option value="Takeout & Catering">Takeout & Catering</option>
+              <option value="xtraCHEF">xtraCHEF</option>
+              <option value="Account Settings & Billing">Account Settings & Billing</option>
+            </select>
+          </div>
+          
+          <div class="button-group">
+            <button type="submit" class="btn-primary">Apply Changes & Reload</button>
+            <button type="button" class="btn-secondary" onclick="resetToDefaults()">Reset to Defaults</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer style="background: var(--toast-card-bg); border-top: 1px solid var(--toast-border); padding: 24px; margin-top: 40px;">
+      <div style="max-width: 1200px; margin: 0 auto; text-align: center; color: var(--toast-text-light); font-size: 13px;">
+        <p style="margin: 0;">
+          <strong style="color: var(--toast-orange);">Toast Support Chat Demo</strong> • 
+          Powered by Amazon Connect & AWS AI Services • 
+          <a href="https://central.toasttab.com" style="color: var(--toast-orange); text-decoration: none;">Visit Toast Central</a>
+        </p>
+      </div>
+    </footer>
+
+    <script type="text/javascript">
+    // ==============================================================
+    // SIMULATED AUTHENTICATED USER DATA
+    // ==============================================================
+    // In production, replace this with actual authentication data:
+    // - Server-side template injection: {{ user.first_name }}
+    // - JWT token decoding
+    // - API call to /api/user/profile
+    // - Session storage from authentication flow
+    
+    const DEFAULT_USER_DATA = {
+      first_name: 'John',
+      last_name: 'Doe',
+      company: 'Rudys Country Store and Bar-B-Q',
+      location: 'Austin_22',
+      language: 'en_US',
+      selected_category: 'unknown'
+    };
+    
+    // Get user data from localStorage (persists across page reloads)
+    // In production, this would come from your auth system
+    function getAuthenticatedUserData() {
+      const stored = localStorage.getItem('demoUserData');
+      return stored ? JSON.parse(stored) : DEFAULT_USER_DATA;
+    }
+    
+    // Store user data (simulating session persistence)
+    function storeUserData(userData) {
+      localStorage.setItem('demoUserData', JSON.stringify(userData));
+    }
+    
+    // Initialize current user data
+    let currentUserData = getAuthenticatedUserData();
+    
+    // ==============================================================
+    // UI UPDATE FUNCTIONS
+    // ==============================================================
+    function updateDisplayValues(userData) {
+      document.getElementById('display-first-name').textContent = userData.first_name;
+      document.getElementById('display-last-name').textContent = userData.last_name;
+      document.getElementById('display-company').textContent = userData.company;
+      document.getElementById('display-location').textContent = userData.location;
+      document.getElementById('display-language').textContent = userData.language;
+      document.getElementById('display-category').textContent = userData.selected_category;
+    }
+    
+    function populateForm(userData) {
+      document.getElementById('first_name').value = userData.first_name;
+      document.getElementById('last_name').value = userData.last_name;
+      document.getElementById('company').value = userData.company;
+      document.getElementById('location').value = userData.location;
+      document.getElementById('language').value = userData.language;
+      document.getElementById('selected_category').value = userData.selected_category;
+    }
+    
+    function resetToDefaults() {
+      const confirmReset = confirm('Reset to default demo values? The page will reload with default settings.');
+      if (confirmReset) {
+        storeUserData(DEFAULT_USER_DATA);
+        showToast('Resetting to defaults...', 'info');
+        setTimeout(() => location.reload(), 500);
+      }
+    }
+    
+    // Toast notification helper
+    function showToast(message, type = 'success') {
+      const toast = document.createElement('div');
+      toast.style.cssText = `
+        position: fixed;
+        top: 24px;
+        right: 24px;
+        background: ${type === 'success' ? 'var(--toast-orange)' : '#2196F3'};
+        color: white;
+        padding: 16px 24px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 500;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        z-index: 10000;
+        animation: slideInRight 0.3s ease;
+      `;
+      toast.textContent = message;
+      document.body.appendChild(toast);
+      
+      setTimeout(() => {
+        toast.style.animation = 'slideOutRight 0.3s ease';
+        setTimeout(() => toast.remove(), 300);
+      }, 2500);
+    }
+    
+    // Add animation keyframes dynamically
+    if (!document.getElementById('toast-animations')) {
+      const style = document.createElement('style');
+      style.id = 'toast-animations';
+      style.textContent = `
+        @keyframes slideInRight {
+          from { transform: translateX(400px); opacity: 0; }
+          to { transform: translateX(0); opacity: 1; }
+        }
+        @keyframes slideOutRight {
+          from { transform: translateX(0); opacity: 1; }
+          to { transform: translateX(400px); opacity: 0; }
+        }
+      `;
+      document.head.appendChild(style);
+    }
+    
+    // ==============================================================
+    // FORM HANDLING
+    // ==============================================================
+    document.getElementById('userDataForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const formData = new FormData(e.target);
+      const userData = {
+        first_name: formData.get('first_name'),
+        last_name: formData.get('last_name'),
+        company: formData.get('company'),
+        location: formData.get('location'),
+        language: formData.get('language'),
+        selected_category: formData.get('selected_category')
+      };
+      
+      // Store and reload to reinitialize widget with new data
+      storeUserData(userData);
+      showToast('✓ Session updated! Reloading...', 'success');
+      setTimeout(() => location.reload(), 800);
+    });
+    
+    // Initialize UI on page load
+    updateDisplayValues(currentUserData);
+    populateForm(currentUserData);
+    
+    // ==============================================================
+    // AMAZON CONNECT WIDGET INITIALIZATION (Optimized for fast loading)
+    // ==============================================================
+    (function(w, d, x, id){
+      s=d.createElement('script');
+      s.src='https://toastsandbox-west.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+      s.async=1;
+      s.id=id;
+      
+      s.onload = function() {
+        console.log('[Toast Chat] Widget script loaded and ready');
+        // Widget will pre-initialize in the background for faster opening
+      };
+      
+      s.onerror = function() {
+        console.error('[Toast Chat] Failed to load widget');
+      };
+      
+      d.getElementsByTagName('head')[0].appendChild(s);
+      w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+    })(window, document, 'amazon_connect', 'ef39da66-7617-48d7-802c-5fa504f2c999');
+    
+    // Widget styling - Blue theme
+    amazon_connect('styles', { 
+      iconType: 'CHAT', 
+      openChat: { color: '#ffffff', backgroundColor: '#4a5fc8' },
+      closeChat: { color: '#ffffff', backgroundColor: '#4a5fc8'} 
+    });
+    
+    // Widget configuration
+    amazon_connect('snippetId', 'QVFJREFIaGd3azZ2UUJrWFFOZGpBWHBPNndFSlRqYk4yLzRtc1ZFclBVSmZpU0hvNHdGS29iU1Z2bVFpNzlIVkQzV2ZuYjJQQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNZnNkbCtPVkZXbXJHUlBXU0FnRVFnQ3VZajQ0RzVYNHlhSFZqaGwzQ2RMbHhCMEpYU2N6RXJodFIwM2daUTZiWGxkSEZPa09TMXVFSFlCTmI6OlZTSGRKQmN2cGVzWDBhY3k2R2J5N2NrQk1USHJYKys1RUhFQmNPK0YydWx5SkJYK3lhVVdBOE5MSkx2Ui94Kzg5V2ZhK2NPUkNWU0o1MldwKzB5VVpvODBwcE9OWURLUUhKTWdRYk5YTGNnVCt2cGMyWjJMaHRxMW00VkNkSnB1ZEVwSG5rdTl4TWtKU0EveDBLR0orVHBjeGc1UWNKWT0=');
+    amazon_connect('supportedMessagingContentTypes', [ 
+      'text/plain', 
+      'text/markdown', 
+      'application/vnd.amazonaws.connect.message.interactive', 
+      'application/vnd.amazonaws.connect.message.interactive.response' 
+    ]);
+    
+    // Enable bot typing indicator for better UX
+    amazon_connect('mockLexBotTyping', true);
+    
+    // Set language based on user preference
+    amazon_connect('language', currentUserData.language || 'en_US');
+    
+    // Customization - Enable header dropdown menu (per AWS docs)
+    amazon_connect('customizationObject', {
+      header: {
+        dropdown: true  // Enables the 3-dot dropdown menu in header
+      },
+      transcriptConfig: {
+        contactAttributesKeyMap: {
+          first_name: 'First Name',
+          last_name: 'Last Name',
+          company: 'Company',
+          location: 'Location'
+        }
+      }
+    });
+    
+    amazon_connect('customLaunchBehavior', {
+      skipIconButtonAndAutoOpenMessagingForEngagement: false,
+      alwaysOpenDefaultMinimizedChat: false
+    });
+    
+    // Custom styles
+    amazon_connect('customStyles', {
+      global: {
+        frameWidth: '400px',
+        frameHeight: '600px',
+        textColor: '#333333',
+        fontSize: '14px',
+        typeface: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif'
+      },
+      header: {
+        headerTextColor: '#2c3e50',
+        headerBackgroundColor: '#ffffff'
+      },
+      transcript: {
+        messageFontSize: '14px',
+        messageTextColor: '#333333',
+        widgetBackgroundColor: '#ffffff',
+        agentMessageTextColor: '#333333',
+        systemMessageTextColor: '#666666',
+        customerMessageTextColor: '#ffffff',
+        agentChatBubbleColor: '#f5f5f5',
+        systemChatBubbleColor: '#f5f5f5',
+        customerChatBubbleColor: '#4a5fc8'
+      },
+      footer: {
+        buttonFontSize: '14px',
+        buttonTextColor: '#ffffff',
+        buttonBorderColor: '#4a5fc8',
+        buttonBackgroundColor: '#4a5fc8',
+        backgroundColor: '#ffffff',
+        footerBackgroundColor: '#ffffff'
+      },
+      composer: {
+        fontSize: '14px'
+      },
+      fullscreenMode: true
+    });
+    
+    // Display names
+    amazon_connect('customDisplayNames', {
+      system: {
+        displayName: 'Toast Support',
+        displayIconUrl: 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIyMCIgY3k9IjIwIiByPSIyMCIgZmlsbD0iIzRhNWZjOCIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIj5UPC90ZXh0Pjwvc3ZnPg=='
+      },
+      bot: {
+        displayName: 'Toast AI Agent',
+        displayIconUrl: 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIyMCIgY3k9IjIwIiByPSIyMCIgZmlsbD0iIzRhNWZjOCIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIj5UPC90ZXh0Pjwvc3ZnPg=='
+      }
+    });
+    
+    // Lifecycle callbacks with enhanced logging
+    amazon_connect('registerCallback', {
+      'CONNECTION_ESTABLISHED': (eventName, { chatDetails }) => {
+        console.log('[Toast Chat] Connected:', chatDetails.contactId);
+        console.log('[Toast Chat] User data:', currentUserData);
+      },
+      'PARTICIPANT_JOINED': (eventName, { chatDetails, data }) => {
+        console.log(`[Toast Chat] ${data.ParticipantRole} joined`);
+        document.body.classList.add('toast-chat-active');
+      },
+      'PARTICIPANT_LEFT': (eventName, { chatDetails, data }) => {
+        console.log(`[Toast Chat] ${data.ParticipantRole} left`);
+      },
+      'CONNECTION_LOST': () => {
+        console.warn('[Toast Chat] Connection lost');
+      },
+      'CHAT_ENDED': () => {
+        console.log('[Toast Chat] Session ended');
+        document.body.classList.remove('toast-chat-active');
+      },
+      'MESSAGE_RECEIVED': (eventName, data) => {
+        console.log('[Toast Chat] Message received:', data.data?.Type || 'unknown');
+      }
+    });
+    
+    // Customer display name
+    amazon_connect('customerDisplayName', function(callback) {
+      const displayName = `${currentUserData.first_name} ${currentUserData.last_name}`;
+      console.log('[Toast Chat] Display name:', displayName);
+      callback(displayName);
+    });
+    
+    // Pass authenticated user data
+    amazon_connect('contactAttributes', currentUserData);
+    
+    // Contact metadata handler
+    amazon_connect('contactMetadataHandler', function(metadata) {
+      if (metadata && metadata.contactId) {
+        sessionStorage.setItem('toast_chat_contact_id', metadata.contactId);
+        sessionStorage.setItem('toast_chat_started_at', new Date().toISOString());
+        console.log('[Toast Chat] Contact ID:', metadata.contactId);
+      }
+    });
+    
+    console.log('[Toast Chat] Widget initialized');
+    </script>
+
+  </body>
+</html>

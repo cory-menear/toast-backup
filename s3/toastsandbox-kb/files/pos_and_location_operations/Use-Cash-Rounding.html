@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Configure Cash Rounding During Penny Phase Out - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Use-Cash-Rounding" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to use cash rounding on your Toast POS."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Use-Cash-Rounding English en_US United-States POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Payments All-POS---Location-Operations-Payments-Cash-Management Configuration prep-station cash-rounding dedicated-sales reporting Channel-visibility Multilocation-Management POS check accounting-systems enabling-accurate Product-Mix newly-created transaction
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Configure Cash Rounding During Penny Phase Out</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to use cash rounding on your Toast POS.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <div align="center">
+<table border="0" style="width: 100%;height: 104.578px;background-color: #fce8e5;"><colgroup><col style="width: 99.8503%;"/></colgroup><tbody><tr style="height: 104.578px;"><td colspan="1" rowspan="1"><em>This content is provided for informational purposes only and is not intended as legal, accounting, tax, HR, or other professional advice. You are responsible for your own compliance with laws and regulations, including any applicable to cash adjustment practices. You should contact your attorney or other relevant advisors for advice specific to your circumstances.  The development, release and timing of any products, features or functionality remain at the sole discretion of Toast, and are subject to change. You are also solely responsible for informing your customers about any cash adjustment or related business practices. </em></td></tr></tbody></table>
+</div>
+<p> </p>
+<p><a id="top" target="_blank"><span style="color: #ff4c00;font-size: 18px;">In this Article:</span></a></p>
+<ul><li><a href="#config" target="_self">Cash Rounding Configuration Needs</a>
+<ul><li><a href="#noprint" target="_self">No Print Prep Station</a></li><li><a href="#salescategory" target="_self">Sales Category</a></li><li><a href="#menugroup" target="_self">Menu Group</a></li><li><a href="#menuitem" target="_self">Menu Items</a></li></ul>
+</li><li><a href="#roundingpos" target="_self">Cash Rounding on the POS</a></li><li><a href="#reporting" target="_self">Cash Rounding Reporting</a><br/><br/></li></ul>
+<h2><a id="config" target="_blank"><span style="color: #ff4c00;"><strong>Cash Rounding Configuration Needs</strong></span></a></h2>
+<p>As the US phases out pennies, this is one configuration you may consider to avoid disruptions in operations and reporting. The first steps for proper cash rounding set up are to create a non-printing prep station and a dedicated sales category for cash rounding. Follow the steps below to ensure you set this up properly. </p>
+<p> </p>
+<h3><a id="noprint" target="_blank"><span style="color: #ff4c00;">Create a No Print Prep Station</span></a></h3>
+<p>For cash rounding, it is important to have a non-printing prep station configured to ensure your cash rounding menu item does not get set to the kitchen. Follow the steps below, or for more information, see <a href="https://central.toasttab.com/s/article/Prep-Stations-Basics" target="_blank">Configure and Assign Prep Stations</a>. </p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> If you already have a non-printing prep station set up, you can skip this step. </p>
+<p> </p>
+<p>To create a no print prep station:</p>
+<ol><li>In Toast Web, navigate to <strong><em>Kitchen</em></strong><em> &gt; </em><strong><em>Kitchen stations</em></strong><em> &gt; </em><strong><em>Prep stations</em></strong>.</li><li>Select <strong><em>+Add </em></strong>in the bottom left corner. </li><li>Set the Station Name to <strong>No Print</strong>. </li><li>Set the Send to field to <strong>Prep Station Only.</strong></li><li>Do not select any <strong>Other Stations. </strong></li><li>Set Ticket Printer to <strong>None</strong>. </li><li>Uncheck <strong>Always Print Tickets. </strong></li><li><em><strong>Save</strong></em> and<em> <strong>Publish</strong></em> your changes.</li></ol>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> Multilocation Management customers can standardize this prep station at all locations by ensuring the target and owner are set to the group level. <br/><br/></p>
+<p></p>
+<p> </p>
+<h3><a id="salescategory" target="_blank"><span style="color: #ff4c00;">Create a Dedicated Sales Category</span></a></h3>
+<p>It is important to create a dedicated sales category called Cash Adjustments to allow for easy reporting. Follow the steps below to create a new sales category, or for more information, see <a href="https://central.toasttab.com/s/article/Sales-Categories-1492812477858" target="_blank">Configure Sales Categories</a>. </p>
+<p> </p>
+<p>To create a new sales category for Cash Adjustments:</p>
+<ol><li>In Toast Web, navigate to <strong><em>Menus</em></strong> &gt; <strong><em>Settings</em></strong> &gt; <strong><em>Sales categories</em></strong>.</li><li>Select <strong><em>+ Add</em></strong>.</li><li>Set the Name to <strong>Cash Adjustments</strong>.</li><li><strong><em>Save</em></strong><em> </em>and <strong><em>Publish</em></strong><strong> </strong>your changes.<br/><br/></li></ol>
+<p><span style="color: #ff4c00;">Note: </span>If you have Multilocation Management and would like to standardize your non-printing prep station and dedicated sales category at all of your locations, you can create your No Print Prep Station as a Master Prep Station, and your Sales Category targeted at the group level. For more information, see <a href="https://central.toasttab.com/s/article/Managing-Prep-Stations-with-Multi-Location-Management" target="_blank">Manage Prep Stations With Toast Multilocation Management</a>. <br/><br/></p>
+<p><br/><br/></p>
+<h3><a id="menugroup" target="_blank"><span style="color: #ff4c00;">Create a Dedicated Menu Group</span></a></h3>
+<p>Follow the steps below to create a dedicated menu group, or for more information, see <a href="https://central.toasttab.com/s/article/Menus-Menu-Groups-and-Subgroups" target="_blank">Create and Manage Menus, Menu Groups, and Subgroups</a>. </p>
+<p> </p>
+<p>To create a new menu group:</p>
+<ul><li>In Toast Web, navigate to the menu manager by selecting <strong><em>Menus</em></strong> &gt; <strong><em>Menu management</em></strong> &gt; <strong><em>Menu manager</em></strong><em>.</em></li><li>Select the name of the menu you'd like to add the menu group to. </li><li>Select <strong><em>+Add menu group</em></strong><em>.</em></li><li>Name the menu group <strong>Cash Adjustments.</strong></li><li>Select the <strong><em>hyperlink</em></strong> <strong><em>of your newly created menu group</em></strong> to see the <strong>Menu group details.</strong></li><li>Set the Channel visibility to <strong>POS only</strong>.<br/><br/></li></ul>
+<p></p>
+<p> </p>
+<h3><a id="menuitem" target="_blank"><span style="color: #ff4c00;">Create a Dedicated Menu Item</span></a></h3>
+<p>If your business has decided to exclusively round up, or exclusively round down, you will only need one dedicated menu item for cash rounding. If you have decided to round up or down based on total, create one new menu item for rounding up, and one for rounding down. For more information on creating a new menu item, see <a href="https://central.toasttab.com/s/article/Creating-Menu-Items-1492809350239" target="_blank">Create and Manage Menu Items</a>. <br/><br/>Your menu items will need to be set up with the following information:<br/><br/></p>
+<ul><li>Round Down Item
+<ul><li><strong>Menu Item Name:</strong> Cash Rounding (Non-taxable)</li><li><strong>POS Name:</strong> -1 Cent</li><li><strong>Pricing Strategy:</strong> Base Price</li><li><strong>Base Price: </strong>-$0.01</li><li><strong>Prep Station:</strong> No Print</li><li><strong>Sales Category:</strong> Cash Adjustments</li><li><strong>Taxes:</strong> None</li><li><strong>Channel visibility:</strong> POS only<br/><br/></li></ul>
+</li><li>Round Up Item
+<ul><li><strong>Menu Item Name: </strong>Cash Rounding (Non-taxable)</li><li><strong>POS Name:</strong> +1 Cent</li><li><strong>Pricing Strategy: </strong>Base Price</li><li><strong>Base Price:</strong> $0.01</li><li><strong>Prep Station: </strong>No Print</li><li><strong>Sales Category: </strong>Cash Adjustments</li><li><strong>Taxes: </strong>None</li><li><strong>Channel visibility: </strong>POS only<br/><br/></li></ul>
+</li></ul>
+<p>Once you have created the new menu item or items, make sure to <strong><em>Save</em></strong> and <strong><em>Publish</em></strong><em> </em>your changes so these items appear on the POS for all cash-handling locations.</p>
+<p> </p>
+<p><img alt="menu manager with cash rounding items" height="273" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CY2j&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000TtYDF" width="767"/><div class="image-description">📷 Image: menu manager with cash rounding items</div></p>
+<p> </p>
+<p></p>
+<h2><br/><a id="roundingpos" target="_blank"><span style="color: #ff4c00;"><strong>Cash Rounding on the POS</strong></span></a></h2>
+<p>If a guest is ready to checkout and you have confirmed that they would like to pay in cash, ask if they would like to use cash rounding. If they say yes:</p>
+<p> </p>
+<ol><li>Navigate to the <strong>Cash Adjustments </strong>menu group.</li><li>Add one or more Cash Rounding items to the check (‘<strong>+1 cent</strong>’ or ‘<strong>-1 cent</strong>’) until the total rounds out correctly. </li><li>Select <strong><em>Pay</em></strong><em>. </em></li><li>Select <strong><em>Cash</em></strong><strong> </strong>tender button on the <strong>Payment </strong>screen<strong> </strong>to complete the transaction. </li></ol>
+<p> </p>
+<p>The picture below is an example of two cash rounding items added to a check on the payment screen rounding the total down:</p>
+<p> </p>
+<p><img alt="pos screen with cash rounding items added to check" height="496" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CY2j&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000TtYZp" width="880"/><div class="image-description">📷 Image: pos screen with cash rounding items added to check</div></p>
+<p> </p>
+<p>The picture below is an example of a printed receipt containing two cash rounding items added to a check rounding the total down:<br/><br/></p>
+<p><img alt="receipt with rounding items" height="431" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CY2j&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000TtTqI" width="287"/><div class="image-description">📷 Image: receipt with rounding items</div></p>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><a id="reporting" target="_blank"><span style="color: #ff4c00;"><strong>Cash Rounding Reporting</strong></span></a></h2>
+<p>Cash rounding adjustments appear in the Product Mix (PMIX) report, enabling accurate tracking of total cash adjustment amounts. These amounts can be recorded in third-party accounting systems as cash over/short variances. To learn more about your Product Mix (PMIX) report, see <a href="https://central.toasttab.com/s/article/Product-Mix-PMIX-Report-Overview" target="_blank">Product Mix (PMIX) Report Overview</a>.</p>
+<p> </p>
+<p></p>
+<p> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

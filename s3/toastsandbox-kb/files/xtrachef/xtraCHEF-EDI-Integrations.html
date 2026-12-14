@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>xtraCHEF: Set Up an EDI Integration With Vendors - xtraCHEF - xtraCHEF</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/xtraCHEF-EDI-Integrations" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="EDI integrations allow your vendors to quickly and automatically transfer invoice data to your xtraCHEF account."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/xtraCHEF-EDI-Integrations English en_US United-States xtraCHEF All All-xtraCHEF All-xtraCHEF-Accounting---Invoicing All-xtraCHEF-Accounting---Invoicing-Vendors Configuration User-Guide EDI-integrations vendors accounts Care-team required-details Shamrock-Foods Cheney-Brothers sales-representative online-portal cost-savings response-times system-limitations
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    xtraCHEF
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>xtraCHEF: Set Up an EDI Integration With Vendors</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> EDI integrations allow your vendors to quickly and automatically transfer invoice data to your xtraCHEF account.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p style="line-height: 1.38;"><a id="Toc" name="Toc"></a><span style="font-size: 18px;"><span style="color: #ff4c00;"> In this Article:</span></span></p>
+<ul><li style="list-style-type: disc;"><a href="#WhatisEDI">What Is an EDI?</a></li><li style="list-style-type: disc;"><a href="#Vendorintegrations">Compatible Vendors</a></li><li style="list-style-type: disc;"><a href="#request-dashboard" target="_self">Request an Integration From the xtraCHEF Dashboard</a></li><li style="list-style-type: disc;">
+<p style="margin-top: 0pt;margin-bottom: 0pt;"><a href="#Request-vendor" target="_self">Request an Integration From Your Vendor</a></p>
+</li><li style="list-style-type: disc;">
+<p style="margin-top: 0pt;margin-bottom: 0pt;"><a href="#Request-vendor" target="_self"></a><a href="#fintech" target="_self"></a><a href="#Request-support" target="_self">Request an Integration From xtraCHEF Support</a></p>
+</li><li style="list-style-type: disc;">
+<p style="margin-top: 0pt;margin-bottom: 0pt;"><a href="#Request-support" target="_self"></a><strong></strong><a href="#dicarlo" target="_self"></a><a href="#FAQ">Frequently Asked Questions</a></p>
+<ul><li style="list-style-type: disc;">
+<p style="margin-top: 0pt;margin-bottom: 0pt;"><a href="#FAQ"></a><a href="#q1" target="_self">How long does it take to set up an EDI integration?</a></p>
+</li><li style="list-style-type: disc;">
+<p style="margin-top: 0pt;margin-bottom: 0pt;"><a href="#q1" target="_self"></a><a href="#q2" target="_self">What if I have more than one account with a vendor? Can I connect them both?</a></p>
+</li></ul>
+</li></ul>
+<p style="list-style-type: disc;"> </p>
+<h2 style="line-height: 1.38;"><strong><a id="WhatisEDI" name="WhatisEDI"></a> <span style="color: #ff3300;"><span style="font-size: 20px;">What Is an EDI?</span></span></strong></h2>
+<p></p>
+<p style="text-align: center;">Video overview of EDI integrations and how to connect your EDI vendors.</p>
+<p style="text-align: left;"><br/>Electronic Data Interchange (EDI) is an electronic exchange of documents and data between two businesses. In xtraCHEF, it's a way for your vendors to transfer invoice data to your account automatically. Utilizing xtraCHEF's EDI capabilities with compatible vendors can help streamline your invoicing process and allow xtraCHEF to quickly turn around documents for reporting and your accounts payable. There are several additional benefits as well:</p>
+<ul><li><strong>Operation automation:</strong> EDI integration tools automate various processes, eliminating manual efforts such as document printing, handling, classification, sending, and manual data entry.</li><li><strong>Data accuracy:</strong> EDI software integration minimizes manual data entry, ensuring greater information accuracy.</li><li><strong>Faster response times:</strong> Send and receive valuable documents in seconds with instantaneous processes such as price validation, document registration, and invoicing to improve processing speeds.</li><li><strong>Cost savings:</strong> Process automation through EDI leads to faster response times, fewer errors, and minimized paper use, resulting in significant cost savings.</li><li><strong>Process visibility:</strong> When you replace paper with online documents, you facilitate better monitoring, giving your company greater visibility.</li></ul>
+<p> </p>
+<p><a href="#Toc">Back to top</a></p>
+<p> </p>
+<h2><a id="Vendorintegrations" name="Vendorintegrations"></a><strong style="color: #ff4c00;"><span style="font-size: 20px;">Compatible Vendors for EDI Integration</span></strong></h2>
+<p>Not all vendors have the ability to establish an EDI integration. Currently, xtraCHEF can accept EDI integrations with the following vendors:</p>
+<ul><li><a href="#request-dashboard" target="_self">Baldor</a></li><li><a href="#request-dashboard" target="_self">Ben E. Keith (BEK)</a></li><li><a href="#request-dashboard" target="_self">Chefs' Warehouse</a></li><li><a href="#cheney" target="_self">Cheney Brothers</a></li><li><a href="#Cintas" target="_self">Cintas</a> (<span style="color: #ff4c00;">Note:</span> As of November 2025, this integration is currently unavailable, but may return in the future)</li><li><a href="#dicarlo" target="_self">DiCarlo</a></li><li><a href="#fintech" target="_self">Fintech</a></li><li><a href="#freshpoint" target="_self">Freshpoint</a></li><li><a href="#request-dashboard" target="_self">Gordon Food Service (GFS)</a></li><li><a href="#request-dashboard" target="_self">Greco and Sons</a></li><li><a href="#request-dashboard" target="_self">Hillcrest</a></li><li><a href="#request-dashboard" target="_self">Imperial Dade</a></li><li><a href="#request-dashboard" target="_self">Labatt Food Service</a></li><li><a href="#request-dashboard" target="_self">Performance Food Group (PFG)</a></li><li><a href="#scavuzzos" target="_self">Scavuzzo's</a></li><li><a href="#shamrock" target="_self">Shamrock Foods</a></li><li><a href="#specialty_produce" target="_self">Specialty Produce</a></li><li><a href="#request-dashboard" target="_self">Sysco</a></li><li><a href="#request-dashboard" target="_self">US Foods</a></li><li><a href="#request-dashboard" target="_self">Van Eerden</a></li><li><a href="#request-dashboard" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';" target="_self">What Chefs Want</a></li><li><a href="#request-dashboard" target="_self">Y. Hata</a></li></ul>
+<p style="list-style-type: disc;"> </p>
+<p><a href="#Toc">Back to top</a></p>
+<p> </p>
+<h2><a id="request-dashboard" name="request-dashboard"></a> <span style="color: #ff4c00;"><strong><span style="font-size: 20px;"> Request an Integration From the xtraCHEF Dashboard </span></strong></span></h2>
+<p>xtraCHEF now allows you to request certain EDI vendor integrations directly from within xtraCHEF, decreasing the time it takes to establish the connection. On the dashboard, look for the<strong> EDI Connection to Vendors</strong> tile and select <em><strong>Connect your vendors</strong></em>.</p>
+<p> </p>
+<p><img alt="EDI Connection to Vendors tile on the xtraCHEF dashboard" height="314" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CVrF&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000DXFf9" width="257"/><div class="image-description">📷 Image: EDI Connection to Vendors tile on the xtraCHEF dashboard</div></p>
+<p> </p>
+<p style="margin-top: 0pt;margin-bottom: 0pt;">If your vendor’s name is grayed out, please reach out to <a href="mailto:support@xtrachef.com" target="_blank">support@xtrachef.com</a> with the name of the vendor and your account number with the vendor. Customer Care will help get you connected.<br/><br/>If you're not sure where to find information such as your account/customer number, check your invoices or your vendor’s online portal.</p>
+<p> </p>
+<p><a href="#Toc" target="_self">Back to top</a></p>
+<p> </p>
+<h2><a id="Request-vendor" name="Request-vendor"></a> <span style="color: #ff4c00;"><strong><span style="font-size: 20px;">Request an Integration From Your Vendor </span></strong></span></h2>
+<p style="margin-top: 0pt;margin-bottom: 0pt;">xtraCHEF is not able to request integrations on your behalf from the following vendors. Follow the steps below to contact your vendor and request an integration with xtraCHEF.<br/><span style="font-size: 11pt;font-family: Arial, sans-serif;color: #000000;"></span></p>
+<p style="margin-top: 0pt;margin-bottom: 0pt;"> </p>
+<p style="margin-top: 0pt;margin-bottom: 0pt;"> </p>
+<ul><li><a id="fintech" target="_blank"></a><strong>Fintech: </strong>To initiate an EDI integration with Fintech, please connect with your vendor first at <a href="mailto:implementation@fintech.net" target="_blank">implementation@fintech.net</a>. This will initiate efforts between Fintech implementation specialists and the xtraCHEF Customer Care team.</li><li><a id="cheney" target="_blank"></a><strong>Cheney Brothers: </strong>To initiate an EDI integration with Cheney Brothers, please connect with your vendor sales representative and request an integration with xtraCHEF. From there, Cheney Brothers and xtraCHEF will work to complete the integration on your behalf.</li><li><span style="color: #ff4c00;"><a id="shamrock" target="_blank"></a></span><strong>Shamrock Foods: </strong>Please contact your Shamrock Foods sales representative to initiate an EDI integration with xtraCHEF. Once Shamrock Foods has approved your EDI request, they will reach out to the xtraCHEF support team with the necessary information to complete the configuration on your behalf.</li></ul>
+<p> </p>
+<p><a href="#Toc" target="_self">Back to top</a></p>
+<p> </p>
+<h2><a id="Request-support" name="Request-support"></a> <span style="color: #ff4c00;"><strong><span style="font-size: 20px;">Request an Integration From xtraCHEF Support</span></strong></span></h2>
+<p>If you’d like to request an integration with one of the following vendors that do not appear on the xtraCHEF dashboard, please reach out to <a href="mailto:support@xtrachef.com" target="_blank">support@xtrachef.com</a> with the name of the vendor and your account number with the vendor, and support will help get you connected. If you're not sure where to find information such as your account/customer number, check your invoices or your vendor’s online portal. </p>
+<p> </p>
+<ul><li><span style="color: #ff4c00;"><a id="dicarlo" target="_blank"></a></span><strong>DiCarlo: </strong>To initiate an EDI integration with DiCarlo, please contact the xtraCHEF Customer Care team at <a href="mailto:support@xtrachef.com" target="_blank">support@xtrachef.com</a> and include your DiCarlo account number. The team will communicate any required details to you and work to complete the integration on your behalf.</li><li><a href="#Toc" target="_self"></a><span style="color: #ff4c00;"><a id="freshpoint" target="_blank"></a></span><strong>Freshpoint: </strong>To initiate an EDI integration with Freshpoint, please contact <a href="mailto:support@xtrachef.com" target="_blank">support@xtrachef.com</a> and include your Freshpoint account number. The xtraCHEF Care team will communicate any required details and work to complete the integration on your behalf.</li><li><span style="color: #ff4c00;"><a id="scavuzzos" target="_blank"></a></span><strong>Scavuzzo's: </strong>To initiate an EDI integration with Scavuzzo's, contact us at <a href="mailto:support@xtrachef.com" target="_blank">support@xtrachef.com</a> with your Scavuzzo's, account number. When we receive your email, we will communicate any required details and work to complete the integration on your behalf.</li><li><span style="color: #ff4c00;"><a id="specialty_produce" target="_blank"></a></span><strong>Specialty Produce: </strong>To initiate an EDI integration with Specialty Produce, please contact your xtraCHEF Customer Care team at <a href="mailto:support@xtrachef.com" target="_blank">support@xtrachef.com</a> and include your Specialty Produce account number. The team will communicate any required details and work to complete the integration on your behalf.</li><li><span style="color: #ff4c00;"><a id="Cintas" target="_blank"></a></span><strong>Cintas: </strong><span style="color: #ff4c00;">Note:</span> This integration is <strong>unavailable</strong> as of November 2025, but may return in the future. <strong></strong>To initiate an EDI integration with Cintas, please contact your xtraCHEF Customer Care team at <a href="mailto:support@xtrachef.com" target="_blank">support@xtrachef.com</a> and include your Cintas account number. The team will communicate any required details and work to complete the integration on your behalf.</li><li><span style="color: #ff4c00;"><a id="driscoll" target="_blank"></a><span style="color: #000000;"><strong>Driscoll</strong></span></span><strong>: </strong>To initiate an EDI integration with Driscoll, please contact your xtraCHEF Customer Care team at <a href="mailto:support@xtrachef.com" target="_blank">support@xtrachef.com</a> and include your Driscoll account number. The team will communicate any required details and work to complete the integration on your behalf.</li></ul>
+<div style="list-style-type: decimal;">
+<div>
+<div style="list-style-type: decimal;">
+<div>
+<p> </p>
+<p><a href="#Toc">Back to top</a></p>
+<p> </p>
+</div>
+</div>
+<h2><a id="FAQ" name="FAQ"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Frequently Asked Questions About EDI</span></span></strong><span style="color: #ff4c00;"></span></h2>
+<h3><a id="q1" target="_blank"><span style="color: #ff4c00;">How long does it take to set up an EDI integration?</span></a></h3>
+<p style="margin-left: 40px;">Depending on the vendor, this can be instantaneous or can take up to two weeks. For US Foods, the integration takes about 6-8 weeks on the vendor's end.</p>
+<p style="margin-left: 40px;"> </p>
+<h3><a id="q2" target="_blank"><span style="color: #ff4c00;">What if I have more than one account with a vendor? Can I connect them both via EDI?</span></a></h3>
+<p style="margin-left: 40px;">Due to system limitations, each vendor can only be connected via EDI with one customer number/account number per location. If you do have multiple accounts with a vendor and do not have a equal amount of locations in xtraCHEF,  xtraCHEF recommends using the invoice email feature for the secondary account. See <a href="https://central.toasttab.com/s/article/xtraCHEF-File-Uploads-Desktop#Email" target="_blank">How to Upload Documents via Email</a>.</p>
+<p><br/><a href="#Toc">Back to top</a></p>
+<p> </p>
+</div>
+</div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

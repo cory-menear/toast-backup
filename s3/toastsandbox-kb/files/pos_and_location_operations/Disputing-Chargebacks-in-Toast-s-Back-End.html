@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Dispute Chargebacks in Toast Web - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Disputing-Chargebacks-in-Toast-s-Back-End" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="In this article, learn how to submit a chargeback dispute directly in Toast Web."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Disputing-Chargebacks-in-Toast-s-Back-End English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Payments All-POS---Location-Operations-Payments-Transactions---Checks User-Guide chargebacks processing-fee Toast-Central restaurant interaction-error message-saying amount-taken checks win-likelihood credit-cards payment-method transactions finance-contact documentation
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Dispute Chargebacks in Toast Web</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> In this article, learn how to submit a chargeback dispute directly in Toast Web.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p><a name="Top"><span style="color: #ff4c00;"><span style="font-size: 18px;">In this Article:</span></span></a></p>
+<ul><li><a href="#Submitting-a-dispute" target="_self">Review Chargebacks in the Chargeback Challenger</a>
+<ul><li><a href="#winlikelihood" target="_self">Win Likelihood</a></li></ul>
+</li><li><a href="#vieworaccept" target="_self">View or Accept a Chargeback</a>
+<ul><li><a href="#cardinfo" target="_self">Chargeback Info: Transaction Information</a></li></ul>
+</li><li><a href="#dispute" target="_self">Dispute a Chargeback</a>
+<ul><li><a href="#reviewdetails" target="_self">Review Chargeback Dispute Details</a></li></ul>
+</li><li><a href="#FAQ" target="_self">Frequently Asked Questions</a>
+<ul><li style="left: 143.75px;top: 1076.07px;"><a href="#q1" target="_self">When is the chargeback amount taken from the restaurant's account?</a></li><li style="left: 143.75px;top: 1076.07px;"><a href="#q2" target="_self">Why does Toast charge a processing fee for chargebacks when my previous processors did not?</a></li><li style="left: 143.75px;top: 1076.07px;"><a href="#q3" target="_self">What does the chargeback processing fee cover?</a></li><li style="left: 143.75px;top: 1076.07px;"><a href="#q4" target="_self">What if I missed the deadline to dispute a check?</a></li><li style="left: 143.75px;top: 1076.07px;"><a href="#pointofinteraction" target="_self">What does it mean to receive a message saying "Point of interaction error"?</a></li></ul>
+</li></ul>
+<p><br/>Learn how to dispute chargebacks with the chargeback challenger! Rather than sending your chargeback dispute forms via fax or email, you can now submit your disputes directly in Toast Web. <br/> </p>
+<p>Chargebacks are part of the normal process of doing business by accepting credit cards for payments around the world. Usually, the chargeback process is initiated by a cardholder contacting their card issuer and filing a substantiated complaint regarding one or more debit items on their credit card statement, notifying the card issuer which transactions they believe are fraudulent, unauthorized, or incorrect and whether or not the card was in their possession, lost, or stolen. </p>
+<p><br/>To learn more about preventing future chargebacks for card-not-present transactions, check out this Toast Central article on <a href="https://central.toasttab.com/s/article/Increased-Chargeback-Protection-for-Card-Not-Present-Payment-Transactions" target="_self">Increased Chargeback Protection for Card-Not-Present Payment Transactions</a>.</p>
+<p><br/><br/> </p>
+<h2><a id="Submitting-a-dispute" name="Submitting-a-dispute"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Review Chargebacks in the Chargeback Challenger</span></span></b></a></h2>
+<p><span style="color: #ff4c00;">Note: </span><strong>3.0 Manager </strong>permission is needed in order for users to be able to access the chargeback challenger in Toast Web. For more information, check out our <a href="https://central.toasttab.com/s/article/Access-Permissions-Reference" target="_self">Permissions Reference Guide</a>.</p>
+<p> </p>
+<ol><li>In <strong>Toast Web</strong><em>,</em> navigate to <em><strong>Reports</strong></em>, and then select <em><strong>Payments.</strong></em></li><li>Select <em><strong>Chargebacks</strong></em>.<span style="color: #ff4c00;"><br/></span></li><li>Chargebacks will appear on a table with the following statuses and include the total amount ($), reason, check date, and deadline:</li></ol>
+<p> </p>
+<div style="margin-left: 80px;">
+<table border="0" style="width: 100%;height: 605.938px;"><tbody><tr style="height: 60.5938px;"><td colspan="1" rowspan="1" style="width: 140px;vertical-align: middle;background-color: #fce8e5;text-align: left;"><strong>Status Symbol</strong></td><td colspan="1" rowspan="1" style="vertical-align: middle;background-color: #fce8e5;">
+<p><strong>Explanation</strong></p>
+</td></tr><tr style="height: 60.5938px;"><td colspan="1" rowspan="1" style="width: 140px;text-align: right;vertical-align: middle;"><img alt="Red 'new' badge" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078zRB" style="width: 62px;height: 32px;"/><div class="image-description">📷 Image: Red 'new' badge</div> </td><td colspan="1" rowspan="1" style="vertical-align: middle;">
+<p>This is a new chargeback and requires you to either challenge or accept it.</p>
+</td></tr><tr style="height: 60.5938px;"><td colspan="1" rowspan="1" style="text-align: right;vertical-align: middle;background-color: #f7f7f7;"><img alt="Blue 'challenged' badge" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078zRG" style="width: 115px;height: 32px;"/><div class="image-description">📷 Image: Blue 'challenged' badge</div> </td><td colspan="1" rowspan="1" style="vertical-align: middle;background-color: #f7f7f7;">
+<p>This chargeback has been challenged and is waiting for a decision by the bank or card network. This can take up to 180 days.</p>
+</td></tr><tr style="height: 60.5938px;"><td colspan="1" rowspan="1" style="text-align: right;vertical-align: middle;"><img alt="Yellow 'accepted' badge" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078zRL" style="width: 97px;height: 32px;"/><div class="image-description">📷 Image: Yellow 'accepted' badge</div> </td><td colspan="1" rowspan="1" style="vertical-align: middle;">
+<p>Challenge has been accepted as legitimate and can no longer be challenged. </p>
+</td></tr><tr style="height: 60.5938px;"><td colspan="1" rowspan="1" style="text-align: right;vertical-align: middle;background-color: #f7f7f7;"><img alt="Green 'won' badge" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078zRQ" style="width: 62px;height: 32px;"/><div class="image-description">📷 Image: Green 'won' badge</div> </td><td colspan="1" rowspan="1" style="vertical-align: middle;background-color: #f7f7f7;">
+<p>This challenge has been won and your restaurant will be refunded by end-of-month (EOM). </p>
+</td></tr><tr style="height: 60.5938px;"><td colspan="1" rowspan="1" style="text-align: right;vertical-align: middle;"><img alt="yellow 'lost' badge" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078zRa" style="width: 62px;height: 32px;"/><div class="image-description">📷 Image: yellow 'lost' badge</div> </td><td colspan="1" rowspan="1" style="vertical-align: middle;">
+<p>This challenge has been ruled in favor of the cardholder by the issuing bank and can no longer be challenged. </p>
+</td></tr><tr style="height: 60.5938px;"><td colspan="1" rowspan="1" style="text-align: right;vertical-align: middle;background-color: #f7f7f7;"><img alt="Chargeback Challenger expired status badge." src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000008NKGY" style="width: 101px;height: 40px;"/><div class="image-description">📷 Image: Chargeback Challenger expired status badge.</div></td><td colspan="1" rowspan="1" style="vertical-align: middle;background-color: #f7f7f7;">
+<p>Deadline has passed, and you can no longer take action on this chargeback.</p>
+</td></tr><tr style="height: 60.5938px;"><td colspan="1" rowspan="1" style="text-align: right;vertical-align: middle;"><img alt="Requested button" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000BI26f"/><div class="image-description">📷 Image: Requested button</div></td><td colspan="1" rowspan="1" style="vertical-align: middle;">
+<p>This is a draft retrieval request, which means a cardholder raised a dispute and their bank is requesting more details from you to help them make a decision. Providing these details may prevent a chargeback.</p>
+</td></tr><tr style="height: 60.5938px;"><td colspan="1" rowspan="1" style="text-align: right;vertical-align: middle;background-color: #f7f7f7;"><img alt="Responded button" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000BHzjv"/><div class="image-description">📷 Image: Responded button</div></td><td colspan="1" rowspan="1" style="vertical-align: middle;background-color: #f7f7f7;">
+<p>This request has been responded to and is waiting for a decision by the bank or card network. This can take up to 180 days.</p>
+</td></tr></tbody></table>
+</div>
+<p><br/>Keep in mind that chargebacks and retrieval requests are subject to hard deadlines set by the card networks, and if you do not dispute a chargeback before the date on the table, it will automatically process as accepted and the funds will not be returned to your account.<br/><br/><br/> </p>
+<h3><a id="winlikelihood" name="winlikelihood"><span style="font-size: 18px;"><span style="color: #ff4c00;">Win Likelihood in the Chargeback Challenger</span></span></a></h3>
+<p>On the chargebacks table, you'll also see a <strong>Win Likelihood</strong> column. Toast’s artificial intelligence-powered Win Likelihood feature helps you to prioritize chargeback challenges by predicting the estimated chances of winning a chargeback if challenged. <br/><br/>In cases where the Win Likelihood assigned to a chargeback challenge is classified as "High," it signifies that our data analysis strongly indicates a favorable probability of succeeding in the challenge. Conversely, if the Win Likelihood assigned to a challenge is deemed "Low," it implies that our data-driven assessment points to a low likelihood of winning the challenge.<br/><br/>The win likelihood is an estimate, based on our data, and the outcome of a challenge is ultimately determined by the guest's bank or payment network, so a high Win Likelihood does not guarantee success. The success of a particular challenge also depends on the quality of the evidence you submit. While Toast provides tools to challenge chargebacks, you remain responsible for the decision to challenge a chargeback and any resulting liabilities including any network costs incurred.<br/><br/><br/> </p>
+<h2><a id="vieworaccept" name="vieworaccept"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>View or Accept a Chargeback in the Chargeback Challenger</strong></span></span></a></h2>
+<ol><li>Find which chargeback you want to dispute, accept, or view the status of. <br/><br/><img alt="New chargeback listed" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000007oMHq" style="width: 717px;height: 137px;"/><div class="image-description">📷 Image: New chargeback listed</div></li><li>Determine whether you're accepting the chargeback or disputing it. You can select the <em><strong>View receipt in new tab </strong></em>button to view the check your guest is disputing. You can also select the<em><strong> Find checks </strong></em>button to search for other checks that may pertain to that chargeback. </li><li>If you're accepting the chargeback, select <i><b>Accept the chargeback</b></i> button on the top right of your screen. <br/><br/><img alt="screenshot of step 1 of chargeback challenge process" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078z6w" style="width: 648px;height: 297px;"/><div class="image-description">📷 Image: screenshot of step 1 of chargeback challenge process</div><br/><br/></li><li>An <strong>Accept chargeback?</strong> confirmation pop-up will appear. Select <strong><em>Yes</em></strong> to confirm your choice. This means that the reversal of funds will not be overturned by the issuing bank. </li></ol>
+<p> </p>
+<p><br/> </p>
+<h3><span style="font-size: 18px;"><a id="cardinfo" name="cardinfo"><span style="color: #ff4c00;">Chargeback Info: Transaction Information</span></a></span></h3>
+<p>When viewing a chargeback, the following transaction details will be displayed on the right side of the page:<br/> </p>
+<table border="0" style="width: 100%;"><tbody><tr><td colspan="1" rowspan="1" style="background-color: #ffffff;width: 200px;text-align: center;"><img alt="chargeback info card" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV000006FCn0" style="width: 173px;height: 327px;"/><div class="image-description">📷 Image: chargeback info card</div></td><td colspan="1" rowspan="1" style="background-color: #ffffff;">
+<ul><li><b>Status: </b>The status of your chargeback, whether accepted, challenged, won, or lost. See above for details. </li><li><b>Amount: </b>The amount you are disputing. This might be the full or partial amount of the check. In this screenshot example, the merchant is disputing a partial amount ($121.50) of the check amount ($123.98). </li><li><b>Reason:</b> The reason the guest is citing for the chargeback dispute. </li><li><b>Check Amount: </b>The amount of the actual check. </li><li><b>Check time and date: </b>The time and date of the order. </li><li><b>Card info:</b> The guest's card information. </li><li><b>Source:</b> The way the guest paid (online, in-store, Toast Mobile Order &amp; Pay™, mobile payments, etc.).</li><li><b>Entry mode: </b>How the payment was received (dipped, swiped, keyed, ApplePay, etc.).</li><li><b>Deadline:</b> The date you have to submit the chargeback, the failure of which will result in expiration and the inability to dispute the chargeback. </li></ul>
+</td></tr></tbody></table>
+<p> <br/><br/> </p>
+<h2><a id="dispute" name="dispute"><span style="color: #ff4c00;"><span style="font-size: 20px;"><strong>Dispute a Chargeback in the Chargeback Challenger</strong></span></span></a></h2>
+<p>Navigate to <strong><em>Payments</em></strong> &gt; <strong><em>Chargeback challenger</em></strong>. You will see a consolidated list of all the chargebacks from your guests. If a particular chargeback is in the <strong>Needs Action</strong> column, this indicates that a chargeback requires your attention. (See a full list of status definitions by selecting the <strong><em>information symbol</em></strong>.)</p>
+<p> </p>
+<p><img alt="Chargeback challenger page" height="278" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000BI3kH" width="714"/><div class="image-description">📷 Image: Chargeback challenger page</div></p>
+<p> </p>
+<p>If you choose to challenge a chargeback, follow the newly simplified workflow to provide the brand or card network additional information, such as your <strong>Explanation</strong>, or <strong>Supporting documents</strong>. Once you’ve submitted these, status updates are provided on the <strong>Chargeback challenger</strong> page. You cannot make changes to a chargeback challenge after you submit it.</p>
+<p> </p>
+<p><img alt="Challenge this chargeback page with Explanation field and Supporting documents upload option" height="330" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000BI48T" width="450"/><div class="image-description">📷 Image: Challenge this chargeback page with Explanation field and Supporting documents upload option</div></p>
+<div>
+<p><br/><span style="color: #ff4c00;">Note: </span><b><i>Please keep in mind that chargeback disputes are determined by the guest's bank, not by Toast. </i></b> Once a decision has been reached, you will be notified via an email sent to your finance contact. To view or edit the finance contact listed for your restaurant, follow the instructions in this Toast Central article: <a href="https://central.toasttab.com/s/article/Optimize-Communication-Preferences" target="_self">Optimize Communication Preferences</a>. Additionally, chargeback disputes cannot be edited or amended with additional documentation once submitted. Be sure that you’re comprehensive with your details and evidence upon submission!</p>
+</div>
+<div id="" style="left: 143.75px;top: 1076.07px;">
+<p><br/><br/> </p>
+<h3><a id="reviewdetails" name="reviewdetails"><span style="color: #ff4c00;"><span style="font-size: 18px;">Review Chargeback Dispute Details</span></span></a></h3>
+<p>After receiving the email notice of either a successful or unsuccessful chargeback dispute, you can view the details of your dispute by selecting the row for the appropriate dispute in the original table.  </p>
+<div style="margin-left: 40px;"><br/><img alt="Successful challenge confirmation screen" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000CJxJ&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078z6i" style="width: 335px;height: 288px;"/><div class="image-description">📷 Image: Successful challenge confirmation screen</div><br/> </div>
+<p><br/> </p>
+<h2><a id="FAQ" name="FAQ"><b><span style="color: #ff4c00;"><span style="font-size: 20px;">Frequently Asked Questions</span></span></b></a></h2>
+<p>Don't see your question answered below? Check out our <a href="https://central.toasttab.com/s/article/Chargeback-FAQ" target="_self">Chargeback FAQ</a> article.  <br/> </p>
+</div>
+<h3 style="left: 143.75px;top: 1076.07px;"><a id="q1" name="q1"><span style="color: #ff4c00;">When is the chargeback amount taken from the restaurant's account?</span></a></h3>
+<p style="left: 143.75px;top: 1076.07px;margin-left: 40px;">The amount within the chargeback notification is debited directly from the restaurant's bank account two to four calendar days after Toast receives the chargeback notification. This will automatically be debited from the day's deposit. <br/><br/>The restaurant <i>must</i><i> </i>dispute the chargeback in order to have a chance to receive those funds back.<br/> </p>
+<h3 style="left: 143.75px;top: 1076.07px;"><a id="q2" name="q2"><span style="color: #ff4c00;">Why does Toast charge a processing fee for chargebacks when my previous processors did not?</span></a></h3>
+<p style="left: 143.75px;top: 1076.07px;margin-left: 40px;">Toast strives to be transparent with all fees, so we don't lump the cost of processing chargebacks in other line items on your invoice. You very likely were paying a chargeback fee in some way, it was just grouped into another fee, like your credit card fees, your licensing fee, or another vaguely named fee on your statement. <br/> </p>
+<h3 style="left: 143.75px;top: 1076.07px;"><a id="q3" name="q3"><span style="color: #ff4c00;">What does the chargeback processing fee cover?</span></a></h3>
+<p style="left: 143.75px;top: 1076.07px;margin-left: 40px;">This fee is intended to cover the cost of transmission of chargeback data, costs associated with the chargeback itself, and coverage against the chargeback exposure against Toast for credit card processing services. <br/> </p>
+<h3 style="left: 143.75px;top: 1076.07px;"><a id="q4" name="q4"><span style="color: #ff4c00;">What if I missed the deadline to dispute a chargeback?</span></a></h3>
+<p style="left: 143.75px;top: 1076.07px;margin-left: 40px;">Unfortunately, if you missed the deadline to dispute a chargeback, the chargeback is automatically processed as <i>Accepted</i> and the funds will not be returned to your account. Therefore, you will lose the opportunity to dispute the chargeback. <br/> </p>
+<h3 style="left: 143.75px;top: 1076.07px;"><a id="pointofinteraction" name="pointofinteraction"><span style="color: #ff4c00;">What does it mean to receive a message saying "Point of interaction error"?</span></a></h3>
+<ul><li style="left: 143.75px;top: 1076.07px;margin-left: 40px;"><strong>Description:</strong> A single transaction was processed multiple times, or the guest's card was charged after a different payment method had already been used.</li><li style="left: 143.75px;top: 1076.07px;margin-left: 40px;"><strong>Typical Cause: </strong>Restaurant submitting multiple batches simultaneously, having multiple receipts for the same transaction, duplicating the transaction in the restaurant's system, or the cardholder paying for the same merchandise or service using another payment method.</li><li style="left: 143.75px;top: 1076.07px;margin-left: 40px;"><strong>Prevention:</strong>
+<ul><li style="left: 143.75px;top: 1076.07px;margin-left: 40px;">In case of a duplicate transaction, promptly process a refund.</li><li style="left: 143.75px;top: 1076.07px;margin-left: 40px;">Verify all transaction receipts for accuracy before depositing them.</li><li style="left: 143.75px;top: 1076.07px;margin-left: 40px;">If a guest requests to switch to a different payment method after initiating a payment card transaction, make sure to void the original transaction</li></ul>
+</li></ul>
+<div style="left: 143.75px;top: 1076.07px;">
+<p id="" style="left: 143.75px;top: 1076.07px;"><br/></p>
+<p style="left: 143.75px;top: 1076.07px;"> </p>
+</div>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>

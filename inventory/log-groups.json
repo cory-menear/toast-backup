@@ -1,0 +1,26 @@
+{
+    "logGroups": [
+        {
+            "logGroupName": "/aws/connect/toastsandbox",
+            "creationTime": 1760976639558,
+            "metricFilterCount": 0,
+            "arn": "arn:aws:logs:us-east-1:509852961276:log-group:/aws/connect/toastsandbox:*",
+            "storedBytes": 0,
+            "logGroupClass": "STANDARD",
+            "logGroupArn": "arn:aws:logs:us-east-1:509852961276:log-group:/aws/connect/toastsandbox",
+            "deletionProtectionEnabled": false,
+            "bearerTokenAuthenticationEnabled": false
+        },
+        {
+            "logGroupName": "/aws/connect/toastsandbox-east",
+            "creationTime": 1760977432873,
+            "metricFilterCount": 0,
+            "arn": "arn:aws:logs:us-east-1:509852961276:log-group:/aws/connect/toastsandbox-east:*",
+            "storedBytes": 0,
+            "logGroupClass": "STANDARD",
+            "logGroupArn": "arn:aws:logs:us-east-1:509852961276:log-group:/aws/connect/toastsandbox-east",
+            "deletionProtectionEnabled": false,
+            "bearerTokenAuthenticationEnabled": false
+        }
+    ]
+}

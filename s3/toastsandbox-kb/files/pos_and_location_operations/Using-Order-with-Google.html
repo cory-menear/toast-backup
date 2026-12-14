@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  
+  <!-- Title with category breadcrumb for better search relevance -->
+  <title>Manage Order with Google - POS &amp; Location Operations - POS &amp; Location Operations</title>
+  
+  <!-- Canonical URL for agent citations -->
+  <link href="https://central.toasttab.com/s/article/Using-Order-with-Google" rel="canonical"/>
+  
+  <!-- Summary for SEO -->
+  <meta name="description" content="Learn how to use the Order with Google free integration included with Toast Online Ordering that allows guests to order directly through you from Google Search and Maps, commission free."/>
+  
+  <!-- Toast-branded styling -->
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #fff;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: #FF6900;
+      margin-top: 1.5em;
+      margin-bottom: 0.5em;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2em;
+      border-bottom: 2px solid #FF6900;
+      padding-bottom: 10px;
+    }
+
+    h2 { font-size: 1.5em; }
+    h3 { font-size: 1.2em; }
+
+    p {
+      margin-bottom: 1em;
+    }
+
+    .breadcrumb {
+      background: #f8f9fa;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+      font-size: 0.95em;
+      color: #666;
+    }
+
+    .summary-box {
+      background: #fff4e6;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 4px solid #FF6900;
+      border-radius: 4px;
+    }
+
+    .summary-box strong {
+      color: #FF6900;
+    }
+
+    .canonical-source {
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.85em;
+      color: #888;
+    }
+
+    .canonical-source a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    .canonical-source a:hover {
+      text-decoration: underline;
+    }
+
+    a {
+      color: #FF6900;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 1em;
+    }
+
+    li {
+      margin-bottom: 0.5em;
+    }
+
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+
+    pre {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border-left: 3px solid #FF6900;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 20px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f8f8f8;
+      font-weight: bold;
+      color: #FF6900;
+    }
+
+    .question {
+      background: #e3f2fd;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #2196F3;
+      border-radius: 4px;
+    }
+
+    .question h2 {
+      color: #1976D2;
+      margin-top: 0;
+    }
+
+    .answer {
+      background: #f9fbe7;
+      padding: 20px;
+      margin: 20px 0;
+      border-left: 5px solid #9CCC65;
+      border-radius: 4px;
+    }
+
+    .answer h2 {
+      color: #689F38;
+      margin-top: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 15px 0;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+    }
+
+    .image-description {
+      font-style: italic;
+      color: #666;
+      font-size: 0.9em;
+      margin: -10px 0 15px 0;
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 3px solid #FF6900;
+    }
+  </style>
+</head>
+
+<!-- ============================================================================ -->
+<!-- BODY - QIC READS EVERYTHING FROM HERE                                        -->
+<!-- All semantic metadata must be in <body> for QIC to see it                   -->
+<!-- ============================================================================ -->
+
+<body>
+
+<!-- ============================================================================ -->
+<!-- HIDDEN SEMANTIC KEYWORDS - For QIC embedding (user doesn't see this)        -->
+<!-- Includes: language, country, categories, products, content types, concepts,  -->
+<!-- keywords, quality signals                                                    -->
+<!-- ============================================================================ -->
+<div style="display:none;">
+CANONICAL_URL=https://central.toasttab.com/s/article/Using-Order-with-Google English en_US United-States Canada Ireland United-Kingdom POS---Location-Operations All All-POS---Location-Operations All-POS---Location-Operations-Order-Management All-POS---Location-Operations-Order-Management-Order-Fulfillment User-Guide Google-Preferred-Business Toast-Customer-Care prep-times images online-ordering restaurants revenue User-Generated selections integration third-party
+</div>
+
+<article>
+
+  <!-- ========================================================================== -->
+  <!-- VISIBLE BREADCRUMB - Shows category/product hierarchy                      -->
+  <!-- ========================================================================== -->
+  <div class="breadcrumb">
+    POS & Location Operations
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- TITLE - H1 with article title                                              -->
+  <!-- ========================================================================== -->
+  <h1>Manage Order with Google</h1>
+
+  <!-- ========================================================================== -->
+  <!-- SUMMARY BOX - Critical for vector search (visible to user & QIC)           -->
+  <!-- From API: sftoast_central_summary__c (or fallback to excerpt)              -->
+  <!-- ========================================================================== -->
+  <div class="summary-box">
+    <strong>Quick Summary:</strong> Learn how to use the Order with Google free integration included with Toast Online Ordering that allows guests to order directly through you from Google Search and Maps, commission free.
+  </div>
+
+  <!-- ========================================================================== -->
+  <!-- ARTICLE CONTENT - The actual content from API                               -->
+  <!-- ========================================================================== -->
+  <p> <span style="background-color: var(--slds-g-color-surface-container-1, var(--lwc-colorbackgroundalt, #fff));color: var(--slds-g-color-neutral-base-10, #181818);font-size: var(--slds-g-font-size-base, 13px);"> </span><a id="top" name="top"></a> <span style="font-size: 18px;"><span style="color: #ff4c00;">In this Article:</span></span></p>
+<ul><li><a href="#Overview" target="_self">Order with Google Overview</a></li><li><a href="#using_owg" target="_self">Use Order with Google</a>
+<ul><li><a href="#disabling" target="_self">Enable or Disable Order with Google</a></li><li><a href="#owg_preferred_business_badge" target="_self">Order with Google Preferred Business Badge</a><br/><span style="display: none;"> </span></li></ul>
+</li><li><a href="#owg_restaurant_experience" target="_self">Order with Google Restaurant Experience </a>
+<ul><li><a href="#fulfillment" target="_self">Fulfillment </a></li><li><a href="#reporting" target="_self">Reporting</a></li></ul>
+</li><li><a href="#owg_guest_experience" target="_self">Order with Google Guest Experience</a></li><li><a href="#revenue2" target="_self">Revenue Center</a></li><li><a href="#FAQ" target="_self">Frequently Asked Questions</a>
+<ul><li><a href="#faq-01" target="_self">How can I set Toast as my preferred partner on Google?</a></li><li><a href="#faq-02" target="_self">How can I manage my order volume to ensure my kitchen is not overloaded?</a></li><li><a href="#faq-03" target="_self">Google is using different images for my menu items.  How can I update my menu images on Google?</a></li><li><a href="#faq-04" target="_self">How does Order with Google calculate prep times and quote times?</a></li><li><a href="#faq-05" target="_self">Can I configure holiday or special hours?</a></li><li><a href="#faq-06" target="_self">How do scheduled overrides work?</a></li><li><a href="#faq-07" target="_self">How do I 86 an item?</a></li><li><a href="#faq-08" target="_self">What happens when I need to 86 an item? Do I need to do anything for Order with Google when I 86 an item in Toast?</a></li><li><a href="#faq-09" target="_self">What happens if I update my menu?</a></li><li><a href="#faq-010" target="_self">Does Order with Google respect manual approval or approval rules in Online Ordering?</a></li><li><a href="#faq-011" target="_self">How do I pause Order with Google?</a></li><li><a href="#faq-012" target="_self">Does Order with Google allow scheduled orders?</a></li><li><a href="#faq-013" target="_self">Do Orders Hub and kitchen ready messages work on Order with Google?</a></li><li><a href="#faq-014" target="_self">Are tips accepted with Order with Google?</a></li><li><a href="#faq-015" target="_self">How can I set up my Dining Options?</a></li><li><a href="#faq-016" target="_self">Can I market to guests who order through Order with Google?</a></li><li><a href="#faq-016" target="_self">Can guests make special requests through Order with Google?</a></li><li><a href="#faq-017" target="_self">How does Order with Google orders display on the Kitchen Display Screen (KDS)?</a></li><li><a href="#faq-018" target="_self">Can I gather guest data from Order with Google orders?</a></li><li><a href="#faq-019" target="_self">Does Order with Google work with delivery?</a></li><li><a href="#faq-021" target="_self">What if I want my restaurant to still show on Google searches?</a></li><li><a href="#faq-022" target="_self">Do I need to log in to my Google My Business account to use this?</a></li></ul>
+</li><li><a href="#additional_resources" target="_self">Additional Resources</a></li></ul>
+<p> </p>
+<h2><a id="Overview" name="Overview"></a><strong><span style="color: #ff4c00;"><span style="font-size: 20px;">Order With Google Overview</span></span></strong></h2>
+<p>Order with Google is a free integration included with Toast Online Ordering that allows guests to order directly through you from Google Search and Maps, commission-free. Guests can search for restaurants near them, discover your Toast first-party ordering link, and order directly from your Toast Online Ordering page. Some of the benefits of using Order with Google:</p>
+<ul><li>Unlock a new commission-free channel for more orders</li><li>Get up and running easily and manage your orders in one place </li><li>Offer a seamless ordering experience for guests </li></ul>
+<p> </p>
+<p><br/> </p>
+<h2><a id="using_owg" name="using_owg"></a> <strong><span style="font-size: 20px;"><span style="color: #ff4c00;">Use Order with Google</span></span></strong></h2>
+<p>Order with Google is automatically enabled in your Toast account when Online Ordering is turned on. However, to ensure that you can process orders via Order with Google, check that you have:</p>
+<ul><li>A Google Business Profile
+<ul><li>Confirm that you have <strong>not</strong> opted out of food ordering on your Google Business Profile. If previously opted out, view <a href="https://support.google.com/business/answer/10842217" target="_blank">Set up, turn on, or turn off the "Order online" button</a> on your Google Business Profile help page.</li></ul>
+</li><li>Visible Online Ordering menus </li><li>The Online Ordering toggle enabled in Toast Web (see <a href="https://central.toasttab.com/s/article/Getting-Started-Online-Ordering#settings" target="_blank">Get Started with Online Ordering</a>)</li></ul>
+<p><br/> <br/> </p>
+<h3><a id="disabling" name="disabling"></a> <span style="font-size: 18px;"><span style="color: #ff4c00;">Enable or Disable Order With Google</span></span></h3>
+<p>There are three ways you can disable Order with Google if needed:<br/> </p>
+<ul><li><a href="#OWG_Toast_Web" target="_self">In Toast Web</a></li><li><a href="#Google_My_Business_opt_out" target="_self">Google My Business Profile</a></li><li><a href="#owg_online_ordering" target="_self">Disabling Online Ordering</a></li></ul>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> This will remove Toast from your Google business profile.</p>
+<p><br/><strong><span style="color: #000000;"><a id="OWG_Toast_Web" target="_blank"></a>Toast Web</span></strong></p>
+<ol><li>Navigate to <em><strong>Takeout &amp; delivery &gt; Google Management &gt; Google Listings</strong></em>. Here, you will be able to enable or disable the Order with Google feature for Online Ordering or Toast Local.</li><li>Once all selections have been made, select <em><strong>Preview</strong></em> to view how your guests will see your listing for Toast Local and Online Ordering. </li><li>Select <em><strong>Save to Google</strong></em> to publish changes.<br/><br/><img alt="Toast Web Order with Google management page selections." height="432" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnbT&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Cr3Lp" width="515"/><div class="image-description">📷 Image: Toast Web Order with Google management page selections.</div> </li></ol>
+<p> </p>
+<p><strong><span style="color: #000000;"><a id="Google_My_Business_opt_out" target="_blank"></a>Google My Business Profile Opt-out </span></strong><br/><br/>To disable Online Ordering options and/or Order with Google using your Google My Business profile, navigate to <em><strong>Food ordering</strong></em>, then use the toggle to the left of <em><strong>Accept orders on your profile to disable</strong></em>.</p>
+<p><span style="font-size: 16px;"><img alt="Food ordering settings in toastweb with Accept order on your profile is highlighted." src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnbT&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W000005fGFZ" style="width: 395px;height: 432px;"/><div class="image-description">📷 Image: Food ordering settings in toastweb with Accept order on your profile is highlighted.</div></span></p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note:</span> This will remove the “order online” button from your restaurant's Google Maps/search results and override Toast Web settings.</p>
+<p><br/><strong><span style="color: #000000;"><a id="owg_online_ordering" target="_blank"></a>Online Ordering</span></strong></p>
+<ol><li>In Toast Web, navigate to <em><strong>Takeout &amp; delivery &gt; Toast online ordering</strong></em>. </li><li>From the drop-down menu, select <em><strong>Off</strong></em>.<br/><span style="font-size: 16px;"><br/><img alt="Toast Online Ordering in Toastweb with off selected on Ordering On" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnbT&amp;feoid=00N3c000006fwBw&amp;refid=0EM4W0000078Lua"/><div class="image-description">📷 Image: Toast Online Ordering in Toastweb with off selected on Ordering On</div><br/><br/></span></li><li><em><strong>Save</strong></em> and <em><strong>publish</strong></em> changes. <br/> </li></ol>
+<p><span style="color: #ff4c00;">Note:</span> Enabling or disabling Order with Google can take 48 hours to reflect. Contact Toast Customer Care if you experience issues after 48 hours have passed.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<h3><span style="color: #ff4c00;font-size: 18px;"><a id="owg_preferred_business_badge" target="_blank"></a>Configure Order with Google Preferred Business Badge</span></h3>
+<p><span style="color: #ff4c00;">Note:</span> Order with Google Preferred Business badge is not available in Ireland. </p>
+<p> </p>
+<p>By adding a preferred business badge to your listing, you can elevate your Toast link's position in the Google UI and shift third-party orders to Toast to save on commission. </p>
+<p> </p>
+<p><span style="color: #ff4c00;">Note: </span>Adding a Preferred Business badge requires connecting with Google.</p>
+<p> </p>
+<ol><li>Navigate to<strong></strong><em><strong> Takeout &amp; delivery &gt; Google Management. </strong></em></li><li>Select<b><i> Add badge </i></b>to add <strong>Preferred by business badge</strong> next to your listing.<br/><br/><img alt="Preferred badge settings selection for Order with Google." height="272" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnbT&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000Cr2RN" width="450"/><div class="image-description">📷 Image: Preferred badge settings selection for Order with Google.</div><br/><br/></li><li>Once all selections have been made, select <em><strong>Preview</strong></em> to view how your guests will see your listing for Toast Local and Online Ordering. </li><li>Select <em><strong>Save to Google</strong></em> to publish changes.</li></ol>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><a id="owg_restaurant_experience" name="owg_restaurant_experience"></a><strong><span style="font-size: 20px;"><span style="color: #ff4c00;">Order with Google Restaurant Experience</span></span></strong></h2>
+<h3><a id="fulfillment" name="fulfillment"></a><span style="font-size: 18px;"><span style="color: #ff4c00;">Order with Google Fulfillment </span></span></h3>
+<p>During the day-to-day operations, your restaurant will have many orders coming in, and you will be able to see all of your off-premise orders, including orders with Google on the Orders Hub.</p>
+<p> </p>
+<p><img alt="Order with Google on the Orders Hub" src="https://central.toasttab.com/servlet/rtaImage?eid=ka2PV000000AnbT&amp;feoid=00N3c000006fwBw&amp;refid=0EMPV00000BzA7N"/><div class="image-description">📷 Image: Order with Google on the Orders Hub</div></p>
+<p> </p>
+<p></p>
+<p> </p>
+<h3><a id="reporting" name="reporting"></a><span style="font-size: 18px;"><span style="color: #ff4c00;">Order with Google Reporting</span></span></h3>
+<p>Within your Toast Toast Web reporting, Order with Google volume is included within Online Ordering.</p>
+<ul><li><strong>Order Source</strong>: Online</li><li><strong>Dining option</strong>: Shared with Online Ordering “Online Ordering - Takeout” and “Online Ordering - Delivery”</li></ul>
+<p> </p>
+<p style="margin-left: 40px;">1. Using the left-hand navigation in Toast Web, select <em><strong>Reports.</strong></em><br/>2. Next, select <em><strong>Online</strong></em> as the <em><strong>Source</strong></em>.</p>
+<p><br/><br/> </p>
+<h2><a id="owg_guest_experience" name="owg_guest_experience"></a><strong><span style="font-size: 20px;"><span style="color: #ff4c00;">Order with Google Guest Experience</span></span></strong></h2>
+<p>When guests find your restaurant on Order with Google, they can order from your Toast Online Ordering website or your restaurant’s page on Toast Local if it is listed there. Guests will receive an updated quote time after they place their order.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><strong><span style="font-size: 20px;"><span style="color: #ff4c00;">​</span></span></strong><a id="revenue2" name="revenue2"></a><strong><span style="font-size: 20px;"><span style="color: #ff4c00;">Revenue Centers for Order with Google</span></span></strong></h2>
+<p>Order with Google shares the same Revenue Center settings as Online Ordering. Online orders can be mapped to a new or existing revenue center, which is useful if you would like online orders to be reported independently from other areas of revenue generation. Since Revenue Centers help you segment your sources of revenue in the restaurant, we recommend you create a Revenue Center called "Online Ordering." For more information on Revenue Centers, see <a href="https://central.toasttab.com/s/article/Creating-and-Assigning-Revenue-Centers" target="_blank">Creating and Assigning Revenue Centers</a> in Toast Central. </p>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><a id="FAQ" name="FAQ"></a><strong><span style="font-size: 20px;"><span style="color: #ff4c00;">Frequently Asked Questions for Order with Google</span></span></strong></h2>
+<h3><a id="faq-01" target="_blank"><span style="color: #ff4c00;">How can I set Toast as my preferred partner on Google? </span></a></h3>
+<p style="margin-left: 40px;">See the <a href="#owg_preferred_business_badge" target="_self">Order with Google Preferred Business Badge</a> section of this article for the steps to add a preferred business badge on your listing. <span style="color: #ff4c00;">Note:</span> The preferred business badge feature is not available in Ireland.<br/> </p>
+<h3><a id="faq-02" target="_blank"><span style="color: #ff4c00;">How can I manage my order volume to ensure my kitchen is not overloaded?</span></a></h3>
+<p style="margin-left: 40px;"><span style="color: #000000;">If you are a third-party integration user, you can toggle off DoorDash and Uber Eats during peak times.  <br/><br/>Here is a checklist to ensure your restaurant is listed on Order with Google:</span></p>
+<ol><li style="margin-left: 40px;">You are live on Toast.</li><li style="margin-left: 40px;">Your restaurant is not in test or demo mode.</li><li style="margin-left: 40px;">You have the Toast Online Ordering product. </li><li style="margin-left: 40px;">Toast Online Ordering is not paused or snoozed.</li><li style="margin-left: 40px;">You have <strong>Accept Orders on your Google Profile</strong> in the food ordering section toggled on. </li><li style="margin-left: 40px;">You have not opted out of Google food ordering on your Google Business Profile.</li><li style="margin-left: 40px;">Your restaurant hours are set to on - check your online <a href="https://play.vidyard.com/XRMuFpx63kpjq273oiZjD8" target="_blank">ordering hours</a>. (<em>video</em>)</li><li style="margin-left: 40px;">You have scheduled orders on - check your scheduled order settin<span style="color: #000000;">gs. See this </span><a href="https://central.toasttab.com/s/article/Scheduling-Future-Orders" target="_blank">article</a> <span style="color: #000000;">for more information.</span></li></ol>
+<div style="margin-left: 40px;"> </div>
+<h3><a id="faq-03" target="_blank"><span style="color: #ff4c00;">Google is using different images for my menu items.  How can I update my menu images on Google? </span></a></h3>
+<p style="margin-left: 40px;">If no menu item image is uploaded, Google may use User Generated Images and machine learning to associate a photo with a menu item. To request the removal of a User Generated Content (UGC) image, you should follow the steps in the <a href="https://support.google.com/business/answer/6130451?hl=en&amp;co=GENIE.Platform=Android" target="_blank">Google My Business Help Center</a>. Be sure to provide a valid reason for the takedown request (poor photo quality is a valid reason). Upon review and approval of the request, Order with Google selects a different UGC image related to your menu item. If restaurants do not want this to happen, the best way to avoid it is for them to upload their own images to Toast. <br/><br/><span style="color: #ff4c00;">Note:</span> Images can take 24 hours to show after being uploaded.<br/> </p>
+<h3><a id="faq-04" target="_blank"><span style="color: #ff4c00;">How does Order with Google calculate prep times and quote times?</span></a></h3>
+<p style="margin-left: 40px;">Prep times and quote times for Order with Google follow the same applied settings as Online Ordering. For more information, visit <a href="https://central.toasttab.com/s/article/Online-Ordering-Advanced-Settings" target="_blank">Online Ordering: Advanced Settings</a>. <br/> </p>
+<h3><a id="faq-05" target="_blank"><span style="color: #ff4c00;">Can I configure holiday or special hours?</span></a></h3>
+<p style="margin-left: 40px;">Order with Google will utilize the same hours set for Online Ordering. For more information on Online Ordering hours, visit <a href="https://central.toasttab.com/s/article/Getting-Started-Online-Ordering" target="_blank">Get Started With Online Ordering</a>.<br/> </p>
+<h3><a id="faq-06" target="_blank"><span style="color: #ff4c00;">How do scheduled overrides work?</span></a></h3>
+<p style="margin-left: 40px;">Scheduled override follows the same settings as Online Ordering to accommodate holidays, staff meetings, private parties, and more.  For more information, visit <a href="https://central.toasttab.com/s/article/Managing-Your-Takeout-and-Delivery-Schedule" target="_blank">Manage Your Takeout and Delivery Schedule</a>.<br/> </p>
+<h3><a id="faq-07" target="_blank"><span style="color: #ff4c00;">How do I 86 an item?</span></a></h3>
+<p style="margin-left: 40px;">For additional information on how to 86 items in Toast, visit <a href="https://central.toasttab.com/s/article/86-an-Item" target="_blank">How to 86 an Item</a>.<br/> </p>
+<h3><a id="faq-08" target="_blank"><span style="color: #ff4c00;">What happens when I need to 86 an item? Do I need to do anything for Order with Google when I 86 an item in Toast?</span></a></h3>
+<p style="margin-left: 40px;">No, you don’t need to do anything different with Order with Google to ensure 86’d items are not ordered. To learn more on how to 86 an item across channels, see <a href="https://central.toasttab.com/s/article/86-an-Item" target="_blank">How to 86 an Item</a>. <br/> </p>
+<h3><a id="faq-09" target="_blank"><span style="color: #ff4c00;">What happens if I update my menu?</span></a></h3>
+<p style="margin-left: 40px;">Google uses all of the same menus as Online Ordering. Menu syncs and 86s that are done in Toast are reflected on Google in near real-time. <br/> </p>
+<h3><a id="faq-010" target="_blank"><span style="color: #ff4c00;">Does Order with Google respect manual approval or approval rules in Online Ordering?</span></a></h3>
+<p style="margin-left: 40px;">Yes, Order with Google will follow the same behaviors as Online Ordering. For more information, see <a href="https://central.toasttab.com/s/article/Getting-Started-Online-Ordering#approvalmode" target="_blank">Approval Mode Options</a>.<br/> </p>
+<h3><a id="faq-011" target="_blank"><span style="color: #ff4c00;">How do I pause Order with Google?</span></a></h3>
+<p style="margin-left: 40px;">To “pause” Order with Google, pause your Toast Online Ordering, by following the steps outlined in <a href="https://central.toasttab.com/s/article/Managing-Online-Order-Volume-Throttling-Orders-1492627940253#Snoozing-Online-Ordering" target="_blank">this Manage Online Order Volume article</a>. <br/> </p>
+<h3><a id="faq-012" target="_blank"><span style="color: #ff4c00;">Does Order with Google allow scheduled orders?</span></a></h3>
+<p style="margin-left: 40px;">Yes, orders can be scheduled as long as <a href="https://central.toasttab.com/s/article/Scheduling-Future-Orders#Online_Ordering_Future_Order_Setup" target="_blank">Online Ordering Future Order Setup</a> is enabled.<br/> </p>
+<h3><a id="faq-013" target="_blank"><span style="color: #ff4c00;">Do Orders Hub and kitchen ready messages work on Order with Google?</span></a></h3>
+<p style="margin-left: 40px;">Currently, guest messages for Orders Hub and kitchen ready are unavailable.<br/> </p>
+<h3><a id="faq-014" target="_blank"><span style="color: #ff4c00;">Are tips accepted with Order with Google?</span></a></h3>
+<div style="margin-left: 40px;">Yes, guests can add a tip at checkout when placing their order.<br/> </div>
+<h3><a id="faq-015" target="_blank"><span style="color: #ff4c00;">How can I set up my Dining Options?</span></a></h3>
+<div style="margin-left: 40px;">Order with Google Dining Options follow the same setup as Online Ordering. See <a href="https://central.toasttab.com/s/article/Getting-Started-Online-Ordering#dining" target="_blank">Get Started with Online Ordering</a> for more information. <br/> </div>
+<h3><a id="faq-016" target="_blank"><span style="color: #ff4c00;">Can I market to guests who order through Order with Google?</span></a></h3>
+<div style="margin-left: 40px;">Yes, you can now market to your Order with Google guests just like you currently do to your Toast Online Ordering guests.<br/> </div>
+<h3><a id="faq-017" target="_blank"><span style="color: #ff4c00;">Can guests make special requests through Order with Google?</span></a></h3>
+<div style="margin-left: 40px;">Yes, guests can make special requests when placing orders if special instructions are enabled in Toast’s back-end. Click <a href="https://central.toasttab.com/s/article/Getting-Started-Online-Ordering#special" target="_blank">here</a> for steps on how to enable special instructions on Toast.  <br/> </div>
+<h3><a id="faq-018" target="_blank"><span style="color: #ff4c00;">How does Order with Google orders display on the Kitchen Display Screen (KDS)?</span></a></h3>
+<div style="margin-left: 40px;">These orders will display as Online Ordering orders on the KDS.<br/> </div>
+<h3><a id="faq-019" target="_blank"><span style="color: #ff4c00;">Can I gather guest data from Order with Google orders?</span></a></h3>
+<div style="margin-left: 40px;">Yes, information from Order with Google orders can be added to the Guestbook. This is the same as your Toast Online Ordering orders. <br/> </div>
+<h3><a id="faq-020" target="_blank"><span style="color: #ff4c00;">Does Order with Google work with delivery?</span></a></h3>
+<p style="padding-left: 40px;">Yes, Order with Google guests can place delivery orders as long as you have delivery enabled on your Toast Online Ordering page.</p>
+<h3></h3>
+<h3><a id="faq-021" target="_blank"><span style="color: #ff4c00;">What if I want my restaurant to still show on Google searches?</span></a></h3>
+<p style="padding-left: 40px;">If you have disabled Order with Google in the past or have yet to enable it, you can enable Google Search/Maps linking via <a href="https://www.toasttab.com/restaurants/admin/takeout-delivery/homepage#Toast-order-sources" target="_blank">the Toast order sources configuration page</a>.<br/> </p>
+<h3><a id="faq-022" target="_blank"><span style="color: #ff4c00;">Do I need to log in to my Google My Business account to use this?</span></a></h3>
+<p style="padding-left: 40px;">No. You do not need to log into your Google My Business account in order to utilize Order With Google’s integration features.</p>
+<p> </p>
+<p></p>
+<p> </p>
+<h2><a id="additional_resources" name="additional_resources"></a><strong><span style="font-size: 20px;"><span style="color: #ff4c00;">Additional Resources for Order with Google</span></span></strong></h2>
+<ul><li><a href="https://central.toasttab.com/s/article/Online-Ordering-Best-Practices" target="_blank">Online Ordering Launch Best Practices Checklist</a></li><li><a href="https://central.toasttab.com/s/article/Online-Ordering-Advanced-Settings" target="_blank" title="Online Ordering: Advanced Settings">Online Ordering: Advanced Settings</a></li></ul>
+<p><br/></p>
+<p> </p>
+
+</article>
+
+<!-- ============================================================================ -->
+<!-- NOTE: Footer removed - canonical URL now in hidden metadata                  -->
+<!-- QIC frequently truncates passages, cutting off footers. To ensure the agent -->
+<!-- can always extract URLs for citations, we've moved the canonical URL to the -->
+<!-- hidden metadata section at the top (CANONICAL_URL=...). The agent's prompt  -->
+<!-- has been updated to extract URLs from metadata instead of footers.           -->
+<!-- ============================================================================ -->
+
+</body>
+</html>
